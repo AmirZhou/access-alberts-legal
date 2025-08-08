@@ -11,9 +11,10 @@ const redirectTo = makeRedirectUri();
 export function SignInWithGoogle() {
   const { signIn } = useAuthActions();
   const [submitting, setSubmitting] = useState(false);
+
   const handleSignIn = async () => {
     setSubmitting(true);
-    const { redirect } = await signIn("github", {
+    const { redirect } = await signIn("google", {
       redirectTo,
     });
     if (Platform.OS === "web") {
@@ -28,6 +29,7 @@ export function SignInWithGoogle() {
       setSubmitting(false);
     }
   };
+
   return (
     <Button
       icon={Search}
