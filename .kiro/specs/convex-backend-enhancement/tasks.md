@@ -96,14 +96,14 @@
   - _Requirements: 6.1, 6.2, 6.3, 6.4_
 
 - [ ] 6. Create enhanced query functions for lawyers
-- [ ] 6.1 Implement lawyer search and filtering
+- [x] 6.1 Implement lawyer search and filtering
   - Write query functions to find lawyers by specialty using indexed fields
   - Create location-based lawyer search for Alberta cities and regions
   - Implement filtering by Legal Aid acceptance, languages, and experience level
   - Add rating and review-based sorting for lawyer results
   - _Requirements: 3.1, 3.2, 3.3, 3.4, 6.1, 6.2_
 
-- [ ] 6.2 Implement advanced lawyer queries
+- [x] 6.2 Implement advanced lawyer queries
   - Create combined filtering for specialty, location, and Legal Aid acceptance
   - Implement search by firm name, lawyer name, and practice areas
   - Add availability-based filtering and consultation fee ranges

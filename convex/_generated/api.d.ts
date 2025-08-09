@@ -26,6 +26,7 @@ import type * as data_familyLawLawyers from "../data/familyLawLawyers.js";
 import type * as data_immigrationSpecialtyLawyers from "../data/immigrationSpecialtyLawyers.js";
 import type * as data_legalAidAlbertaOffices from "../data/legalAidAlbertaOffices.js";
 import type * as http from "../http.js";
+import type * as lawyers from "../lawyers.js";
 import type * as legalResources from "../legalResources.js";
 import type * as otp_ResendOTP from "../otp/ResendOTP.js";
 import type * as otp_TwilioOTP from "../otp/TwilioOTP.js";
@@ -58,6 +59,7 @@ declare const fullApi: ApiFromModules<{
   "data/immigrationSpecialtyLawyers": typeof data_immigrationSpecialtyLawyers;
   "data/legalAidAlbertaOffices": typeof data_legalAidAlbertaOffices;
   http: typeof http;
+  lawyers: typeof lawyers;
   legalResources: typeof legalResources;
   "otp/ResendOTP": typeof otp_ResendOTP;
   "otp/TwilioOTP": typeof otp_TwilioOTP;
