@@ -1,0 +1,1631 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BottomTabBar renders correctly with all tabs 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": {
+        "dynamic": {
+          "dark": "#050505",
+          "light": "#fff",
+        },
+      },
+      "borderStyle": "solid",
+      "borderTopColor": {
+        "dynamic": {
+          "dark": "#232323",
+          "light": "hsl(0, 0%, 94.1%)",
+        },
+      },
+      "borderTopWidth": 1,
+      "flexDirection": "row",
+      "justifyContent": "space-around",
+      "paddingBottom": 7,
+      "paddingLeft": 7,
+      "paddingRight": 7,
+      "paddingTop": 7,
+      "shadowColor": "rgb(0,0,0)",
+      "shadowOffset": {
+        "height": -2,
+        "width": 0,
+      },
+      "shadowOpacity": 0.1,
+      "shadowRadius": 4,
+    }
+  }
+>
+  <View
+    collapsable={false}
+    focusable={true}
+    onBlur={[Function]}
+    onClick={[Function]}
+    onFocus={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    role="button"
+    style={
+      {
+        "alignItems": "center",
+        "flex": 1,
+        "flexDirection": "column",
+        "justifyContent": "center",
+        "opacity": 1,
+        "paddingBottom": 7,
+        "paddingLeft": 2,
+        "paddingRight": 2,
+        "paddingTop": 7,
+        "transform": [
+          {
+            "scale": 1,
+          },
+        ],
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "column",
+          "gap": 2,
+        }
+      }
+    >
+      <RNSVGSvgView
+        align="xMidYMid"
+        bbHeight={24}
+        bbWidth={24}
+        fill="none"
+        focusable={false}
+        height={24}
+        meetOrSlice={0}
+        minX={0}
+        minY={0}
+        stroke="hsl(208, 100%, 47.3%)"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth="2"
+        style={
+          [
+            {
+              "backgroundColor": "transparent",
+              "borderWidth": 0,
+            },
+            {
+              "color": "hsl(208, 100%, 47.3%)",
+            },
+            {
+              "flex": 0,
+              "height": 24,
+              "width": 24,
+            },
+          ]
+        }
+        tintColor="hsl(208, 100%, 47.3%)"
+        vbHeight={24}
+        vbWidth={24}
+        width={24}
+      >
+        <RNSVGGroup
+          fill={null}
+          propList={
+            [
+              "fill",
+              "stroke",
+              "strokeWidth",
+              "strokeLinecap",
+              "strokeLinejoin",
+            ]
+          }
+          stroke={
+            {
+              "payload": 4278223345,
+              "type": 0,
+            }
+          }
+          strokeLinecap={1}
+          strokeLinejoin={1}
+          strokeWidth="2"
+        >
+          <RNSVGPath
+            d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            stroke={
+              {
+                "payload": 4278223345,
+                "type": 0,
+              }
+            }
+          />
+          <RNSVGPath
+            d="M9 22 9 12 15 12 15 22"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            stroke={
+              {
+                "payload": 4278223345,
+                "type": 0,
+              }
+            }
+          />
+        </RNSVGGroup>
+      </RNSVGSvgView>
+      <Text
+        style={
+          {
+            "color": {
+              "dynamic": {
+                "dark": "hsl(209, 100%, 60.6%)",
+                "light": "hsl(208, 100%, 47.3%)",
+              },
+            },
+            "fontFamily": "Inter",
+            "fontSize": 12,
+            "textAlign": "center",
+          }
+        }
+        suppressHighlighting={true}
+      >
+        Home
+      </Text>
+    </View>
+  </View>
+  <View
+    collapsable={false}
+    focusable={true}
+    onBlur={[Function]}
+    onClick={[Function]}
+    onFocus={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    role="button"
+    style={
+      {
+        "alignItems": "center",
+        "flex": 1,
+        "flexDirection": "column",
+        "justifyContent": "center",
+        "opacity": 1,
+        "paddingBottom": 7,
+        "paddingLeft": 2,
+        "paddingRight": 2,
+        "paddingTop": 7,
+        "transform": [
+          {
+            "scale": 1,
+          },
+        ],
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "column",
+          "gap": 2,
+        }
+      }
+    >
+      <RNSVGSvgView
+        align="xMidYMid"
+        bbHeight={24}
+        bbWidth={24}
+        fill="none"
+        focusable={false}
+        height={24}
+        meetOrSlice={0}
+        minX={0}
+        minY={0}
+        stroke="hsl(0, 0%, 50.3%)"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth="2"
+        style={
+          [
+            {
+              "backgroundColor": "transparent",
+              "borderWidth": 0,
+            },
+            {
+              "color": "hsl(0, 0%, 50.3%)",
+            },
+            {
+              "flex": 0,
+              "height": 24,
+              "width": 24,
+            },
+          ]
+        }
+        tintColor="hsl(0, 0%, 50.3%)"
+        vbHeight={24}
+        vbWidth={24}
+        width={24}
+      >
+        <RNSVGGroup
+          fill={null}
+          propList={
+            [
+              "fill",
+              "stroke",
+              "strokeWidth",
+              "strokeLinecap",
+              "strokeLinejoin",
+            ]
+          }
+          stroke={
+            {
+              "payload": 4286611584,
+              "type": 0,
+            }
+          }
+          strokeLinecap={1}
+          strokeLinejoin={1}
+          strokeWidth="2"
+        >
+          <RNSVGPath
+            d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            stroke={
+              {
+                "payload": 4286611584,
+                "type": 0,
+              }
+            }
+          />
+          <RNSVGPath
+            d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            stroke={
+              {
+                "payload": 4286611584,
+                "type": 0,
+              }
+            }
+          />
+        </RNSVGGroup>
+      </RNSVGSvgView>
+      <Text
+        style={
+          {
+            "color": {
+              "dynamic": {
+                "dark": "#626262",
+                "light": "hsl(0, 0%, 50.3%)",
+              },
+            },
+            "fontFamily": "Inter",
+            "fontSize": 12,
+            "textAlign": "center",
+          }
+        }
+        suppressHighlighting={true}
+      >
+        Resources
+      </Text>
+    </View>
+  </View>
+  <View
+    collapsable={false}
+    focusable={true}
+    onBlur={[Function]}
+    onClick={[Function]}
+    onFocus={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    role="button"
+    style={
+      {
+        "alignItems": "center",
+        "flex": 1,
+        "flexDirection": "column",
+        "justifyContent": "center",
+        "opacity": 1,
+        "paddingBottom": 7,
+        "paddingLeft": 2,
+        "paddingRight": 2,
+        "paddingTop": 7,
+        "transform": [
+          {
+            "scale": 1,
+          },
+        ],
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "column",
+          "gap": 2,
+        }
+      }
+    >
+      <RNSVGSvgView
+        align="xMidYMid"
+        bbHeight={24}
+        bbWidth={24}
+        fill="none"
+        focusable={false}
+        height={24}
+        meetOrSlice={0}
+        minX={0}
+        minY={0}
+        stroke="hsl(0, 0%, 50.3%)"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth="2"
+        style={
+          [
+            {
+              "backgroundColor": "transparent",
+              "borderWidth": 0,
+            },
+            {
+              "color": "hsl(0, 0%, 50.3%)",
+            },
+            {
+              "flex": 0,
+              "height": 24,
+              "width": 24,
+            },
+          ]
+        }
+        tintColor="hsl(0, 0%, 50.3%)"
+        vbHeight={24}
+        vbWidth={24}
+        width={24}
+      >
+        <RNSVGGroup
+          fill={null}
+          propList={
+            [
+              "fill",
+              "stroke",
+              "strokeWidth",
+              "strokeLinecap",
+              "strokeLinejoin",
+            ]
+          }
+          stroke={
+            {
+              "payload": 4286611584,
+              "type": 0,
+            }
+          }
+          strokeLinecap={1}
+          strokeLinejoin={1}
+          strokeWidth="2"
+        >
+          <RNSVGCircle
+            cx="12"
+            cy="12"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            r="10"
+            stroke={
+              {
+                "payload": 4286611584,
+                "type": 0,
+              }
+            }
+          />
+          <RNSVGPath
+            d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            stroke={
+              {
+                "payload": 4286611584,
+                "type": 0,
+              }
+            }
+          />
+          <RNSVGPath
+            d="M12 17h.01"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            stroke={
+              {
+                "payload": 4286611584,
+                "type": 0,
+              }
+            }
+          />
+        </RNSVGGroup>
+      </RNSVGSvgView>
+      <Text
+        style={
+          {
+            "color": {
+              "dynamic": {
+                "dark": "#626262",
+                "light": "hsl(0, 0%, 50.3%)",
+              },
+            },
+            "fontFamily": "Inter",
+            "fontSize": 12,
+            "textAlign": "center",
+          }
+        }
+        suppressHighlighting={true}
+      >
+        Help
+      </Text>
+    </View>
+  </View>
+  <View
+    collapsable={false}
+    focusable={true}
+    onBlur={[Function]}
+    onClick={[Function]}
+    onFocus={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    role="button"
+    style={
+      {
+        "alignItems": "center",
+        "flex": 1,
+        "flexDirection": "column",
+        "justifyContent": "center",
+        "opacity": 1,
+        "paddingBottom": 7,
+        "paddingLeft": 2,
+        "paddingRight": 2,
+        "paddingTop": 7,
+        "transform": [
+          {
+            "scale": 1,
+          },
+        ],
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "column",
+          "gap": 2,
+        }
+      }
+    >
+      <RNSVGSvgView
+        align="xMidYMid"
+        bbHeight={24}
+        bbWidth={24}
+        fill="none"
+        focusable={false}
+        height={24}
+        meetOrSlice={0}
+        minX={0}
+        minY={0}
+        stroke="hsl(0, 0%, 50.3%)"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth="2"
+        style={
+          [
+            {
+              "backgroundColor": "transparent",
+              "borderWidth": 0,
+            },
+            {
+              "color": "hsl(0, 0%, 50.3%)",
+            },
+            {
+              "flex": 0,
+              "height": 24,
+              "width": 24,
+            },
+          ]
+        }
+        tintColor="hsl(0, 0%, 50.3%)"
+        vbHeight={24}
+        vbWidth={24}
+        width={24}
+      >
+        <RNSVGGroup
+          fill={null}
+          propList={
+            [
+              "fill",
+              "stroke",
+              "strokeWidth",
+              "strokeLinecap",
+              "strokeLinejoin",
+            ]
+          }
+          stroke={
+            {
+              "payload": 4286611584,
+              "type": 0,
+            }
+          }
+          strokeLinecap={1}
+          strokeLinejoin={1}
+          strokeWidth="2"
+        >
+          <RNSVGPath
+            d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            stroke={
+              {
+                "payload": 4286611584,
+                "type": 0,
+              }
+            }
+          />
+          <RNSVGCircle
+            cx="12"
+            cy="7"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            r="4"
+            stroke={
+              {
+                "payload": 4286611584,
+                "type": 0,
+              }
+            }
+          />
+        </RNSVGGroup>
+      </RNSVGSvgView>
+      <Text
+        style={
+          {
+            "color": {
+              "dynamic": {
+                "dark": "#626262",
+                "light": "hsl(0, 0%, 50.3%)",
+              },
+            },
+            "fontFamily": "Inter",
+            "fontSize": 12,
+            "textAlign": "center",
+          }
+        }
+        suppressHighlighting={true}
+      >
+        Profile
+      </Text>
+    </View>
+  </View>
+</View>
+`;
+
+exports[`BottomTabBar renders correctly with different active states 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": {
+        "dynamic": {
+          "dark": "#050505",
+          "light": "#fff",
+        },
+      },
+      "borderStyle": "solid",
+      "borderTopColor": {
+        "dynamic": {
+          "dark": "#232323",
+          "light": "hsl(0, 0%, 94.1%)",
+        },
+      },
+      "borderTopWidth": 1,
+      "flexDirection": "row",
+      "justifyContent": "space-around",
+      "paddingBottom": 7,
+      "paddingLeft": 7,
+      "paddingRight": 7,
+      "paddingTop": 7,
+      "shadowColor": "rgb(0,0,0)",
+      "shadowOffset": {
+        "height": -2,
+        "width": 0,
+      },
+      "shadowOpacity": 0.1,
+      "shadowRadius": 4,
+    }
+  }
+>
+  <View
+    collapsable={false}
+    focusable={true}
+    onBlur={[Function]}
+    onClick={[Function]}
+    onFocus={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    role="button"
+    style={
+      {
+        "alignItems": "center",
+        "flex": 1,
+        "flexDirection": "column",
+        "justifyContent": "center",
+        "opacity": 1,
+        "paddingBottom": 7,
+        "paddingLeft": 2,
+        "paddingRight": 2,
+        "paddingTop": 7,
+        "transform": [
+          {
+            "scale": 1,
+          },
+        ],
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "column",
+          "gap": 2,
+        }
+      }
+    >
+      <RNSVGSvgView
+        align="xMidYMid"
+        bbHeight={24}
+        bbWidth={24}
+        fill="none"
+        focusable={false}
+        height={24}
+        meetOrSlice={0}
+        minX={0}
+        minY={0}
+        stroke="hsl(0, 0%, 50.3%)"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth="2"
+        style={
+          [
+            {
+              "backgroundColor": "transparent",
+              "borderWidth": 0,
+            },
+            {
+              "color": "hsl(0, 0%, 50.3%)",
+            },
+            {
+              "flex": 0,
+              "height": 24,
+              "width": 24,
+            },
+          ]
+        }
+        tintColor="hsl(0, 0%, 50.3%)"
+        vbHeight={24}
+        vbWidth={24}
+        width={24}
+      >
+        <RNSVGGroup
+          fill={null}
+          propList={
+            [
+              "fill",
+              "stroke",
+              "strokeWidth",
+              "strokeLinecap",
+              "strokeLinejoin",
+            ]
+          }
+          stroke={
+            {
+              "payload": 4286611584,
+              "type": 0,
+            }
+          }
+          strokeLinecap={1}
+          strokeLinejoin={1}
+          strokeWidth="2"
+        >
+          <RNSVGPath
+            d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            stroke={
+              {
+                "payload": 4286611584,
+                "type": 0,
+              }
+            }
+          />
+          <RNSVGPath
+            d="M9 22 9 12 15 12 15 22"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            stroke={
+              {
+                "payload": 4286611584,
+                "type": 0,
+              }
+            }
+          />
+        </RNSVGGroup>
+      </RNSVGSvgView>
+      <Text
+        style={
+          {
+            "color": {
+              "dynamic": {
+                "dark": "#626262",
+                "light": "hsl(0, 0%, 50.3%)",
+              },
+            },
+            "fontFamily": "Inter",
+            "fontSize": 12,
+            "textAlign": "center",
+          }
+        }
+        suppressHighlighting={true}
+      >
+        Home
+      </Text>
+    </View>
+  </View>
+  <View
+    collapsable={false}
+    focusable={true}
+    onBlur={[Function]}
+    onClick={[Function]}
+    onFocus={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    role="button"
+    style={
+      {
+        "alignItems": "center",
+        "flex": 1,
+        "flexDirection": "column",
+        "justifyContent": "center",
+        "opacity": 1,
+        "paddingBottom": 7,
+        "paddingLeft": 2,
+        "paddingRight": 2,
+        "paddingTop": 7,
+        "transform": [
+          {
+            "scale": 1,
+          },
+        ],
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "column",
+          "gap": 2,
+        }
+      }
+    >
+      <RNSVGSvgView
+        align="xMidYMid"
+        bbHeight={24}
+        bbWidth={24}
+        fill="none"
+        focusable={false}
+        height={24}
+        meetOrSlice={0}
+        minX={0}
+        minY={0}
+        stroke="hsl(208, 100%, 47.3%)"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth="2"
+        style={
+          [
+            {
+              "backgroundColor": "transparent",
+              "borderWidth": 0,
+            },
+            {
+              "color": "hsl(208, 100%, 47.3%)",
+            },
+            {
+              "flex": 0,
+              "height": 24,
+              "width": 24,
+            },
+          ]
+        }
+        tintColor="hsl(208, 100%, 47.3%)"
+        vbHeight={24}
+        vbWidth={24}
+        width={24}
+      >
+        <RNSVGGroup
+          fill={null}
+          propList={
+            [
+              "fill",
+              "stroke",
+              "strokeWidth",
+              "strokeLinecap",
+              "strokeLinejoin",
+            ]
+          }
+          stroke={
+            {
+              "payload": 4278223345,
+              "type": 0,
+            }
+          }
+          strokeLinecap={1}
+          strokeLinejoin={1}
+          strokeWidth="2"
+        >
+          <RNSVGPath
+            d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            stroke={
+              {
+                "payload": 4278223345,
+                "type": 0,
+              }
+            }
+          />
+          <RNSVGPath
+            d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            stroke={
+              {
+                "payload": 4278223345,
+                "type": 0,
+              }
+            }
+          />
+        </RNSVGGroup>
+      </RNSVGSvgView>
+      <Text
+        style={
+          {
+            "color": {
+              "dynamic": {
+                "dark": "hsl(209, 100%, 60.6%)",
+                "light": "hsl(208, 100%, 47.3%)",
+              },
+            },
+            "fontFamily": "Inter",
+            "fontSize": 12,
+            "textAlign": "center",
+          }
+        }
+        suppressHighlighting={true}
+      >
+        Resources
+      </Text>
+    </View>
+  </View>
+  <View
+    collapsable={false}
+    focusable={true}
+    onBlur={[Function]}
+    onClick={[Function]}
+    onFocus={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    role="button"
+    style={
+      {
+        "alignItems": "center",
+        "flex": 1,
+        "flexDirection": "column",
+        "justifyContent": "center",
+        "opacity": 1,
+        "paddingBottom": 7,
+        "paddingLeft": 2,
+        "paddingRight": 2,
+        "paddingTop": 7,
+        "transform": [
+          {
+            "scale": 1,
+          },
+        ],
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "column",
+          "gap": 2,
+        }
+      }
+    >
+      <RNSVGSvgView
+        align="xMidYMid"
+        bbHeight={24}
+        bbWidth={24}
+        fill="none"
+        focusable={false}
+        height={24}
+        meetOrSlice={0}
+        minX={0}
+        minY={0}
+        stroke="hsl(0, 0%, 50.3%)"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth="2"
+        style={
+          [
+            {
+              "backgroundColor": "transparent",
+              "borderWidth": 0,
+            },
+            {
+              "color": "hsl(0, 0%, 50.3%)",
+            },
+            {
+              "flex": 0,
+              "height": 24,
+              "width": 24,
+            },
+          ]
+        }
+        tintColor="hsl(0, 0%, 50.3%)"
+        vbHeight={24}
+        vbWidth={24}
+        width={24}
+      >
+        <RNSVGGroup
+          fill={null}
+          propList={
+            [
+              "fill",
+              "stroke",
+              "strokeWidth",
+              "strokeLinecap",
+              "strokeLinejoin",
+            ]
+          }
+          stroke={
+            {
+              "payload": 4286611584,
+              "type": 0,
+            }
+          }
+          strokeLinecap={1}
+          strokeLinejoin={1}
+          strokeWidth="2"
+        >
+          <RNSVGCircle
+            cx="12"
+            cy="12"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            r="10"
+            stroke={
+              {
+                "payload": 4286611584,
+                "type": 0,
+              }
+            }
+          />
+          <RNSVGPath
+            d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            stroke={
+              {
+                "payload": 4286611584,
+                "type": 0,
+              }
+            }
+          />
+          <RNSVGPath
+            d="M12 17h.01"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            stroke={
+              {
+                "payload": 4286611584,
+                "type": 0,
+              }
+            }
+          />
+        </RNSVGGroup>
+      </RNSVGSvgView>
+      <Text
+        style={
+          {
+            "color": {
+              "dynamic": {
+                "dark": "#626262",
+                "light": "hsl(0, 0%, 50.3%)",
+              },
+            },
+            "fontFamily": "Inter",
+            "fontSize": 12,
+            "textAlign": "center",
+          }
+        }
+        suppressHighlighting={true}
+      >
+        Help
+      </Text>
+    </View>
+  </View>
+  <View
+    collapsable={false}
+    focusable={true}
+    onBlur={[Function]}
+    onClick={[Function]}
+    onFocus={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    role="button"
+    style={
+      {
+        "alignItems": "center",
+        "flex": 1,
+        "flexDirection": "column",
+        "justifyContent": "center",
+        "opacity": 1,
+        "paddingBottom": 7,
+        "paddingLeft": 2,
+        "paddingRight": 2,
+        "paddingTop": 7,
+        "transform": [
+          {
+            "scale": 1,
+          },
+        ],
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "column",
+          "gap": 2,
+        }
+      }
+    >
+      <RNSVGSvgView
+        align="xMidYMid"
+        bbHeight={24}
+        bbWidth={24}
+        fill="none"
+        focusable={false}
+        height={24}
+        meetOrSlice={0}
+        minX={0}
+        minY={0}
+        stroke="hsl(0, 0%, 50.3%)"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth="2"
+        style={
+          [
+            {
+              "backgroundColor": "transparent",
+              "borderWidth": 0,
+            },
+            {
+              "color": "hsl(0, 0%, 50.3%)",
+            },
+            {
+              "flex": 0,
+              "height": 24,
+              "width": 24,
+            },
+          ]
+        }
+        tintColor="hsl(0, 0%, 50.3%)"
+        vbHeight={24}
+        vbWidth={24}
+        width={24}
+      >
+        <RNSVGGroup
+          fill={null}
+          propList={
+            [
+              "fill",
+              "stroke",
+              "strokeWidth",
+              "strokeLinecap",
+              "strokeLinejoin",
+            ]
+          }
+          stroke={
+            {
+              "payload": 4286611584,
+              "type": 0,
+            }
+          }
+          strokeLinecap={1}
+          strokeLinejoin={1}
+          strokeWidth="2"
+        >
+          <RNSVGPath
+            d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            stroke={
+              {
+                "payload": 4286611584,
+                "type": 0,
+              }
+            }
+          />
+          <RNSVGCircle
+            cx="12"
+            cy="7"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            r="4"
+            stroke={
+              {
+                "payload": 4286611584,
+                "type": 0,
+              }
+            }
+          />
+        </RNSVGGroup>
+      </RNSVGSvgView>
+      <Text
+        style={
+          {
+            "color": {
+              "dynamic": {
+                "dark": "#626262",
+                "light": "hsl(0, 0%, 50.3%)",
+              },
+            },
+            "fontFamily": "Inter",
+            "fontSize": 12,
+            "textAlign": "center",
+          }
+        }
+        suppressHighlighting={true}
+      >
+        Profile
+      </Text>
+    </View>
+  </View>
+</View>
+`;
+
+exports[`BottomTabBar renders correctly with empty tabs array 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": {
+        "dynamic": {
+          "dark": "#050505",
+          "light": "#fff",
+        },
+      },
+      "borderStyle": "solid",
+      "borderTopColor": {
+        "dynamic": {
+          "dark": "#232323",
+          "light": "hsl(0, 0%, 94.1%)",
+        },
+      },
+      "borderTopWidth": 1,
+      "flexDirection": "row",
+      "justifyContent": "space-around",
+      "paddingBottom": 7,
+      "paddingLeft": 7,
+      "paddingRight": 7,
+      "paddingTop": 7,
+      "shadowColor": "rgb(0,0,0)",
+      "shadowOffset": {
+        "height": -2,
+        "width": 0,
+      },
+      "shadowOpacity": 0.1,
+      "shadowRadius": 4,
+    }
+  }
+/>
+`;
+
+exports[`BottomTabBar renders correctly with unknown icon names 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": {
+        "dynamic": {
+          "dark": "#050505",
+          "light": "#fff",
+        },
+      },
+      "borderStyle": "solid",
+      "borderTopColor": {
+        "dynamic": {
+          "dark": "#232323",
+          "light": "hsl(0, 0%, 94.1%)",
+        },
+      },
+      "borderTopWidth": 1,
+      "flexDirection": "row",
+      "justifyContent": "space-around",
+      "paddingBottom": 7,
+      "paddingLeft": 7,
+      "paddingRight": 7,
+      "paddingTop": 7,
+      "shadowColor": "rgb(0,0,0)",
+      "shadowOffset": {
+        "height": -2,
+        "width": 0,
+      },
+      "shadowOpacity": 0.1,
+      "shadowRadius": 4,
+    }
+  }
+>
+  <View
+    collapsable={false}
+    focusable={true}
+    onBlur={[Function]}
+    onClick={[Function]}
+    onFocus={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    role="button"
+    style={
+      {
+        "alignItems": "center",
+        "flex": 1,
+        "flexDirection": "column",
+        "justifyContent": "center",
+        "opacity": 1,
+        "paddingBottom": 7,
+        "paddingLeft": 2,
+        "paddingRight": 2,
+        "paddingTop": 7,
+        "transform": [
+          {
+            "scale": 1,
+          },
+        ],
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "column",
+          "gap": 2,
+        }
+      }
+    >
+      <RNSVGSvgView
+        align="xMidYMid"
+        bbHeight={24}
+        bbWidth={24}
+        fill="none"
+        focusable={false}
+        height={24}
+        meetOrSlice={0}
+        minX={0}
+        minY={0}
+        stroke="hsl(0, 0%, 50.3%)"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth="2"
+        style={
+          [
+            {
+              "backgroundColor": "transparent",
+              "borderWidth": 0,
+            },
+            {
+              "color": "hsl(0, 0%, 50.3%)",
+            },
+            {
+              "flex": 0,
+              "height": 24,
+              "width": 24,
+            },
+          ]
+        }
+        tintColor="hsl(0, 0%, 50.3%)"
+        vbHeight={24}
+        vbWidth={24}
+        width={24}
+      >
+        <RNSVGGroup
+          fill={null}
+          propList={
+            [
+              "fill",
+              "stroke",
+              "strokeWidth",
+              "strokeLinecap",
+              "strokeLinejoin",
+            ]
+          }
+          stroke={
+            {
+              "payload": 4286611584,
+              "type": 0,
+            }
+          }
+          strokeLinecap={1}
+          strokeLinejoin={1}
+          strokeWidth="2"
+        >
+          <RNSVGPath
+            d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            stroke={
+              {
+                "payload": 4286611584,
+                "type": 0,
+              }
+            }
+          />
+          <RNSVGPath
+            d="M9 22 9 12 15 12 15 22"
+            fill={
+              {
+                "payload": 4278190080,
+                "type": 0,
+              }
+            }
+            propList={
+              [
+                "stroke",
+              ]
+            }
+            stroke={
+              {
+                "payload": 4286611584,
+                "type": 0,
+              }
+            }
+          />
+        </RNSVGGroup>
+      </RNSVGSvgView>
+      <Text
+        style={
+          {
+            "color": {
+              "dynamic": {
+                "dark": "#626262",
+                "light": "hsl(0, 0%, 50.3%)",
+              },
+            },
+            "fontFamily": "Inter",
+            "fontSize": 12,
+            "textAlign": "center",
+          }
+        }
+        suppressHighlighting={true}
+      >
+        Unknown
+      </Text>
+    </View>
+  </View>
+</View>
+`;

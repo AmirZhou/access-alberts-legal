@@ -30,8 +30,8 @@
   - Create unit tests for HeaderSection component
   - _Requirements: 1.1, 1.2, 1.3, 1.4, 6.4, 7.3_
 
-- [ ] 3. Implement carousel functionality
-- [ ] 3.1 Create CarouselCard component
+- [x] 3. Implement carousel functionality
+- [x] 3.1 Create CarouselCard component
   - Write CarouselCard component using Tamagui Card
   - Implement image display with proper aspect ratio
   - Add title overlay with proper typography
@@ -40,7 +40,7 @@
   - Create unit tests for CarouselCard component
   - _Requirements: 3.4, 3.6, 6.1, 6.4, 7.4_
 
-- [ ] 3.2 Create QuickAccessCarousel component
+- [x] 3.2 Create QuickAccessCarousel component
   - Implement carousel using react-native-reanimated-carousel
   - Set up horizontal scrolling with proper item spacing
   - Integrate CarouselCard components within carousel
@@ -49,8 +49,8 @@
   - Create unit tests for QuickAccessCarousel component
   - _Requirements: 3.2, 3.3, 3.5, 3.6, 6.1, 6.4_
 
-- [ ] 4. Implement legal resources grid
-- [ ] 4.1 Create LegalResourceCard component
+- [x] 4. Implement legal resources grid
+- [x] 4.1 Create LegalResourceCard component
   - Write LegalResourceCard using Tamagui Card component
   - Implement icon display using Tamagui Lucide Icons
   - Add title and description text with proper typography
@@ -59,7 +59,7 @@
   - Create unit tests for LegalResourceCard component
   - _Requirements: 4.4, 4.5, 6.2, 6.4, 7.4_
 
-- [ ] 4.2 Create LegalResourcesGrid component
+- [x] 4.2 Create LegalResourcesGrid component
   - Implement 2-column grid layout using Tamagui XStack and YStack
   - Integrate LegalResourceCard components within grid
   - Set up proper spacing between grid items
@@ -68,8 +68,8 @@
   - Create unit tests for LegalResourcesGrid component
   - _Requirements: 4.2, 4.3, 4.5, 4.6, 6.2, 6.4_
 
-- [ ] 5. Implement bottom navigation
-- [ ] 5.1 Create BottomTabBar component
+- [x] 5. Implement bottom navigation
+- [x] 5.1 Create BottomTabBar component
   - Write BottomTabBar using Tamagui XStack for horizontal layout
   - Implement individual tab items with icons and labels
   - Add active state styling for current tab
