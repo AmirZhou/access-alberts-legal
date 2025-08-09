@@ -1,20 +1,20 @@
 # Implementation Plan
 
-- [x] 1. Set up project structure and core interfaces
+- [ ] 1. Set up project structure and core interfaces
   - Create directory structure for home screen components
   - Define TypeScript interfaces for all data models and component props
   - Set up proper imports and exports for component organization
   - _Requirements: 6.1, 6.5_
 
-- [ ] 2. Implement reusable UI components
-- [ ] 2.1 Create SectionTitle component
+- [x] 2. Implement reusable UI components
+- [x] 2.1 Create SectionTitle component
   - Write SectionTitle component using Tamagui Text component
   - Implement proper typography and spacing using Tamagui tokens
   - Add TypeScript interface with title and optional margin props
   - Create unit tests for SectionTitle component
   - _Requirements: 6.3, 7.3_
 
-- [ ] 2.2 Create SearchInput component
+- [x] 2.2 Create SearchInput component
   - Implement SearchInput using Tamagui Input component
   - Add proper placeholder text and styling
   - Implement controlled input with onChange handler
@@ -22,7 +22,7 @@
   - Create unit tests for SearchInput component
   - _Requirements: 2.1, 2.2, 2.3, 2.4, 6.4, 7.4_
 
-- [ ] 2.3 Create HeaderSection component
+- [x] 2.3 Create HeaderSection component
   - Implement header layout using Tamagui XStack
   - Add app title using Tamagui Text with proper typography
   - Implement hamburger menu button using Tamagui Button

@@ -7,9 +7,9 @@ export * from './types';
 export * from './data';
 
 // Component exports - these will be uncommented as components are implemented
-// export { HeaderSection } from './HeaderSection';
-// export { SearchInput } from './SearchInput';
-// export { SectionTitle } from './SectionTitle';
+export { HeaderSection } from './HeaderSection';
+export { SearchInput } from './SearchInput';
+export { SectionTitle } from './SectionTitle';
 // export { QuickAccessCarousel } from './QuickAccessCarousel';
 // export { CarouselCard } from './CarouselCard';
 // export { LegalResourcesGrid } from './LegalResourcesGrid';
