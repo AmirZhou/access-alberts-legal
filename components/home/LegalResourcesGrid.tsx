@@ -1,5 +1,5 @@
 import React from 'react';
-import { YStack, XStack } from 'tamagui';
+import { YStack, XStack, useMedia } from 'tamagui';
 import { LegalResourceCard } from './LegalResourceCard';
 import { LegalResourcesGridProps } from './types';
 
@@ -7,17 +7,51 @@ export const LegalResourcesGrid: React.FC<LegalResourcesGridProps> = ({
   resources,
   onResourcePress,
 }) => {
-  // Group resources into pairs for 2-column layout
-  const resourcePairs = [];
-  for (let i = 0; i < resources.length; i += 2) {
-    resourcePairs.push(resources.slice(i, i + 2));
+  const media = useMedia();
+  
+  // Responsive column count based on screen size
+  const getColumnsPerRow = () => {
+    if (media.gtLg) {
+      return 3; // Large screens: 3 columns
+    } else if (media.gtSm) {
+      return 2; // Medium screens: 2 columns
+    } else {
+      return 1; // Small screens: 1 column for better readability
+    }
+  };
+
+  const columnsPerRow = getColumnsPerRow();
+  
+  // Group resources based on responsive column count
+  const resourceGroups = [];
+  for (let i = 0; i < resources.length; i += columnsPerRow) {
+    resourceGroups.push(resources.slice(i, i + columnsPerRow));
   }
 
+  // Responsive spacing and padding
+  const getSpacing = () => {
+    if (media.gtSm) {
+      return {
+        rowSpace: '$4',
+        columnSpace: '$4',
+        horizontalPadding: '$5',
+      };
+    } else {
+      return {
+        rowSpace: '$3',
+        columnSpace: '$3',
+        horizontalPadding: '$4',
+      };
+    }
+  };
+
+  const { rowSpace, columnSpace, horizontalPadding } = getSpacing();
+
   return (
-    <YStack space="$3" paddingHorizontal="$4">
-      {resourcePairs.map((pair, rowIndex) => (
-        <XStack key={rowIndex} space="$3" flex={1}>
-          {pair.map((resource) => (
+    <YStack space={rowSpace} paddingHorizontal={horizontalPadding}>
+      {resourceGroups.map((group, rowIndex) => (
+        <XStack key={rowIndex} space={columnSpace} flex={1}>
+          {group.map((resource) => (
             <LegalResourceCard
               key={resource.id}
               title={resource.title}
@@ -26,8 +60,10 @@ export const LegalResourcesGrid: React.FC<LegalResourcesGridProps> = ({
               onPress={() => onResourcePress(resource)}
             />
           ))}
-          {/* Add empty space if odd number of items in last row */}
-          {pair.length === 1 && <YStack flex={1} />}
+          {/* Add empty spaces for incomplete rows */}
+          {Array.from({ length: columnsPerRow - group.length }).map((_, index) => (
+            <YStack key={`empty-${index}`} flex={1} />
+          ))}
         </XStack>
       ))}
     </YStack>

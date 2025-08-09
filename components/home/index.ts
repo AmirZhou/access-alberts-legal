@@ -9,6 +9,9 @@ export * from './data';
 // Export navigation utilities
 export * from './navigation';
 
+// Export theme constants
+export * from './theme';
+
 // Component exports - these will be uncommented as components are implemented
 export { HeaderSection } from './HeaderSection';
 export { SearchInput } from './SearchInput';

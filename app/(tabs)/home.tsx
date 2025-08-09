@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ScrollView, YStack, View } from 'tamagui';
+import { ScrollView, YStack, View, useMedia } from 'tamagui';
 import { useRouter } from 'expo-router';
 import { 
   HeaderSection, 
@@ -20,11 +20,49 @@ import { navigateToRoute, navigateToTab } from '../../components/home/navigation
 
 /**
  * Main HomeScreen component that serves as the entry point for the Access Alberta Legal app
- * Implements a scrollable layout with header, search, and content sections
+ * Implements a responsive scrollable layout with header, search, and content sections
  */
 export default function HomeScreen(props: HomeScreenProps) {
   const router = useRouter();
   const [searchQuery, setSearchQuery] = useState('');
+  const media = useMedia();
+
+  // Responsive spacing configuration
+  const getSpacing = () => {
+    if (media.gtSm) {
+      return {
+        quickAccessMarginTop: 32,
+        quickAccessMarginBottom: 20,
+        legalResourcesMarginTop: 40,
+        legalResourcesMarginBottom: 20,
+        scrollPaddingBottom: 32,
+      };
+    } else if (media.gtXs) {
+      return {
+        quickAccessMarginTop: 24,
+        quickAccessMarginBottom: 16,
+        legalResourcesMarginTop: 32,
+        legalResourcesMarginBottom: 16,
+        scrollPaddingBottom: 24,
+      };
+    } else {
+      return {
+        quickAccessMarginTop: 20,
+        quickAccessMarginBottom: 12,
+        legalResourcesMarginTop: 28,
+        legalResourcesMarginBottom: 12,
+        scrollPaddingBottom: 20,
+      };
+    }
+  };
+
+  const {
+    quickAccessMarginTop,
+    quickAccessMarginBottom,
+    legalResourcesMarginTop,
+    legalResourcesMarginBottom,
+    scrollPaddingBottom,
+  } = getSpacing();
 
   // Navigation handlers
   const handleMenuPress = () => {
@@ -73,7 +111,7 @@ export default function HomeScreen(props: HomeScreenProps) {
       <ScrollView
         flex={1}
         showsVerticalScrollIndicator={false}
-        contentContainerStyle={{ paddingBottom: 20 }}
+        contentContainerStyle={{ paddingBottom: scrollPaddingBottom }}
       >
         <YStack>
           {/* Header Section */}
@@ -88,14 +126,22 @@ export default function HomeScreen(props: HomeScreenProps) {
           />
 
           {/* Quick Access Section */}
-          <SectionTitle title="Quick Access" marginTop={24} marginBottom={16} />
+          <SectionTitle 
+            title="Quick Access" 
+            marginTop={quickAccessMarginTop} 
+            marginBottom={quickAccessMarginBottom} 
+          />
           <QuickAccessCarousel
             items={quickAccessData}
             onItemPress={handleQuickAccessPress}
           />
 
           {/* Legal Resources Section */}
-          <SectionTitle title="Explore Legal Resources" marginTop={32} marginBottom={16} />
+          <SectionTitle 
+            title="Explore Legal Resources" 
+            marginTop={legalResourcesMarginTop} 
+            marginBottom={legalResourcesMarginBottom} 
+          />
           <LegalResourcesGrid
             resources={legalResourcesData}
             onResourcePress={handleLegalResourcePress}

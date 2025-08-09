@@ -1,21 +1,73 @@
 import React from 'react';
-import { XStack, YStack, Text, Button } from 'tamagui';
+import { XStack, YStack, Text, Button, useMedia } from 'tamagui';
 import { Home, BookOpen, HelpCircle, User } from '@tamagui/lucide-icons';
 import { BottomTabBarProps, TabItem } from './types';
+import { homeTheme, a11y } from './theme';
 
 /**
- * Bottom navigation tab bar component with four tabs
+ * Bottom navigation tab bar component with consistent theming and responsive design
  * Uses Tamagui XStack for horizontal layout and Lucide Icons
  */
 export const BottomTabBar: React.FC<BottomTabBarProps> = ({
   tabs,
   onTabPress,
 }) => {
-  // Icon mapping for tab items
+  const media = useMedia();
+
+  // Responsive styling with consistent theming
+  const getTabBarStyles = () => {
+    if (media.gtSm) {
+      return {
+        paddingVertical: homeTheme.spacing.lg,
+        paddingHorizontal: homeTheme.spacing.lg,
+        iconSize: 28,
+        fontSize: homeTheme.typography.bodySmall.fontSize,
+        fontWeight: homeTheme.typography.bodySmall.fontWeight,
+        gap: homeTheme.spacing.sm,
+        minHeight: Math.max(72, a11y.minTouchTarget + 28),
+        shadow: homeTheme.shadows.xl,
+      };
+    } else if (media.gtXs) {
+      return {
+        paddingVertical: homeTheme.spacing.md,
+        paddingHorizontal: homeTheme.spacing.md,
+        iconSize: 24,
+        fontSize: homeTheme.typography.caption.fontSize,
+        fontWeight: homeTheme.typography.caption.fontWeight,
+        gap: homeTheme.spacing.xs,
+        minHeight: Math.max(64, a11y.minTouchTarget + 20),
+        shadow: homeTheme.shadows.lg,
+      };
+    } else {
+      return {
+        paddingVertical: homeTheme.spacing.sm,
+        paddingHorizontal: homeTheme.spacing.xs,
+        iconSize: 20,
+        fontSize: '$1',
+        fontWeight: '400',
+        gap: '$0.5',
+        minHeight: Math.max(56, a11y.minTouchTarget + 12),
+        shadow: homeTheme.shadows.md,
+      };
+    }
+  };
+
+  const { 
+    paddingVertical, 
+    paddingHorizontal, 
+    iconSize, 
+    fontSize, 
+    fontWeight,
+    gap, 
+    minHeight,
+    shadow 
+  } = getTabBarStyles();
+
+  // Icon mapping for tab items with consistent theming
   const getTabIcon = (iconName: string, isActive: boolean) => {
     const iconProps = {
-      size: 24,
-      color: isActive ? '$blue10' : '$color10',
+      size: iconSize,
+      color: isActive ? homeTheme.colors.primary : homeTheme.colors.textMuted,
     };
 
     switch (iconName) {
@@ -34,18 +86,15 @@ export const BottomTabBar: React.FC<BottomTabBarProps> = ({
 
   return (
     <XStack
-      backgroundColor="$background"
+      backgroundColor={homeTheme.colors.background}
       borderTopWidth={1}
-      borderTopColor="$borderColor"
-      paddingVertical="$2"
-      paddingHorizontal="$2"
+      borderTopColor={homeTheme.colors.border}
+      paddingVertical={paddingVertical}
+      paddingHorizontal={paddingHorizontal}
       justifyContent="space-around"
       alignItems="center"
-      elevation={8}
-      shadowColor="$shadowColor"
-      shadowOffset={{ width: 0, height: -2 }}
-      shadowOpacity={0.1}
-      shadowRadius={4}
+      minHeight={minHeight}
+      {...shadow}
     >
       {tabs.map((tab: TabItem) => (
         <Button
@@ -55,21 +104,29 @@ export const BottomTabBar: React.FC<BottomTabBarProps> = ({
           flex={1}
           alignItems="center"
           justifyContent="center"
-          paddingVertical="$2"
-          paddingHorizontal="$1"
+          paddingVertical={homeTheme.spacing.sm}
+          paddingHorizontal={homeTheme.spacing.xs}
+          minHeight={a11y.minTouchTarget}
           pressStyle={{
-            opacity: 0.7,
-            scale: 0.95,
+            opacity: homeTheme.interactions.press.opacity,
+            scale: homeTheme.interactions.press.scale,
+            backgroundColor: homeTheme.colors.backgroundPress,
           }}
-          animation="quick"
+          hoverStyle={{
+            backgroundColor: homeTheme.colors.backgroundHover,
+            scale: homeTheme.interactions.hover.scale,
+          }}
+          animation={homeTheme.animations.quick}
+          borderRadius={homeTheme.radius.sm}
         >
-          <YStack alignItems="center" gap="$1">
+          <YStack alignItems="center" gap={gap}>
             {getTabIcon(tab.icon, tab.isActive)}
             <Text
-              fontSize="$2"
-              fontWeight={tab.isActive ? '600' : '400'}
-              color={tab.isActive ? '$blue10' : '$color10'}
+              fontSize={fontSize}
+              fontWeight={tab.isActive ? '600' : fontWeight}
+              color={tab.isActive ? homeTheme.colors.primary : homeTheme.colors.textMuted}
               textAlign="center"
+              numberOfLines={1}
             >
               {tab.label}
             </Text>
