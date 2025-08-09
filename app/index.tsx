@@ -6,7 +6,6 @@ import { Keyboard, Pressable, Text } from "react-native";
 import { Button, View } from "tamagui";
 import { router } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
-import Home from "@/components/Home";
 
 export default function Index() {
   return (
@@ -37,16 +36,23 @@ function Content() {
   const viewer = useQuery(api.users.viewer);
   const { signOut } = useAuthActions();
   return (
-    <View flex={1} width="100%">
-      <Home />
-      
-      <View marginTop="$4" gap="$4" alignItems="center" paddingHorizontal="$4">
-        <Text>Signed in as: {viewer?.email}</Text>
+    <View marginTop="$4" gap="$4" alignItems="center">
+      <Text>Viewer: {viewer?.email}</Text>
 
-        <Button themeInverse onPress={() => signOut()}>
-          Sign out
-        </Button>
-      </View>
+      <Button
+        size="$4"
+        backgroundColor="$red9"
+        color="white"
+        onPress={() => router.push('/emergency' as any)}
+        icon={<Ionicons name="warning" size={20} color="white" />}
+        pressStyle={{ backgroundColor: "$red10" }}
+      >
+        Emergency Legal Help
+      </Button>
+
+      <Button themeInverse onPress={() => signOut()}>
+        Sign out
+      </Button>
     </View>
   );
 }
