@@ -32,6 +32,11 @@ npm test
 
 # Run linter
 npm run lint
+
+# Build for different platforms
+npx expo run:android
+npx expo run:ios
+npx expo start --web
 ```
 
 ## Architecture
@@ -97,3 +102,6 @@ This project is the **target destination** for migrating from the **Access Alber
 - All auth providers are configured in `convex/auth.ts` and can be easily enabled/disabled
 - **UI Framework**: Use Tamagui components and styling throughout - avoid React Native StyleSheet objects
 - When migrating features from AAL project, always convert styling to Tamagui patterns
+- Tests use Jest with jest-expo preset
+- Project uses TypeScript with strict type checking enabled
+- Convex functions are located in `convex/` directory with their own TypeScript configuration

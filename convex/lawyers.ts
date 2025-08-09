@@ -35,41 +35,35 @@ export const getLawyersBySpecialty = query({
     const { specialty, limit = 50, sortBy = "rating", sortOrder = "desc" } = args;
     
     // Get all lawyers and filter by specialty (since we can't index array contains)
-    let query = ctx.db.query("lawyers");
-    
-    // Apply sorting based on sortBy parameter
-    if (sortBy === "rating") {
-      query = sortOrder === "desc" ? query.order("desc") : query.order("asc");
-    }
-    
-    const allLawyers = await query.collect();
+    const allLawyers = await ctx.db.query("lawyers").collect();
     
     // Filter by specialty
-    const filteredLawyers = allLawyers.filter(lawyer => 
+    let filteredLawyers = allLawyers.filter(lawyer => 
       lawyer.specialties.some(s => 
         s.toLowerCase().includes(specialty.toLowerCase())
       )
     );
     
-    // Apply additional sorting if needed
-    if (sortBy === "experience") {
-      filteredLawyers.sort((a, b) => {
-        const aExp = a.yearsOfExperience || 0;
-        const bExp = b.yearsOfExperience || 0;
-        return sortOrder === "desc" ? bExp - aExp : aExp - bExp;
-      });
-    } else if (sortBy === "name") {
-      filteredLawyers.sort((a, b) => {
-        const comparison = a.name.localeCompare(b.name);
-        return sortOrder === "desc" ? -comparison : comparison;
-      });
-    } else if (sortBy === "rating") {
-      filteredLawyers.sort((a, b) => {
-        const aRating = a.rating || 0;
-        const bRating = b.rating || 0;
-        return sortOrder === "desc" ? bRating - aRating : aRating - bRating;
-      });
-    }
+    // Apply sorting based on sortBy parameter
+    filteredLawyers.sort((a, b) => {
+      if (sortBy === "rating") {
+        const aVal = a.rating || 0;
+        const bVal = b.rating || 0;
+        return sortOrder === "desc" ? bVal - aVal : aVal - bVal;
+      } else if (sortBy === "experience") {
+        const aVal = a.yearsOfExperience || 0;
+        const bVal = b.yearsOfExperience || 0;
+        return sortOrder === "desc" ? bVal - aVal : aVal - bVal;
+      } else if (sortBy === "name") {
+        const aVal = a.name.toLowerCase();
+        const bVal = b.name.toLowerCase();
+        return sortOrder === "desc" ? bVal.localeCompare(aVal) : aVal.localeCompare(bVal);
+      } else {
+        const aVal = a.rating || 0;
+        const bVal = b.rating || 0;
+        return sortOrder === "desc" ? bVal - aVal : aVal - bVal;
+      }
+    });
     
     return filteredLawyers.slice(0, limit);
   },
@@ -246,8 +240,8 @@ export const getTopRatedLawyers = query({
     return filteredLawyers.slice(0, limit);
   },
 });
-/
-**
+
+/**
  * Combined filtering for multiple criteria
  */
 export const searchLawyers = query({
@@ -875,8 +869,9 @@ export const getLawyersByConsultationFee = query({
     
     return filteredLawyers.slice(0, limit);
   },
-});/
-**
+});
+
+/**
  * Get lawyer recommendations based on user preferences and location
  */
 export const getRecommendedLawyers = query({
