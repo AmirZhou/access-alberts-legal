@@ -1,0 +1,177 @@
+/**
+ * Emergency Legal Services Data for Alberta
+ * 
+ * This file contains realistic emergency legal services including:
+ * - Family Violence Info Line
+ * - Crisis Lines
+ * - Emergency Legal Aid
+ * - 24/7 hotlines with proper Alberta phone numbers
+ * - Multilingual support information
+ * - Service areas and eligibility requirements
+ */
+
+export const emergencyLegalServices = [
+  {
+    title: "Family Violence Info Line",
+    description: "24/7 confidential support and information for anyone affected by family violence. Provides crisis intervention, safety planning, and referrals to local services.",
+    category: "Emergency Legal Help",
+    type: "service",
+    phone: "310-1818",
+    tags: ["family violence", "emergency", "24/7", "confidential", "crisis intervention", "safety planning"],
+    isEmergency: true,
+    isFree: true,
+    eligibilityRequirements: "Available to anyone affected by family violence",
+    hoursOfOperation: "24 hours a day, 7 days a week",
+    languages: ["English", "French", "Cree", "Arabic", "Mandarin", "Spanish", "Tagalog"],
+    serviceArea: "Province-wide Alberta",
+    createdAt: Date.now(),
+  },
+  
+  {
+    title: "Alberta Crisis Line",
+    description: "24/7 crisis support for anyone experiencing emotional distress, mental health crisis, or suicidal thoughts. Trained counselors provide immediate support and referrals.",
+    category: "Emergency Legal Help",
+    type: "service",
+    phone: "1-877-303-2642",
+    tags: ["crisis", "mental health", "suicide prevention", "24/7", "emotional support"],
+    isEmergency: true,
+    isFree: true,
+    eligibilityRequirements: "Available to anyone in crisis",
+    hoursOfOperation: "24 hours a day, 7 days a week",
+    languages: ["English", "French"],
+    serviceArea: "Province-wide Alberta",
+    createdAt: Date.now(),
+  },
+  
+  {
+    title: "Emergency Legal Aid Hotline",
+    description: "Immediate legal assistance for urgent matters including domestic violence, child protection, and criminal charges. Provides emergency legal advice and court representation.",
+    category: "Emergency Legal Help",
+    type: "service",
+    phone: "1-866-845-3425",
+    email: "emergency@legalaid.ab.ca",
+    tags: ["emergency legal aid", "domestic violence", "child protection", "criminal charges", "court representation"],
+    isEmergency: true,
+    isFree: true,
+    eligibilityRequirements: "Must meet financial eligibility guidelines and have urgent legal matter",
+    hoursOfOperation: "24 hours a day, 7 days a week",
+    languages: ["English", "French", "Spanish", "Mandarin", "Arabic", "Punjabi"],
+    serviceArea: "Province-wide Alberta",
+    createdAt: Date.now(),
+  },
+  
+  {
+    title: "Kids Help Phone",
+    description: "24/7 counseling and support for children and youth. Provides crisis intervention, emotional support, and referrals for legal issues affecting minors.",
+    category: "Emergency Legal Help",
+    type: "service",
+    phone: "1-800-668-6868",
+    url: "https://kidshelpphone.ca",
+    tags: ["youth", "children", "crisis", "24/7", "counseling", "legal issues"],
+    isEmergency: true,
+    isFree: true,
+    eligibilityRequirements: "Available to children and youth up to age 20",
+    hoursOfOperation: "24 hours a day, 7 days a week",
+    languages: ["English", "French"],
+    serviceArea: "Canada-wide including Alberta",
+    createdAt: Date.now(),
+  },
+  
+  {
+    title: "Alberta Elder Abuse Helpline",
+    description: "24/7 support for seniors experiencing abuse, neglect, or exploitation. Provides crisis intervention, safety planning, and legal referrals.",
+    category: "Emergency Legal Help",
+    type: "service",
+    phone: "1-888-372-1221",
+    tags: ["elder abuse", "seniors", "neglect", "exploitation", "24/7", "safety planning"],
+    isEmergency: true,
+    isFree: true,
+    eligibilityRequirements: "Available to seniors and their families",
+    hoursOfOperation: "24 hours a day, 7 days a week",
+    languages: ["English", "French", "Mandarin", "Punjabi"],
+    serviceArea: "Province-wide Alberta",
+    createdAt: Date.now(),
+  },
+  
+  {
+    title: "Emergency Protection Order Assistance",
+    description: "Immediate assistance for obtaining Emergency Protection Orders (EPO) in cases of family violence. Available through courts and police services 24/7.",
+    category: "Emergency Legal Help",
+    type: "service",
+    phone: "911",
+    tags: ["protection order", "EPO", "family violence", "court order", "police assistance"],
+    isEmergency: true,
+    isFree: true,
+    eligibilityRequirements: "Available to victims of family violence requiring immediate protection",
+    hoursOfOperation: "24 hours a day, 7 days a week through police services",
+    languages: ["English", "French", "Translation services available"],
+    serviceArea: "Province-wide Alberta",
+    createdAt: Date.now(),
+  },
+  
+  {
+    title: "Immigration Detention Emergency Line",
+    description: "Emergency legal assistance for individuals facing immigration detention or removal. Provides immediate legal advice and representation for urgent immigration matters.",
+    category: "Emergency Legal Help",
+    type: "service",
+    phone: "1-877-777-9129",
+    email: "immigration.emergency@legalaid.ab.ca",
+    tags: ["immigration", "detention", "removal", "deportation", "emergency legal aid"],
+    isEmergency: true,
+    isFree: true,
+    eligibilityRequirements: "Available to individuals facing immigration detention or removal",
+    hoursOfOperation: "24 hours a day, 7 days a week",
+    languages: ["English", "French", "Spanish", "Arabic", "Mandarin", "Punjabi", "Somali"],
+    serviceArea: "Province-wide Alberta",
+    createdAt: Date.now(),
+  },
+  
+  {
+    title: "Mental Health Crisis Line",
+    description: "24/7 crisis support for individuals experiencing mental health emergencies. Provides immediate support and can assist with involuntary commitment procedures.",
+    category: "Emergency Legal Help",
+    type: "service",
+    phone: "1-877-303-2642",
+    tags: ["mental health", "crisis", "involuntary commitment", "psychiatric emergency", "24/7"],
+    isEmergency: true,
+    isFree: true,
+    eligibilityRequirements: "Available to anyone experiencing mental health crisis",
+    hoursOfOperation: "24 hours a day, 7 days a week",
+    languages: ["English", "French", "Translation services available"],
+    serviceArea: "Province-wide Alberta",
+    createdAt: Date.now(),
+  },
+  
+  {
+    title: "Emergency Tenant Rights Hotline",
+    description: "Emergency assistance for tenants facing illegal eviction, utility disconnection, or unsafe living conditions. Provides immediate legal advice and intervention.",
+    category: "Emergency Legal Help",
+    type: "service",
+    phone: "1-855-310-7368",
+    email: "emergency.housing@legalaid.ab.ca",
+    tags: ["tenant rights", "illegal eviction", "housing emergency", "utility disconnection", "unsafe conditions"],
+    isEmergency: true,
+    isFree: true,
+    eligibilityRequirements: "Available to tenants facing housing emergencies",
+    hoursOfOperation: "24 hours a day, 7 days a week",
+    languages: ["English", "French", "Spanish", "Arabic"],
+    serviceArea: "Province-wide Alberta",
+    createdAt: Date.now(),
+  },
+  
+  {
+    title: "Child Protection Emergency Line",
+    description: "24/7 reporting line for child abuse and neglect. Provides immediate intervention and legal support for child protection matters.",
+    category: "Emergency Legal Help",
+    type: "service",
+    phone: "1-800-387-5437",
+    tags: ["child protection", "child abuse", "neglect", "reporting", "intervention", "24/7"],
+    isEmergency: true,
+    isFree: true,
+    eligibilityRequirements: "Available to anyone reporting child abuse or neglect",
+    hoursOfOperation: "24 hours a day, 7 days a week",
+    languages: ["English", "French", "Translation services available"],
+    serviceArea: "Province-wide Alberta",
+    createdAt: Date.now(),
+  }
+];

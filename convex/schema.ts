@@ -68,7 +68,7 @@ export default defineSchema({
     title: v.string(),
     description: v.string(),
     category: v.string(),
-    type: v.string(), // "resource", "guide", "form"
+    type: v.string(), // "resource", "guide", "form", "service"
     url: v.optional(v.string()),
     phone: v.optional(v.string()),
     email: v.optional(v.string()),
@@ -76,8 +76,22 @@ export default defineSchema({
     tags: v.array(v.string()),
     isEmergency: v.boolean(),
     isFree: v.boolean(),
+    eligibilityRequirements: v.optional(v.string()),
+    hoursOfOperation: v.optional(v.string()),
+    languages: v.optional(v.array(v.string())),
+    serviceArea: v.optional(v.string()), // Calgary, Edmonton, Province-wide, etc.
+    lastUpdated: v.optional(v.number()),
     createdAt: v.number(),
-  }),
+  }).index("by_category", ["category"])
+    .index("by_emergency", ["isEmergency"])
+    .index("by_free", ["isFree"])
+    .index("by_type", ["type"])
+    .index("by_service_area", ["serviceArea"])
+    .index("by_category_and_emergency", ["category", "isEmergency"])
+    .index("by_category_and_free", ["category", "isFree"])
+    .index("by_emergency_and_free", ["isEmergency", "isFree"])
+    .index("by_category_and_service_area", ["category", "serviceArea"])
+    .index("by_emergency_and_service_area", ["isEmergency", "serviceArea"]),
   
   lawyers: defineTable({
     name: v.string(),
@@ -93,7 +107,11 @@ export default defineSchema({
     languages: v.array(v.string()),
     yearsOfExperience: v.optional(v.number()),
     createdAt: v.number(),
-  }),
+  }).index("by_legal_aid", ["acceptsLegalAid"])
+    .index("by_rating", ["rating"])
+    .index("by_name", ["name"])
+    .index("by_legal_aid_and_rating", ["acceptsLegalAid", "rating"])
+    .index("by_experience", ["yearsOfExperience"]),
   
   legalAidServices: defineTable({
     name: v.string(),
@@ -110,7 +128,11 @@ export default defineSchema({
     appointmentRequired: v.boolean(),
     languages: v.array(v.string()),
     createdAt: v.number(),
-  }),
+  }).index("by_service_type", ["serviceType"])
+    .index("by_walk_in", ["isWalkInAvailable"])
+    .index("by_appointment", ["appointmentRequired"])
+    .index("by_service_type_and_walk_in", ["serviceType", "isWalkInAvailable"])
+    .index("by_name", ["name"]),
   
   categories: defineTable({
     name: v.string(),
@@ -118,6 +140,13 @@ export default defineSchema({
     icon: v.string(),
     color: v.string(),
     isEmergency: v.boolean(),
+    albertaSpecificInfo: v.optional(v.string()),
+    commonIssues: v.array(v.string()),
+    relatedStatutes: v.optional(v.array(v.string())),
+    governmentResources: v.optional(v.array(v.string())),
+    priorityLevel: v.optional(v.number()), // 1-5, with 1 being highest priority
     createdAt: v.number(),
-  }),
+  }).index("by_emergency", ["isEmergency"])
+    .index("by_name", ["name"])
+    .index("by_priority", ["priorityLevel"]),
 });

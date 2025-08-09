@@ -13,6 +13,7 @@ export const seedAll = mutation({
           icon: "warning",
           color: "#F44336",
           isEmergency: true,
+          commonIssues: ["Family violence", "Criminal charges", "Emergency protection orders", "Crisis situations"],
           createdAt: Date.now(),
         },
         {
@@ -21,6 +22,7 @@ export const seedAll = mutation({
           icon: "home",
           color: "#739877",
           isEmergency: false,
+          commonIssues: ["Divorce", "Child custody", "Spousal support", "Family violence", "Adoption"],
           createdAt: Date.now(),
         },
         {
@@ -29,6 +31,7 @@ export const seedAll = mutation({
           icon: "shield",
           color: "#739877",
           isEmergency: false,
+          commonIssues: ["Criminal charges", "Bail applications", "Court representation", "DUI", "Assault"],
           createdAt: Date.now(),
         },
         {
@@ -37,6 +40,7 @@ export const seedAll = mutation({
           icon: "briefcase",
           color: "#739877",
           isEmergency: false,
+          commonIssues: ["Wrongful dismissal", "Workplace harassment", "Employment standards", "Wage disputes"],
           createdAt: Date.now(),
         },
         {
@@ -45,6 +49,7 @@ export const seedAll = mutation({
           icon: "home",
           color: "#739877",
           isEmergency: false,
+          commonIssues: ["Eviction notices", "Rent disputes", "Security deposits", "Repairs and maintenance"],
           createdAt: Date.now(),
         },
         {
@@ -53,6 +58,7 @@ export const seedAll = mutation({
           icon: "globe",
           color: "#739877",
           isEmergency: false,
+          commonIssues: ["Visa applications", "Refugee claims", "Citizenship applications", "Work permits"],
           createdAt: Date.now(),
         },
         {
@@ -61,6 +67,7 @@ export const seedAll = mutation({
           icon: "medical",
           color: "#739877",
           isEmergency: false,
+          commonIssues: ["Motor vehicle accidents", "Slip and fall", "Insurance claims", "Medical malpractice"],
           createdAt: Date.now(),
         },
         {
@@ -69,6 +76,7 @@ export const seedAll = mutation({
           icon: "heart",
           color: "#739877",
           isEmergency: false,
+          commonIssues: ["Financial eligibility", "Application process", "Service areas", "Legal representation"],
           createdAt: Date.now(),
         },
       ];

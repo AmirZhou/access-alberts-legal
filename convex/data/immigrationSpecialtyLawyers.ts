@@ -1,0 +1,86 @@
+/**
+ * Immigration and Other Specialty Lawyer Profiles for Alberta
+ * Realistic but fictional lawyer profiles specializing in immigration, real estate, and business law
+ */
+
+export const immigrationSpecialtyLawyers = [
+  {
+    name: "Priya Sharma",
+    firm: "Sharma Immigration Law",
+    specialties: ["Immigration Law", "Refugee Claims", "Citizenship Applications", "Family Reunification"],
+    phone: "403-555-4456",
+    email: "priya@sharmaimmigration.ca",
+    address: "1357 17th Avenue SW, Calgary, AB T2T 0E3",
+    website: "https://www.sharmaimmigration.ca",
+    rating: 4.8,
+    reviewCount: 145,
+    acceptsLegalAid: true,
+    languages: ["English", "Hindi", "Punjabi", "Urdu", "French"],
+    yearsOfExperience: 13,
+    createdAt: Date.now(),
+  },
+  
+  {
+    name: "Hassan Al-Rashid",
+    firm: "Al-Rashid Immigration Services",
+    specialties: ["Immigration Law", "Refugee Protection", "Work Permits", "Study Permits"],
+    phone: "780-555-5567",
+    email: "hassan@alrashidimmigration.ca",
+    address: "9876 Jasper Avenue, Edmonton, AB T5J 2W1",
+    website: "https://www.alrashidimmigration.ca",
+    rating: 4.6,
+    reviewCount: 98,
+    acceptsLegalAid: true,
+    languages: ["English", "Arabic", "French", "Farsi"],
+    yearsOfExperience: 11,
+    createdAt: Date.now(),
+  },
+  
+  {
+    name: "Margaret Stewart",
+    firm: "Stewart Real Estate Law",
+    specialties: ["Real Estate Law", "Property Transactions", "Commercial Real Estate", "Landlord-Tenant"],
+    phone: "403-555-6678",
+    email: "margaret@stewartrealestate.ca",
+    address: "2468 4th Street SW, Calgary, AB T2S 1X1",
+    website: "https://www.stewartrealestate.ca",
+    rating: 4.7,
+    reviewCount: 156,
+    acceptsLegalAid: false,
+    languages: ["English", "French"],
+    yearsOfExperience: 20,
+    createdAt: Date.now(),
+  },
+  
+  {
+    name: "Kevin Liu",
+    firm: "Liu Business Law",
+    specialties: ["Business Law", "Corporate Law", "Business Incorporation", "Contract Law"],
+    phone: "780-555-7789",
+    email: "kevin@liubusiness.ca",
+    address: "5432 Calgary Trail, Edmonton, AB T6H 4J8",
+    website: "https://www.liubusiness.ca",
+    rating: 4.5,
+    reviewCount: 87,
+    acceptsLegalAid: false,
+    languages: ["English", "Mandarin", "Cantonese"],
+    yearsOfExperience: 15,
+    createdAt: Date.now(),
+  },
+  
+  {
+    name: "Elena Popovic",
+    firm: "Popovic Immigration & Family Law",
+    specialties: ["Immigration Law", "Citizenship Applications", "Sponsorship Appeals", "Family Law"],
+    phone: "403-555-8890",
+    email: "elena@popoviclaw.ca",
+    address: "7890 Centre Street N, Calgary, AB T2K 0X7",
+    website: "https://www.popoviclaw.ca",
+    rating: 4.9,
+    reviewCount: 167,
+    acceptsLegalAid: true,
+    languages: ["English", "Serbian", "Croatian", "Bosnian", "French"],
+    yearsOfExperience: 17,
+    createdAt: Date.now(),
+  },
+];
