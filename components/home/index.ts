@@ -6,6 +6,9 @@ export * from './types';
 // Export all data
 export * from './data';
 
+// Export navigation utilities
+export * from './navigation';
+
 // Component exports - these will be uncommented as components are implemented
 export { HeaderSection } from './HeaderSection';
 export { SearchInput } from './SearchInput';

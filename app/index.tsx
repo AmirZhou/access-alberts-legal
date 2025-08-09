@@ -1,3 +1,4 @@
+import React from "react";
 import { SignIn } from "@/app/(onBoarding)/SignIn";
 import { api } from "@/convex/_generated/api";
 import { useAuthActions } from "@convex-dev/auth/react";
@@ -35,6 +36,14 @@ export default function Index() {
 function Content() {
   const viewer = useQuery(api.users.viewer);
   const { signOut } = useAuthActions();
+  
+  // Navigate to home screen when authenticated
+  React.useEffect(() => {
+    if (viewer) {
+      router.replace('/(tabs)/home' as any);
+    }
+  }, [viewer]);
+
   return (
     <View marginTop="$4" gap="$4" alignItems="center">
       <Text>Viewer: {viewer?.email}</Text>
