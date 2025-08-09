@@ -33,6 +33,15 @@
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "5a9d7723-77b0-4b24-a5a6-42f24f130083"
+      }
+    },
+    "owner": "amirzhou"
   }
 }
