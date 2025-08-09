@@ -72,9 +72,28 @@ npm run lint
 - Email: `AUTH_RESEND_KEY`, `AUTH_EMAIL`
 - SMS: `AUTH_TWILIO_ACCOUNT_SID`, `AUTH_TWILIO_AUTH_TOKEN`, `AUTH_TWILIO_FROM_NUMBER`, `AUTH_TWILIO_SERVICE_SID`
 
+## Project Migration Context
+
+This project is the **target destination** for migrating from the **Access Alberta Legal (AAL)** project:
+
+- **Source Project**: `~/projs/mobile-class/aal` - Original legal help app with broken auth flow and basic React Native styling
+- **Target Project**: `~/projs/expo-convex-auth` - This project with working Convex Auth and Tamagui UI library
+- **Migration Goal**: Gradually migrate features from the AAL project to this project while:
+  - Maintaining the working authentication system
+  - Converting all styling from React Native StyleSheet to Tamagui components
+  - Preserving the legal help app functionality and content
+  - Improving UI consistency and maintainability with Tamagui
+
+### Migration Status
+- ✅ Authentication system working (Google OAuth functional)
+- ✅ Basic Home component with carousel implemented using Tamagui
+- 🔄 Ongoing: Migrating remaining AAL features to this codebase
+
 ## Development Notes
 
 - Always start `npx convex dev` before starting the Expo development server
 - The app uses conditional rendering based on authentication state via `<Authenticated>` and `<Unauthenticated>` components
 - Authentication state is managed by Convex Auth and persisted via SecureStore on mobile/localStorage on web
 - All auth providers are configured in `convex/auth.ts` and can be easily enabled/disabled
+- **UI Framework**: Use Tamagui components and styling throughout - avoid React Native StyleSheet objects
+- When migrating features from AAL project, always convert styling to Tamagui patterns

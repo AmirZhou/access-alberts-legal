@@ -14,6 +14,7 @@ import type {
   FunctionReference,
 } from "convex/server";
 import type * as auth from "../auth.js";
+import type * as categories from "../categories.js";
 import type * as http from "../http.js";
 import type * as legalResources from "../legalResources.js";
 import type * as otp_ResendOTP from "../otp/ResendOTP.js";
@@ -22,6 +23,7 @@ import type * as otp_TwilioSDK from "../otp/TwilioSDK.js";
 import type * as otp_VerificationCodeEmail from "../otp/VerificationCodeEmail.js";
 import type * as passwordReset_PasswordResetEmail from "../passwordReset/PasswordResetEmail.js";
 import type * as passwordReset_ResendOTPPasswordReset from "../passwordReset/ResendOTPPasswordReset.js";
+import type * as seedData from "../seedData.js";
 import type * as users from "../users.js";
 
 /**
@@ -34,6 +36,7 @@ import type * as users from "../users.js";
  */
 declare const fullApi: ApiFromModules<{
   auth: typeof auth;
+  categories: typeof categories;
   http: typeof http;
   legalResources: typeof legalResources;
   "otp/ResendOTP": typeof otp_ResendOTP;
@@ -42,6 +45,7 @@ declare const fullApi: ApiFromModules<{
   "otp/VerificationCodeEmail": typeof otp_VerificationCodeEmail;
   "passwordReset/PasswordResetEmail": typeof passwordReset_PasswordResetEmail;
   "passwordReset/ResendOTPPasswordReset": typeof passwordReset_ResendOTPPasswordReset;
+  seedData: typeof seedData;
   users: typeof users;
 }>;
 export declare const api: FilterApi<
