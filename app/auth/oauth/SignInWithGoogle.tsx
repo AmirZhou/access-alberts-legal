@@ -7,6 +7,7 @@ import { openAuthSessionAsync } from "expo-web-browser";
 import { Platform } from "react-native";
 
 const redirectTo = makeRedirectUri();
+console.log('Generated redirectTo:', redirectTo);
 
 export function SignInWithGoogle() {
   const { signIn } = useAuthActions();
