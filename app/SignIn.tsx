@@ -8,6 +8,7 @@ import { SignInFormEmailLink } from "./auth/SignInFormEmailLink";
 import { Password } from "./auth/password/Password";
 import { Dimensions } from "react-native";
 
+// this component from author is now for reference, not imported in the flow
 export function SignIn() {
   const dims = Dimensions.get("screen");
   return (

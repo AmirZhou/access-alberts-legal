@@ -1,4 +1,4 @@
-import { SignIn } from "@/app/SignIn";
+import { SignIn } from "@/app/(onBoarding)/SignIn";
 import { api } from "@/convex/_generated/api";
 import { useAuthActions } from "@convex-dev/auth/react";
 import { Authenticated, Unauthenticated, useQuery } from "convex/react";
@@ -24,6 +24,7 @@ export default function Index() {
       <Unauthenticated>
         <SignIn />
       </Unauthenticated>
+
       <Authenticated>
         <Content />
       </Authenticated>
@@ -37,8 +38,8 @@ function Content() {
   return (
     <View marginTop="$4" gap="$4" alignItems="center">
       <Text>Viewer: {viewer?.email}</Text>
-      
-      <Button 
+
+      <Button
         size="$4"
         backgroundColor="$red9"
         color="white"
@@ -46,9 +47,9 @@ function Content() {
         icon={<Ionicons name="warning" size={20} color="white" />}
         pressStyle={{ backgroundColor: "$red10" }}
       >
-        Emergency Legal Help
+        Emergency Legal Helps
       </Button>
-      
+
       <Button themeInverse onPress={() => signOut()}>
         Sign out
       </Button>

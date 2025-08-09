@@ -1,7 +1,7 @@
 import { Stack } from "expo-router";
 import { ConvexReactClient } from "convex/react";
-import * as SecureStore from "expo-secure-store";
 import { ConvexAuthProvider } from "@convex-dev/auth/react";
+import * as SecureStore from "expo-secure-store";
 import { TamaguiProvider, createTamagui } from "tamagui";
 import { config } from "@tamagui/config/v3";
 import { Toasts } from "./Toasts";

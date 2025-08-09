@@ -11,7 +11,7 @@ export function SignInWithReset() {
     <View>
       {step === "signIn" ? (
         <>
-          <H2>Sign in or create an account</H2>
+          {/* <H2>Sign in or create an account</H2> */}
           <SignInWithPassword
             provider="password-with-reset"
             handlePasswordReset={() => setStep("forgot")}
