@@ -3,12 +3,24 @@ import { SignIn } from "@/app/(onBoarding)/SignIn";
 import { api } from "@/convex/_generated/api";
 import { useAuthActions } from "@convex-dev/auth/react";
 import { Authenticated, Unauthenticated, useQuery } from "convex/react";
-import { Keyboard, Pressable, Text } from "react-native";
-import { Button, View } from "tamagui";
+import { Keyboard, Pressable, Text, ActivityIndicator } from "react-native";
+import { Button, View, YStack } from "tamagui";
 import { router } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
+import * as SplashScreen from "expo-splash-screen";
 
 export default function Index() {
+  // Hide splash screen for unauthenticated users after a brief moment
+  React.useEffect(() => {
+    const timer = setTimeout(() => {
+      SplashScreen.hideAsync().catch(() => {
+        // Fail silently if splash screen is already hidden
+      });
+    }, 500);
+    
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
     <Pressable
       onPress={(event) => {
@@ -36,14 +48,33 @@ export default function Index() {
 function Content() {
   const viewer = useQuery(api.users.viewer);
   const { signOut } = useAuthActions();
+  const [isNavigating, setIsNavigating] = React.useState(false);
   
-  // Navigate to home screen when authenticated
+  // Navigate to home screen when authenticated and data is loaded
   React.useEffect(() => {
-    if (viewer) {
-      router.replace('/(tabs)/home' as any);
+    if (viewer && !isNavigating) {
+      setIsNavigating(true);
+      // Hide splash screen before navigating
+      SplashScreen.hideAsync().then(() => {
+        router.replace('/(tabs)/home' as any);
+      }).catch(() => {
+        // If splash screen fails, still navigate
+        router.replace('/(tabs)/home' as any);
+      });
     }
-  }, [viewer]);
+  }, [viewer, isNavigating]);
 
+  // Show loading state while checking authentication or navigating
+  if (!viewer || isNavigating) {
+    return (
+      <YStack flex={1} justifyContent="center" alignItems="center" gap="$4">
+        <ActivityIndicator size="large" />
+        <Text>Loading...</Text>
+      </YStack>
+    );
+  }
+
+  // This should rarely be seen since we navigate away immediately
   return (
     <View marginTop="$4" gap="$4" alignItems="center">
       <Text>Viewer: {viewer?.email}</Text>

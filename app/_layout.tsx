@@ -5,6 +5,11 @@ import * as SecureStore from "expo-secure-store";
 import { TamaguiProvider, createTamagui } from "tamagui";
 import { config } from "@tamagui/config/v3";
 import { Toasts } from "./Toasts";
+import * as SplashScreen from "expo-splash-screen";
+import { useEffect } from "react";
+
+// Keep the splash screen visible while we fetch resources
+SplashScreen.preventAutoHideAsync();
 
 const convex = new ConvexReactClient(process.env.EXPO_PUBLIC_CONVEX_URL!, {
   unsavedChangesWarning: false,
@@ -25,6 +30,11 @@ const secureStorage = {
 const tamaguiConfig = createTamagui(config);
 
 export default function RootLayout() {
+  useEffect(() => {
+    // We'll let the index.tsx handle splash screen hiding
+    // to ensure proper authentication flow timing
+  }, []);
+
   return (
     <TamaguiProvider config={tamaguiConfig}>
       <Toasts>

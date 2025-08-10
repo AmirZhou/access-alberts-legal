@@ -106,3 +106,7 @@ This project is the **target destination** for migrating from the **Access Alber
 - Project uses TypeScript with strict type checking enabled
 - Convex functions are located in `convex/` directory with their own TypeScript configuration
 - todo 1: I want the user to login everytime to test my convex auth.
+- todo 2: I want to add according component to the help session, it must be clear design, and uses third party library.
+- todo 3: the help page should have a AI chatbot ICON that when click, opens a sheet which will be the placeholder for future AI communication feature
+- todo 4: the app should use a proper splash screen, and should stay on the login/signup page before going to the home page
+- todo 5: update the profile tab include the signout component that is already implmeted so that the user can logout
