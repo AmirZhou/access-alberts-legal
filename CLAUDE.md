@@ -105,3 +105,4 @@ This project is the **target destination** for migrating from the **Access Alber
 - Tests use Jest with jest-expo preset
 - Project uses TypeScript with strict type checking enabled
 - Convex functions are located in `convex/` directory with their own TypeScript configuration
+- todo 1: I want the user to login everytime to test my convex auth.

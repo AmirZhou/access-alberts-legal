@@ -7,22 +7,17 @@ import {
   SectionTitle,
   QuickAccessCarousel,
   LegalResourcesGrid,
-  BottomTabBar,
-  HomeScreenProps,
   QuickAccessItem,
   LegalResource,
-  TabItem,
   quickAccessData,
-  legalResourcesData,
-  tabsData
+  legalResourcesData
 } from '../../components/home';
-import { navigateToRoute, navigateToTab } from '../../components/home/navigation';
 
 /**
  * Main HomeScreen component that serves as the entry point for the Access Alberta Legal app
  * Implements a responsive scrollable layout with header, search, and content sections
  */
-export default function HomeScreen(props: HomeScreenProps) {
+export default function HomeScreen() {
   const router = useRouter();
   const [searchQuery, setSearchQuery] = useState('');
   const media = useMedia();
@@ -77,33 +72,19 @@ export default function HomeScreen(props: HomeScreenProps) {
   };
 
   const handleQuickAccessPress = (item: QuickAccessItem) => {
-    console.log('Navigating to quick access item:', item.title);
-    navigateToRoute(item.route, {
-      fallbackRoute: '/(tabs)/home',
-      onError: (error) => {
-        console.error('Failed to navigate to quick access item:', error);
-      }
-    });
+    try {
+      router.push(item.route as any);
+    } catch (error) {
+      console.error('Failed to navigate to quick access item:', error);
+    }
   };
 
   const handleLegalResourcePress = (resource: LegalResource) => {
-    console.log('Navigating to legal resource:', resource.title);
-    navigateToRoute(resource.route, {
-      fallbackRoute: '/(tabs)/home',
-      onError: (error) => {
-        console.error('Failed to navigate to legal resource:', error);
-      }
-    });
-  };
-
-  const handleTabPress = (tab: TabItem) => {
-    console.log('Navigating to tab:', tab.label);
-    navigateToTab(tab.route, {
-      fallbackRoute: '/(tabs)/home',
-      onError: (error) => {
-        console.error('Failed to navigate to tab:', error);
-      }
-    });
+    try {
+      router.push(resource.route as any);
+    } catch (error) {
+      console.error('Failed to navigate to legal resource:', error);
+    }
   };
 
   return (
@@ -148,12 +129,6 @@ export default function HomeScreen(props: HomeScreenProps) {
           />
         </YStack>
       </ScrollView>
-
-      {/* Bottom Tab Bar */}
-      <BottomTabBar
-        tabs={tabsData}
-        onTabPress={handleTabPress}
-      />
     </View>
   );
 }
