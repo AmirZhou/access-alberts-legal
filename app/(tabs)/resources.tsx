@@ -15,13 +15,14 @@ import {
   Spinner,
   useMedia
 } from 'tamagui';
-import { useQuery } from 'convex/react';
+import { useQuery, useMutation } from 'convex/react';
 import { api } from '@/convex/_generated/api';
 import { Ionicons } from '@expo/vector-icons';
 import { Linking, Alert, RefreshControl } from 'react-native';
 import ErrorBoundary, { useErrorHandler } from '@/components/ErrorBoundary';
+import { useAuthActions } from "@convex-dev/auth/react";
 
-type FilterType = 'all' | 'free' | 'emergency' | 'guides' | 'forms' | 'services';
+type FilterType = 'all' | 'free' | 'emergency' | 'guides' | 'forms' | 'services' | 'favorites';
 
 interface ResourceItem {
   _id: string;
@@ -56,9 +57,40 @@ function ResourcesScreenContent() {
   const allResources = useQuery(api.legalResources.getAll);
   const freeResources = useQuery(api.legalResources.getFreeResources);
   const emergencyResources = useQuery(api.legalResources.getEmergency);
+  const userFavorites = useQuery(api.userFavorites.getUserFavorites, { itemType: "legalResource" });
+  
+  // Advanced search query when user is searching
+  const searchResults = useQuery(
+    api.legalResources.searchResources,
+    searchQuery.length > 2 ? {
+      searchTerm: searchQuery,
+      category: activeFilter !== 'all' && activeFilter !== 'favorites' ? activeFilter : undefined,
+      isEmergency: activeFilter === 'emergency' ? true : undefined,
+      isFree: activeFilter === 'free' ? true : undefined,
+      type: ['guides', 'forms', 'services'].includes(activeFilter) ? activeFilter : undefined,
+    } : "skip"
+  );
+
+  // Convex mutations for user interactions
+  const addFavorite = useMutation(api.userFavorites.addFavorite);
+  const removeFavoriteByItem = useMutation(api.userFavorites.removeFavoriteByItem);
+  const recordSearch = useMutation(api.userSearchHistory.recordSearch);
 
   // Filter data based on active filter
   const filteredResources = useMemo(() => {
+    // Use search results if user is actively searching
+    if (searchQuery.length > 2 && searchResults) {
+      const favoriteIds = userFavorites?.map(fav => fav.itemId) || [];
+      
+      // Apply favorites filter to search results if needed
+      if (activeFilter === 'favorites') {
+        return searchResults.filter(r => favoriteIds.includes(r._id));
+      }
+      
+      return searchResults;
+    }
+    
+    // Otherwise use regular filtering
     let resources: ResourceItem[] = [];
     
     switch (activeFilter) {
@@ -77,12 +109,16 @@ function ResourcesScreenContent() {
       case 'services':
         resources = (allResources || []).filter(r => r.type === 'service');
         break;
+      case 'favorites':
+        const favoriteIds = userFavorites?.map(fav => fav.itemId) || [];
+        resources = (allResources || []).filter(r => favoriteIds.includes(r._id));
+        break;
       default:
         resources = allResources || [];
     }
 
-    // Apply search filter
-    if (searchQuery) {
+    // Apply simple search filter for short queries
+    if (searchQuery && searchQuery.length <= 2) {
       return resources.filter(resource =>
         resource.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
         resource.description.toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -92,7 +128,7 @@ function ResourcesScreenContent() {
     }
 
     return resources;
-  }, [allResources, freeResources, emergencyResources, activeFilter, searchQuery]);
+  }, [allResources, freeResources, emergencyResources, userFavorites, searchResults, activeFilter, searchQuery]);
 
   // Loading state
   if (allResources === undefined) {
@@ -106,6 +142,14 @@ function ResourcesScreenContent() {
     );
   }
 
+  // Show loading indicator when searching
+  const isSearching = searchQuery.length > 2 && searchResults === undefined;
+
+  // Helper function to check if resource is favorited
+  const isFavorited = (resourceId: string) => {
+    return userFavorites?.some(fav => fav.itemId === resourceId) || false;
+  };
+
   // Handlers
   const handleRefresh = async () => {
     setRefreshing(true);
@@ -113,8 +157,44 @@ function ResourcesScreenContent() {
     setTimeout(() => setRefreshing(false), 1000);
   };
 
-  const handleCall = (phone: string) => {
+  const handleToggleFavorite = async (resource: ResourceItem) => {
     try {
+      if (isFavorited(resource._id)) {
+        await removeFavoriteByItem({ itemId: resource._id });
+      } else {
+        await addFavorite({
+          itemType: "legalResource",
+          itemId: resource._id,
+          tags: resource.tags.slice(0, 5), // Limit to 5 tags
+        });
+      }
+    } catch (error) {
+      console.error('Failed to toggle favorite:', error);
+      handleError(new Error('Failed to update favorites'));
+    }
+  };
+
+  const handleResourceClick = async (resource: ResourceItem) => {
+    try {
+      // Record search interaction for analytics
+      await recordSearch({
+        searchType: "resource",
+        searchQuery: searchQuery || undefined,
+        filters: {
+          category: activeFilter !== 'all' ? activeFilter : undefined,
+        },
+        resultsCount: filteredResources.length,
+        clickedResults: [resource._id],
+      });
+    } catch (error) {
+      console.warn('Failed to record search interaction:', error);
+      // Don't block user interaction for analytics failure
+    }
+  };
+
+  const handleCall = async (phone: string, resource: ResourceItem) => {
+    try {
+      await handleResourceClick(resource);
       const cleanPhone = phone.replace(/[^\d-]/g, '');
       Linking.openURL(`tel:${cleanPhone}`);
     } catch (error) {
@@ -123,8 +203,9 @@ function ResourcesScreenContent() {
     }
   };
 
-  const handleEmail = (email: string) => {
+  const handleEmail = async (email: string, resource: ResourceItem) => {
     try {
+      await handleResourceClick(resource);
       Linking.openURL(`mailto:${email}`);
     } catch (error) {
       console.error('Failed to open email client:', error);
@@ -132,8 +213,9 @@ function ResourcesScreenContent() {
     }
   };
 
-  const handleWebsite = (url: string) => {
+  const handleWebsite = async (url: string, resource: ResourceItem) => {
     try {
+      await handleResourceClick(resource);
       if (url.startsWith('http://') || url.startsWith('https://')) {
         Linking.openURL(url);
       } else {
@@ -145,8 +227,9 @@ function ResourcesScreenContent() {
     }
   };
 
-  const handleAddress = (address: string) => {
+  const handleAddress = async (address: string, resource: ResourceItem) => {
     try {
+      await handleResourceClick(resource);
       const encodedAddress = encodeURIComponent(address);
       Linking.openURL(`https://maps.google.com/?q=${encodedAddress}`);
     } catch (error) {
@@ -180,7 +263,7 @@ function ResourcesScreenContent() {
       <Card.Header>
         <XStack alignItems="flex-start" gap="$3">
           <YStack flex={1} gap="$2">
-            {/* Title and Emergency Badge */}
+            {/* Title, Emergency Badge, and Favorite Button */}
             <XStack alignItems="center" gap="$2">
               <H4 color="$color" flex={1} numberOfLines={2}>
                 {resource.title}
@@ -199,6 +282,22 @@ function ResourcesScreenContent() {
                   </Text>
                 </View>
               )}
+              <Button
+                size="$3"
+                circular
+                variant="outlined"
+                backgroundColor="transparent"
+                borderColor="transparent"
+                onPress={() => handleToggleFavorite(resource)}
+                icon={
+                  <Ionicons 
+                    name={isFavorited(resource._id) ? "heart" : "heart-outline"} 
+                    size={20} 
+                    color={isFavorited(resource._id) ? "#FF6B6B" : "gray"} 
+                  />
+                }
+                pressStyle={{ backgroundColor: "$gray3" }}
+              />
             </XStack>
 
             {/* Category and Type */}
@@ -259,7 +358,7 @@ function ResourcesScreenContent() {
             <Button
               size="$3"
               variant="outlined"
-              onPress={() => handleCall(resource.phone!)}
+              onPress={() => handleCall(resource.phone!, resource)}
               icon={<Ionicons name="call" size={16} color="#007AFF" />}
               flex={1}
               minWidth="$8"
@@ -271,7 +370,7 @@ function ResourcesScreenContent() {
             <Button
               size="$3"
               variant="outlined"
-              onPress={() => handleEmail(resource.email!)}
+              onPress={() => handleEmail(resource.email!, resource)}
               icon={<Ionicons name="mail" size={16} color="#007AFF" />}
               flex={1}
               minWidth="$8"
@@ -283,7 +382,7 @@ function ResourcesScreenContent() {
             <Button
               size="$3"
               variant="outlined"
-              onPress={() => handleWebsite(resource.url!)}
+              onPress={() => handleWebsite(resource.url!, resource)}
               icon={<Ionicons name="globe" size={16} color="#007AFF" />}
               flex={1}
               minWidth="$8"
@@ -295,7 +394,7 @@ function ResourcesScreenContent() {
             <Button
               size="$3"
               variant="outlined"
-              onPress={() => handleAddress(resource.address!)}
+              onPress={() => handleAddress(resource.address!, resource)}
               icon={<Ionicons name="location" size={16} color="#007AFF" />}
               flex={1}
               minWidth="$8"
@@ -360,6 +459,7 @@ function ResourcesScreenContent() {
               <FilterButton filter="all" label="All" icon="list" />
               <FilterButton filter="emergency" label="Emergency" icon="warning" />
               <FilterButton filter="free" label="Free" icon="checkmark-circle" />
+              <FilterButton filter="favorites" label="Favorites" icon="heart" />
               <FilterButton filter="guides" label="Guides" icon="book" />
               <FilterButton filter="forms" label="Forms" icon="document" />
               <FilterButton filter="services" label="Services" icon="business" />
@@ -367,11 +467,16 @@ function ResourcesScreenContent() {
           </ScrollView>
 
           {/* Results Count */}
-          <Text fontSize="$3" color="$gray10">
-            {filteredResources.length} resource{filteredResources.length !== 1 ? 's' : ''} found
-            {activeFilter !== 'all' && ` in ${activeFilter}`}
-            {searchQuery && ` for "${searchQuery}"`}
-          </Text>
+          <XStack alignItems="center" gap="$2">
+            {isSearching && <Spinner size="small" />}
+            <Text fontSize="$3" color="$gray10">
+              {isSearching ? 'Searching...' : (
+                `${filteredResources.length} resource${filteredResources.length !== 1 ? 's' : ''} found`
+              )}
+              {!isSearching && activeFilter !== 'all' && ` in ${activeFilter}`}
+              {!isSearching && searchQuery && ` for "${searchQuery}"`}
+            </Text>
+          </XStack>
 
           {/* Resources List */}
           {filteredResources.length > 0 ? (
