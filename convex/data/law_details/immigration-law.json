@@ -1,0 +1,324 @@
+{
+    "legalAreaDetail": {
+      "slug": "immigration-law",
+      "title": "Immigration Law",
+      "shortDescription": "Rules for moving to, working in, or becoming a citizen of Canada. Includes visas, permits, and permanent residence.",
+      "fullDescription": "Immigration law covers how foreign nationals can enter and stay in Canada. This is mostly managed by the federal government through Immigration, Refugees and Citizenship Canada (IRCC). They handle applications for visiting, working, studying, and permanent residence (PR).\n\nHowever, Alberta has a special program to help bring skilled workers to the province. It's called the Alberta Advantage Immigration Program (AAIP). If you have skills or a job offer that Alberta needs, you might be able to use this program to get nominated for permanent residence.\n\nThis area of law is very complex with strict rules and deadlines. Mistakes on an application can cause long delays or a refusal. It's important to understand your options, whether you're coming to work, join family, or make Canada your new home.",
+      "urgencyLevel": "high",
+      "complexity": "complex",
+      "estimatedReadTime": 12,
+      "lastUpdated": "2025-08-10",
+      "reviewedBy": "Gemini, AI Legal Assistant",
+      "tags": ["immigration", "visa", "permanent residence", "citizenship", "work permit", "study permit", "refugee", "AAIP", "express entry"],
+      "relatedAreas": ["employment-law", "family-law", "business-law"],
+      "isActive": true
+    },
+    "keyConsiderations": [
+      {
+        "title": "Federal vs. Provincial Programs",
+        "description": "Most immigration is federal, but Alberta has its own program (AAIP) to nominate people with skills the province needs.",
+        "importance": "critical",
+        "icon": "business-outline",
+        "expandedContent": "Canada's federal government makes the final decision on who becomes a permanent resident. However, provinces can 'nominate' people they want to live there through a Provincial Nominee Program (PNP). Alberta's program is the AAIP. Getting a provincial nomination gives you a very strong advantage when applying for permanent residence with the federal government.",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "Deadlines are Strict",
+        "description": "Missing a deadline to apply, submit documents, or respond to a request can end your application.",
+        "importance": "critical",
+        "icon": "calendar-outline",
+        "expandedContent": "Immigration applications have many strict deadlines. This could be the date your current status expires, the deadline to accept an Invitation to Apply (ITA), or a date given by an officer to provide more information. Missing these dates usually means your application is refused with no exceptions. Always track your dates carefully.",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "Honesty is Crucial",
+        "description": "Providing false information (misrepresentation), even by accident, can get you banned from Canada for 5 years.",
+        "importance": "critical",
+        "icon": "shield-checkmark-outline",
+        "expandedContent": "You must be truthful in all your answers and documents. Hiding information or providing false documents is called misrepresentation. The penalty is severe: your application will be refused, and you could be banned from applying to come to Canada for five years. If you're unsure how to answer a question, it's better to explain your situation than to guess or hide information.",
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "title": "Know Your Status",
+        "description": "Understand if you are a temporary resident (visitor, student, worker) or a permanent resident, and the rules for each.",
+        "importance": "important",
+        "icon": "document-text-outline",
+        "expandedContent": "Temporary residents have a status that expires. You must either leave Canada or apply to extend your stay before it expires. This is called 'maintaining status'. Permanent residents can live and work anywhere in Canada and have most of the rights of citizens, but they must live in Canada for a certain amount of time to keep their PR status and cannot vote.",
+        "order": 4,
+        "isActive": true
+      },
+      {
+        "title": "Keep Copies of Everything",
+        "description": "Always save digital and paper copies of every form you submit and every letter you receive.",
+        "importance": "helpful",
+        "icon": "copy-outline",
+        "expandedContent": "Having a complete record of your immigration file is very important. This includes application forms, supporting documents, emails or letters from the government, and proof of payment. If there are any issues or you need to refer back to something, you will have the proof you need.",
+        "order": 5,
+        "isActive": true
+      }
+    ],
+    "legalReferences": [
+      {
+        "title": "Immigration and Refugee Protection Act (IRPA)",
+        "type": "federal_act",
+        "jurisdiction": "federal",
+        "url": "https://laws-lois.justice.gc.ca/eng/acts/i-2.5/",
+        "summary": "This is the main federal law that governs all immigration and refugee matters in Canada.",
+        "relevantSections": ["Part 1 (Requirements)", "Part 2 (Refugee Protection)", "Part 5 (Enforcement)"],
+        "lastVerified": "2025-08-10",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "Immigration and Refugee Protection Regulations (IRPR)",
+        "type": "regulation",
+        "jurisdiction": "federal",
+        "url": "https://laws-lois.justice.gc.ca/eng/regulations/sor-2002-227/",
+        "summary": "These are the detailed rules that support the IRPA. They explain the specific requirements for different types of applications.",
+        "relevantSections": ["Part 5 (Work Permits)", "Part 7 (Permanent Resident Card)", "Part 9 (Express Entry)"],
+        "lastVerified": "2025-08-10",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "Alberta Advantage Immigration Program Act",
+        "type": "provincial_act",
+        "jurisdiction": "alberta",
+        "url": "https://www.kings-printer.alberta.ca/1266.cfm?page=A24P5.cfm&leg_type=Acts&isbncln=9780779844079",
+        "summary": "This Alberta law creates the program that allows the province to nominate immigrants for permanent residence.",
+        "relevantSections": ["Section 2 (Program Establishment)", "Section 4 (Ministerial Authority)"],
+        "lastVerified": "2025-08-10",
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "title": "Citizenship Act",
+        "type": "federal_act",
+        "jurisdiction": "federal",
+        "url": "https://laws-lois.justice.gc.ca/eng/acts/c-29/",
+        "summary": "For permanent residents who want to become Canadian citizens, this law outlines the requirements, like residency and language skills.",
+        "relevantSections": ["Section 5 (Grant of Citizenship)", "Section 22 (Prohibitions)"],
+        "lastVerified": "2025-08-10",
+        "order": 4,
+        "isActive": true
+      }
+    ],
+    "commonScenarios": [
+      {
+        "title": "Applying for a Work Permit",
+        "description": "You have a job offer from an Alberta employer and need permission to work in Canada. This often requires the employer to get a Labour Market Impact Assessment (LMIA).",
+        "complexity": "moderate",
+        "urgency": "high",
+        "selfHelpPossible": true,
+        "estimatedCost": "$155-$1000+",
+        "timeframe": "2-5 months",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "Sponsoring a Spouse or Partner",
+        "description": "You are a Canadian citizen or permanent resident and want to sponsor your spouse, common-law partner, or conjugal partner to come live in Canada permanently.",
+        "complexity": "moderate",
+        "urgency": "medium",
+        "selfHelpPossible": true,
+        "estimatedCost": "$1080+",
+        "timeframe": "12-24 months",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "Applying for Permanent Residence (Express Entry)",
+        "description": "You are a skilled worker and want to apply for permanent residence through the main federal system. You create a profile and are ranked based on points for age, education, work experience, and language skills.",
+        "complexity": "complex",
+        "urgency": "high",
+        "selfHelpPossible": true,
+        "estimatedCost": "$1365+",
+        "timeframe": "6-12 months after invitation",
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "title": "Applying Through the Alberta Advantage Immigration Program (AAIP)",
+        "description": "You have a job offer or work experience in an occupation that is in demand in Alberta. You apply to the AAIP for a provincial nomination, which greatly helps your federal permanent residence application.",
+        "complexity": "complex",
+        "urgency": "high",
+        "selfHelpPossible": false,
+        "estimatedCost": "$840 (AAIP fee) + $1365+ (Federal fees)",
+        "timeframe": "3-9 months for nomination, then 6-12 months for PR",
+        "order": 4,
+        "isActive": true
+      },
+      {
+        "title": "Applying for a Study Permit",
+        "description": "You have been accepted to a designated learning institution (DLI) in Alberta and need a permit to study. You must prove you have enough money to pay for tuition and living expenses.",
+        "complexity": "simple",
+        "urgency": "high",
+        "selfHelpPossible": true,
+        "estimatedCost": "$150+",
+        "timeframe": "1-3 months",
+        "order": 5,
+        "isActive": true
+      },
+      {
+        "title": "Application Refusal",
+        "description": "Your application for a permit or permanent residence has been refused. You need to understand the reasons and decide if you can re-apply, appeal, or seek a judicial review.",
+        "complexity": "complex",
+        "urgency": "emergency",
+        "selfHelpPossible": false,
+        "estimatedCost": "$2000-$10000+",
+        "timeframe": "Strict deadlines (15-60 days to appeal)",
+        "order": 6,
+        "isActive": true
+      },
+      {
+        "title": "Making a Refugee Claim",
+        "description": "You are in Canada and fear persecution or danger if you return to your home country. You are asking for Canada's protection.",
+        "complexity": "complex",
+        "urgency": "emergency",
+        "selfHelpPossible": false,
+        "estimatedCost": "Free (Legal Aid may be available)",
+        "timeframe": "Varies greatly (up to 2+ years)",
+        "order": 7,
+        "isActive": true
+      }
+    ],
+    "selfHelpResources": [
+      {
+        "title": "Come to Canada Tool",
+        "type": "calculator",
+        "description": "An online quiz from the Government of Canada to see which immigration programs you might be eligible for.",
+        "downloadUrl": null,
+        "externalUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/come-canada-tool.html",
+        "prerequisites": ["Information about your nationality, age, language ability, family, education, and work experience."],
+        "difficulty": "beginner",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "Alberta Advantage Immigration Program (AAIP) Portal",
+        "type": "form",
+        "description": "The official online portal to submit and manage your application for a provincial nomination from Alberta.",
+        "downloadUrl": null,
+        "externalUrl": "https://www.alberta.ca/alberta-advantage-immigration-program-portal",
+        "prerequisites": ["A valid Express Entry profile (for some streams), job offer details, and other supporting documents."],
+        "difficulty": "intermediate",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "IRCC Secure Account",
+        "type": "guide",
+        "description": "The main Government of Canada portal to apply online for visas, permits, and permanent residence.",
+        "downloadUrl": null,
+        "externalUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/account.html",
+        "prerequisites": ["Scanned copies of your passport, forms, and other required documents."],
+        "difficulty": "intermediate",
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "title": "AAIP Document Checklist",
+        "type": "checklist",
+        "description": "Official checklists from the AAIP showing exactly which documents you need for your specific application stream.",
+        "downloadUrl": "https://www.alberta.ca/aaip-find-the-right-immigration-stream-for-you",
+        "externalUrl": null,
+        "prerequisites": ["Knowing which AAIP stream you are applying for."],
+        "difficulty": "beginner",
+        "order": 4,
+        "isActive": true
+      }
+    ],
+    "decisionNodes": [
+      {
+        "question": "What is your main immigration goal right now?",
+        "type": "question",
+        "options": [
+          {
+            "text": "To visit, work, or study temporarily",
+            "nextNodeId": "2",
+            "outcome": null
+          },
+          {
+            "text": "To live in Canada permanently",
+            "nextNodeId": "3",
+            "outcome": null
+          },
+          {
+            "text": "My application was refused or I'm facing removal",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "urgent_lawyer",
+              "explanation": "Appeals and removal orders have very strict and short deadlines. You need to speak with a lawyer immediately to understand your rights and options before you run out of time.",
+              "nextSteps": ["Do not leave Canada if you have a pending removal order without getting legal advice.", "Gather all documents from IRCC, especially the refusal letter.", "Contact an immigration lawyer for an urgent consultation."]
+            }
+          },
+          {
+            "text": "I am in Canada and fear returning to my home country",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "urgent_lawyer",
+              "explanation": "Making a refugee claim is a serious legal process. A lawyer can help you prepare your case and represent you at your hearing. Legal Aid may be available to cover the costs.",
+              "nextSteps": ["Contact Legal Aid Alberta to see if you qualify for help.", "Find a lawyer who specializes in refugee law.", "Start writing down the reasons you fear returning to your country."]
+            }
+          }
+        ],
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "question": "Are you applying to work or to study?",
+        "type": "question",
+        "options": [
+          {
+            "text": "To work",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "lawyer_consultation",
+              "explanation": "Work permits can be complex. You need to know if your employer needs an LMIA, if your job is exempt, or if you qualify for a special permit. A consultation can clarify the best path.",
+              "nextSteps": ["Get a copy of your written job offer and employer's contact info.", "Use the 'Come to Canada Tool' on the IRCC website for a preliminary check.", "Book a consultation with an immigration lawyer or registered consultant."]
+            }
+          },
+          {
+            "text": "To study",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "self_help",
+              "explanation": "Study permit applications are generally straightforward if you have an acceptance letter and proof of funds. You can likely complete this yourself using the IRCC website.",
+              "nextSteps": ["Get your Letter of Acceptance from your school.", "Gather proof of financial support (bank statements, etc.).", "Apply online through your IRCC Secure Account."]
+            }
+          }
+        ],
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "question": "Do you have a skilled job offer from an Alberta employer?",
+        "type": "question",
+        "options": [
+          {
+            "text": "Yes, I have a skilled job offer in Alberta.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "lawyer_consultation",
+              "explanation": "You may be eligible for the Alberta Advantage Immigration Program (AAIP). This is a strong option for permanent residence but has very specific requirements. A lawyer can assess your eligibility and help with the two-part (provincial then federal) application.",
+              "nextSteps": ["Check the AAIP streams on the Alberta website to see if your job fits.", "Gather documents like your job offer, language test results, and education assessment.", "Book a consultation to confirm your eligibility and plan the application."]
+            }
+          },
+          {
+            "text": "No, I don't have a job offer.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "lawyer_consultation",
+              "explanation": "Without a job offer, your best path is likely the federal Express Entry system. Your eligibility depends on a points score. A lawyer can help you calculate your score accurately and find ways to improve it.",
+              "nextSteps": ["Take an approved language test (IELTS or CELPIP).", "Get your foreign education assessed by an organization like WES.", "Create an Express Entry profile on the IRCC website.", "Consult a lawyer to review your profile and strategy."]
+            }
+          }
+        ],
+        "order": 3,
+        "isActive": true
+      }
+    ]
+  }

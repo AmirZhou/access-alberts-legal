@@ -1,0 +1,430 @@
+{
+    "legalAreaDetail": {
+      "slug": "family-law",
+      "title": "Family Law",
+      "shortDescription": "Deals with legal issues between family members, like divorce, parenting, child support, and dividing property after a separation.",
+      "fullDescription": "Family law in Alberta helps people solve problems that come up in family relationships. This area of law covers the rights and responsibilities of spouses, common-law partners (called adult interdependent partners in Alberta), parents, and children. It guides you through major life changes like getting a divorce or separating from your partner.\n\nKey topics include making arrangements for parenting time and decision-making for your children, figuring out child support and spousal support payments, and dividing the property and debts you shared during your relationship. The main goal, especially when children are involved, is to find a solution that is fair and serves the best interests of the child.\n\nFamily law issues can be solved in different ways. You can reach an agreement with the other person through negotiation, mediation, or another out-of-court process. If you can't agree, you may need to go to court and have a judge make the decisions for you. Understanding your rights and options is the first step to moving forward.",
+      "urgencyLevel": "medium",
+      "complexity": "complex",
+      "estimatedReadTime": 10,
+      "lastUpdated": "2025-08-10T00:00:00Z",
+      "reviewedBy": "Alberta Family Law Specialist",
+      "tags": [
+        "divorce",
+        "separation",
+        "child custody",
+        "parenting",
+        "child support",
+        "spousal support",
+        "property division",
+        "common law",
+        "guardianship",
+        "alberta"
+      ],
+      "relatedAreas": [
+        "wills-and-estates",
+        "real-estate-law",
+        "restraining-orders",
+        "civil-litigation"
+      ],
+      "isActive": true
+    },
+    "keyConsiderations": [
+      {
+        "title": "Best Interests of the Child",
+        "description": "Every decision about parenting and guardianship must prioritize the child's safety, well-being, and development above all else.",
+        "importance": "critical",
+        "icon": "body-outline",
+        "expandedContent": "When judges make decisions about where a child will live or who makes decisions for them, they only look at what is best for that child. They consider things like the child's relationship with each parent, the child's needs, and any history of family violence. Parents are expected to focus on this principle when making their own parenting plans.",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "Full Financial Disclosure",
+        "description": "You and your ex-partner are legally required to share complete and honest information about your finances.",
+        "importance": "critical",
+        "icon": "document-text-outline",
+        "expandedContent": "To divide property or calculate support, both people must provide documents like tax returns, pay stubs, and bank statements. Hiding assets or income is illegal and has serious consequences in court. This process ensures a fair outcome based on the true financial picture.",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "Separation Period for Divorce",
+        "description": "To get a divorce in Canada, you must prove your marriage has broken down, usually by living separate and apart for at least one year.",
+        "importance": "important",
+        "icon": "time-outline",
+        "expandedContent": "You can start the divorce paperwork before the one-year mark, but the judge will not grant the final divorce order until you have been separated for a full year. Separation means you are living as if you are no longer a couple, even if you are still in the same home.",
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "title": "Common-Law vs. Married Rights",
+        "description": "In Alberta, unmarried partners have similar property and support rights as married couples, but the rules are different.",
+        "importance": "important",
+        "icon": "people-outline",
+        "expandedContent": "Unmarried partners who qualify as 'Adult Interdependent Partners' can claim support and a share of property acquired during the relationship. However, the specific laws, like the Family Property Act, have different rules for how property is divided compared to married couples. It's important to understand which laws apply to your situation.",
+        "order": 4,
+        "isActive": true
+      },
+      {
+        "title": "Out-of-Court Solutions",
+        "description": "Mediation, arbitration, and collaborative family law are often faster, cheaper, and less stressful than going to court.",
+        "importance": "helpful",
+        "icon": "chatbubbles-outline",
+        "expandedContent": "These methods allow you and your ex-partner to make your own decisions with the help of a neutral professional. This can help preserve a better co-parenting relationship and gives you more control over the outcome. Courts often encourage people to try these options before starting a legal battle.",
+        "order": 5,
+        "isActive": true
+      }
+    ],
+    "legalReferences": [
+      {
+        "title": "Divorce Act",
+        "type": "federal_act",
+        "jurisdiction": "federal",
+        "url": "https://laws-lois.justice.gc.ca/eng/acts/d-3.4/",
+        "summary": "This federal law applies to all married couples in Canada who are getting a divorce. It sets the rules for the divorce itself, as well as parenting, child support, and spousal support for divorcing couples.",
+        "relevantSections": [
+          "8 (Divorce)",
+          "15.1 (Child support)",
+          "15.2 (Spousal support)",
+          "16 (Parenting orders)"
+        ],
+        "lastVerified": "2025-08-10T00:00:00Z",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "Family Law Act",
+        "type": "provincial_act",
+        "jurisdiction": "alberta",
+        "url": "https://www.alberta.ca/family-law-act-overview",
+        "summary": "This is Alberta's main law for family issues. It covers parenting, guardianship, and support for unmarried couples, and also applies to married couples who are separated but not yet divorced.",
+        "relevantSections": [
+          "Part 1 (Parentage)",
+          "Part 2 (Guardianship)",
+          "Part 3 (Parenting and Contact Orders)",
+          "Part 4 (Family Support)"
+        ],
+        "lastVerified": "2025-08-10T00:00:00Z",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "Family Property Act",
+        "type": "provincial_act",
+        "jurisdiction": "alberta",
+        "url": "https://www.alberta.ca/family-property-act-overview",
+        "summary": "This Alberta law sets the rules for how property and debts are divided for both married couples and adult interdependent partners (common-law) when they separate.",
+        "relevantSections": [
+          "Part 1 (Matrimonial Property)",
+          "Part 2 (Property of Adult Interdependent Partners)"
+        ],
+        "lastVerified": "2025-08-10T00:00:00Z",
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "title": "Alberta Child Support Guidelines",
+        "type": "regulation",
+        "jurisdiction": "alberta",
+        "url": "https://www.canlii.org/en/ab/laws/regu/alta-reg-147-2005/latest/alta-reg-147-2005.html",
+        "summary": "This regulation provides the tables and rules for calculating the base amount of child support in Alberta. It is based on the paying parent's income and the number of children.",
+        "relevantSections": [
+          "3 (Amount of child support)",
+          "Schedule 1 (Tables)"
+        ],
+        "lastVerified": "2025-08-10T00:00:00Z",
+        "order": 4,
+        "isActive": true
+      }
+    ],
+    "commonScenarios": [
+      {
+        "title": "Uncontested Divorce (No Kids)",
+        "description": "You and your spouse have been separated for a year and agree on how to divide property. You have no children together. You just need to file the official paperwork to be legally divorced.",
+        "complexity": "simple",
+        "urgency": "low",
+        "selfHelpPossible": true,
+        "estimatedCost": "$500 - $1,500",
+        "timeframe": "3-6 months",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "Separation with a Parenting Dispute",
+        "description": "You and the other parent cannot agree on where the children should live or how to make major decisions for them (like schooling or healthcare). This is a 'contested' issue.",
+        "complexity": "complex",
+        "urgency": "high",
+        "selfHelpPossible": false,
+        "estimatedCost": "$5,000 - $25,000+",
+        "timeframe": "6-18 months",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "Establishing Child Support",
+        "description": "You are the primary parent of your child and need to get regular child support payments from the other parent. You know their income and where they work.",
+        "complexity": "moderate",
+        "urgency": "medium",
+        "selfHelpPossible": true,
+        "estimatedCost": "$0 - $3,000",
+        "timeframe": "2-6 months",
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "title": "Common-Law Separation with Property",
+        "description": "You lived with your partner for several years but were not married. You have separated and need to divide shared assets like a house, vehicles, and savings.",
+        "complexity": "complex",
+        "urgency": "medium",
+        "selfHelpPossible": false,
+        "estimatedCost": "$4,000 - $20,000+",
+        "timeframe": "4-12 months",
+        "order": 4,
+        "isActive": true
+      },
+      {
+        "title": "Creating a Separation Agreement",
+        "description": "You and your ex-partner have mostly agreed on how to handle parenting, support, and property. You want to create a legally binding document to finalize everything without going to court.",
+        "complexity": "moderate",
+        "urgency": "medium",
+        "selfHelpPossible": false,
+        "estimatedCost": "$1,500 - $5,000 per person",
+        "timeframe": "1-3 months",
+        "order": 5,
+        "isActive": true
+      },
+      {
+        "title": "Changing an Existing Court Order",
+        "description": "You have a court order for parenting or support, but circumstances have significantly changed (e.g., you lost your job, or the other parent is moving away) and the old order no longer works.",
+        "complexity": "moderate",
+        "urgency": "medium",
+        "selfHelpPossible": false,
+        "estimatedCost": "$3,000 - $15,000",
+        "timeframe": "4-9 months",
+        "order": 6,
+        "isActive": true
+      },
+      {
+        "title": "Needing an Emergency Protection Order",
+        "description": "You are experiencing family violence and fear for your or your child's immediate safety. You need a court order to keep the other person away from you right now.",
+        "complexity": "moderate",
+        "urgency": "emergency",
+        "selfHelpPossible": true,
+        "estimatedCost": "Free to apply",
+        "timeframe": "1-3 days",
+        "order": 7,
+        "isActive": true
+      }
+    ],
+    "selfHelpResources": [
+      {
+        "title": "Alberta Courts Divorce Kit",
+        "type": "guide",
+        "description": "Official step-by-step instructions and forms for filing for an uncontested divorce in Alberta.",
+        "downloadUrl": "https://www.albertacourts.ca/qb/areas-of-law/family/divorce-procedures/divorce-forms-and-instructions",
+        "externalUrl": "",
+        "prerequisites": [
+          "Separated for at least one year",
+          "Both parties agree on all issues (if filing jointly)"
+        ],
+        "difficulty": "intermediate",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "Federal Child Support Calculator",
+        "type": "calculator",
+        "description": "An online tool from the Government of Canada to estimate the base amount of monthly child support payments.",
+        "downloadUrl": "",
+        "externalUrl": "https://www.justice.gc.ca/eng/fl-df/child-enfant/2017/look-rech.aspx",
+        "prerequisites": [
+          "Know the other parent's gross annual income",
+          "Know the number of children",
+          "Know the province where the paying parent lives"
+        ],
+        "difficulty": "beginner",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "Family Docket Court Forms (Calgary/Edmonton)",
+        "type": "form",
+        "description": "This is the collection of standard forms used to start a family law case or respond to one in Calgary and Edmonton.",
+        "downloadUrl": "https://www.albertacourts.ca/qb/areas-of-law/family/family-law-forms/family-docket-forms",
+        "externalUrl": "",
+        "prerequisites": [
+          "You have a family law issue that requires a court application"
+        ],
+        "difficulty": "advanced",
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "title": "Request for Financial Information (Form FL-17)",
+        "type": "form",
+        "description": "The official court form used to formally request financial documents from the other person in your case.",
+        "downloadUrl": "https://www.albertacourts.ca/docs/default-source/qb/fl-17.pdf?sfvrsn=7532b281_16",
+        "externalUrl": "",
+        "prerequisites": [
+          "You have an active court file for support or property division."
+        ],
+        "difficulty": "intermediate",
+        "order": 4,
+        "isActive": true
+      },
+      {
+        "title": "Parenting After Separation Course",
+        "type": "guide",
+        "description": "A mandatory free online course for parents with children under 16 who are in a legal dispute over parenting issues.",
+        "downloadUrl": "",
+        "externalUrl": "https://www.alberta.ca/parenting-after-separation-course",
+        "prerequisites": [
+          "You have started a court action involving parenting."
+        ],
+        "difficulty": "beginner",
+        "order": 5,
+        "isActive": true
+      }
+    ],
+    "decisionNodes": [
+      {
+        "question": "What is your main family law issue right now?",
+        "type": "question",
+        "options": [
+          {
+            "text": "I am dealing with a separation or divorce.",
+            "nextNodeId": "q2"
+          },
+          {
+            "text": "I need help with parenting or support for a child.",
+            "nextNodeId": "q4"
+          },
+          {
+            "text": "I am concerned about family violence.",
+            "nextNodeId": "q5"
+          }
+        ],
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "question": "Are you and your ex-partner legally married?",
+        "type": "question",
+        "options": [
+          {
+            "text": "Yes, we are married.",
+            "nextNodeId": "q3"
+          },
+          {
+            "text": "No, we lived together (common-law).",
+            "nextNodeId": "q3"
+          }
+        ],
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "question": "Do you and your ex-partner agree on all major issues (parenting, support, property)?",
+        "type": "question",
+        "options": [
+          {
+            "text": "Yes, we agree on everything.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "self_help",
+              "explanation": "If you both agree, you may be able to complete the process with minimal legal help. For married couples, this is an 'uncontested divorce'. For common-law, you need a 'Separation Agreement'.",
+              "nextSteps": [
+                "Draft a detailed Separation Agreement listing everything you agreed to.",
+                "Each person MUST get independent legal advice from their own lawyer before signing.",
+                "If married, use the Alberta Courts Divorce Kit to file the paperwork."
+              ]
+            }
+          },
+          {
+            "text": "No, we disagree on one or more things.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "lawyer_consultation",
+              "explanation": "Disagreements on important issues require legal advice to ensure your rights are protected and you reach a fair outcome. A lawyer can help you negotiate or represent you in court.",
+              "nextSteps": [
+                "Gather all your financial documents (tax returns, bank statements).",
+                "Make a list of the issues you disagree on.",
+                "Book an initial consultation with a family lawyer."
+              ]
+            }
+          }
+        ],
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "question": "Are you trying to create a new parenting/support order, or change an existing one?",
+        "type": "question",
+        "options": [
+          {
+            "text": "Create a new order.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "lawyer_consultation",
+              "explanation": "Establishing legal rights and responsibilities for the first time is a critical step. Legal advice can ensure the order is fair, complete, and follows the law.",
+              "nextSteps": [
+                "Use the online Child Support Calculator to get an estimate.",
+                "Consider proposing mediation to the other parent to reach an agreement.",
+                "If you cannot agree, you will need to file an application in court."
+              ]
+            }
+          },
+          {
+            "text": "Change an existing order.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "lawyer_consultation",
+              "explanation": "To change a court order, you must prove there has been a 'material change in circumstances' since the order was made. A lawyer can tell you if your situation qualifies.",
+              "nextSteps": [
+                "Gather documents that prove the change (e.g., new job letter, pay stubs, proof of a move).",
+                "Book a consultation with a family lawyer to discuss your options."
+              ]
+            }
+          }
+        ],
+        "order": 4,
+        "isActive": true
+      },
+      {
+        "question": "Are you or your child in immediate physical danger?",
+        "type": "question",
+        "options": [
+          {
+            "text": "Yes, I am afraid for our safety right now.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "urgent_lawyer",
+              "explanation": "Your safety is the number one priority. You may need an Emergency Protection Order (EPO), which a judge can grant quickly to provide immediate protection.",
+              "nextSteps": [
+                "If you are in danger now, call 911.",
+                "Go to the nearest courthouse and ask the clerk about applying for an EPO.",
+                "Contact a local women's shelter for support and resources.",
+                "Contact a family lawyer who has experience with EPOs."
+              ]
+            }
+          },
+          {
+            "text": "No, but there is a history of conflict or threats.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "lawyer_consultation",
+              "explanation": "Even if the danger isn't immediate, you can take legal steps to ensure safety, such as getting a Restraining Order or an order for exclusive possession of the family home.",
+              "nextSteps": [
+                "Write down a detailed history of all incidents.",
+                "Keep any threatening texts, emails, or voicemails as evidence.",
+                "Speak with a family lawyer to plan your next steps safely."
+              ]
+            }
+          }
+        ],
+        "order": 5,
+        "isActive": true
+      }
+    ]
+  }

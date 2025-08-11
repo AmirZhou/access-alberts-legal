@@ -468,3 +468,284 @@ The Resources screen is now a **complete, production-quality feature** that demo
 - Real-time backend integration with Convex
 - User experience design and accessibility considerations
 - Performance optimization and code quality standards
+
+---
+
+# Convex CLI Reference
+
+The Convex command-line interface (CLI) is your interface for managing Convex projects and functions.
+
+## Installation
+
+```bash
+npm install convex
+```
+
+## View All Commands
+
+```bash
+npx convex --help
+```
+
+## Configuration
+
+### Create a New Project
+
+```bash
+npx convex dev
+```
+
+First time running this will:
+- Ask you to log in your device
+- Create a new Convex project
+- Create the `convex/` directory for functions
+- Create `.env.local` with `CONVEX_DEPLOYMENT` variable
+
+### Recreate Project Configuration
+
+```bash
+npx convex dev  # Run in project directory without CONVEX_DEPLOYMENT
+```
+
+### Log Out
+
+```bash
+npx convex logout
+```
+
+Remove existing Convex credentials from your device.
+
+## Development
+
+### Run the Convex Dev Server
+
+```bash
+npx convex dev
+```
+
+Watches the local filesystem. When you change a function or schema:
+- New versions are pushed to your dev deployment
+- Generated types in `convex/_generated` are updated
+- Logs from your dev deployment are displayed
+
+### Open the Dashboard
+
+```bash
+npx convex dashboard
+```
+
+### Open the Documentation
+
+```bash
+npx convex docs
+```
+
+### Run Convex Functions
+
+```bash
+# Run a function with arguments
+npx convex run <functionName> [args]
+
+# Example with JSON arguments
+npx convex run messages:send '{"body": "hello", "author": "me"}'
+
+# Live update query results
+npx convex run <functionName> --watch
+
+# Push local code before running
+npx convex run <functionName> --push
+
+# Run on production deployment
+npx convex run <functionName> --prod
+```
+
+### Tail Deployment Logs
+
+```bash
+# Show all logs continuously
+npx convex dev --tail-logs always
+
+# Pause logs during deploys (default)
+npx convex dev
+
+# Don't display logs while developing
+npx convex dev --tail-logs disable
+
+# Tail logs without deploying
+npx convex logs
+
+# Tail production logs
+npx convex logs --prod
+```
+
+## Data Management
+
+### Import Data from File
+
+```bash
+# Import to specific table
+npx convex import --table <tableName> <path>
+
+# Import from backup ZIP
+npx convex import <path>.zip
+```
+
+Supported formats:
+- **CSV**: Must have header, entries interpreted as numbers or strings
+- **JSONL**: JSON object per line
+- **JSON**: Array of JSON objects (8MiB limit)
+- **ZIP**: Backup files from dashboard
+
+Import options:
+- `--append`: Append to existing table data
+- `--replace`: Replace existing data
+- `--prod`: Import to production deployment
+- `--preview-name`: Import to preview deployment
+
+### Export Data to File
+
+```bash
+# Export to directory
+npx convex export --path <directoryPath>
+
+# Export to ZIP file
+npx convex export --path <filePath>.zip
+
+# Include file storage
+npx convex export --include-file-storage --path <path>
+```
+
+### Display Data from Tables
+
+```bash
+# List all tables
+npx convex data
+
+# Display table contents
+npx convex data <table>
+
+# With options
+npx convex data <table> --limit 10 --order desc
+```
+
+Works with system tables like `_storage` too.
+
+### Environment Variables
+
+```bash
+# List all environment variables
+npx convex env list
+
+# Get specific variable
+npx convex env get <name>
+
+# Set variable
+npx convex env set <name> <value>
+
+# Remove variable
+npx convex env remove <name>
+```
+
+## Deployment
+
+### Deploy to Production
+
+```bash
+npx convex deploy
+```
+
+Target deployment determined by:
+1. `CONVEX_DEPLOY_KEY` environment variable (typical in CI)
+2. `CONVEX_DEPLOYMENT` environment variable (local development)
+
+This command will:
+- Run command if specified with `--cmd`
+- Typecheck your Convex functions
+- Regenerate generated code
+- Bundle functions and dependencies
+- Push to production
+
+```bash
+# Deploy with build command
+npx convex deploy --cmd "npm run build"
+
+# Custom URL environment variable name
+npx convex deploy --cmd 'npm run build' --cmd-url-env-var-name CUSTOM_CONVEX_URL
+```
+
+### Deploy to Preview Deployment
+
+```bash
+# With CONVEX_DEPLOY_KEY containing Preview Deploy Key
+npx convex deploy
+
+# Custom preview name
+npx convex deploy --preview-create my-branch-name
+
+# With build command
+npx convex deploy --cmd "npm run build"
+
+# Run function after deploy
+npx convex deploy --preview-run myFunction
+```
+
+Auto-infers Git branch name for Vercel, Netlify, GitHub, and GitLab.
+
+### Update Generated Code
+
+```bash
+npx convex codegen
+```
+
+Update generated code in `convex/_generated` without pushing. Useful for CI build steps.
+
+## Common Workflows
+
+### Development Setup
+
+```bash
+# Initial setup
+npx convex dev
+
+# Daily development
+npx convex dev --tail-logs always
+```
+
+### Data Import/Export
+
+```bash
+# Backup before major changes
+npx convex export --path backup_$(date +%Y%m%d).zip
+
+# Import legal area data
+npx convex import --table legalAreaDetails convex/data/import/legalAreaDetails.jsonl
+
+# Replace existing data
+npx convex import --replace --table legalAreaDetails convex/data/import/legalAreaDetails.jsonl
+```
+
+### Production Deployment
+
+```bash
+# Deploy with build
+npx convex deploy --cmd "npm run build"
+
+# Check production logs
+npx convex logs --prod
+
+# Run production function
+npx convex run myFunction --prod
+```
+
+### Debugging
+
+```bash
+# Check table data
+npx convex data myTable --limit 5
+
+# Test function
+npx convex run myFunction '{"test": true}'
+
+# Watch query results
+npx convex run myQuery --watch
+```

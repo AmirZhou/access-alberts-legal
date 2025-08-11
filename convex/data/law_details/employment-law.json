@@ -1,0 +1,457 @@
+{
+    "legalAreaDetail": {
+      "slug": "employment-law-ab",
+      "title": "Employment Law in Alberta",
+      "shortDescription": "Understand your rights and duties at work in Alberta, including pay, hours, termination, and safety.",
+      "fullDescription": "Employment law in Alberta sets the rules for the relationship between most employers and employees. It covers the basic rights and responsibilities in the workplace. The main law is the Employment Standards Code, which outlines the minimum requirements for things like wages, overtime, vacation time, holidays, and when you can take time off for illness or family matters (job-protected leaves).\n\nThis area of law also covers what happens when a job ends. It explains the rules for an employer firing an employee, including how much notice or termination pay they must provide. It's important to know that the legal minimums are just a starting point, and you may be entitled to more.\n\nFinally, employment law includes rules for workplace health and safety, governed by the Occupational Health and Safety (OHS) Act, and rules against discrimination, which are part of the Alberta Human Rights Act. These laws ensure your workplace is safe and you are treated fairly.",
+      "urgencyLevel": "medium",
+      "complexity": "moderate",
+      "estimatedReadTime": 15,
+      "lastUpdated": "2025-08-10",
+      "reviewedBy": "Gemini, Legal Content AI",
+      "tags": [
+        "employment",
+        "work",
+        "job",
+        "termination",
+        "pay",
+        "workplace safety",
+        "alberta",
+        "human rights",
+        "wrongful dismissal"
+      ],
+      "relatedAreas": [
+        "human-rights-law",
+        "disability-law",
+        "personal-injury-law"
+      ],
+      "isActive": true
+    },
+    "keyConsiderations": [
+      {
+        "title": "Contracts Can Be Verbal or Written",
+        "description": "An employment agreement sets out your job's terms. It can be a formal written document or a verbal agreement, but it can't provide less than Alberta's minimum legal standards.",
+        "importance": "critical",
+        "icon": "document-text-outline",
+        "expandedContent": "Even if you never signed anything, you have an employment contract. The terms might have been discussed verbally, written in an offer letter, or implied by how you've been working. A key rule is that no contract can take away your basic rights under the Employment Standards Code.",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "Minimum Standards Are Law",
+        "description": "Alberta has laws for minimum wage, hours of work, overtime pay, vacation time and pay, and general holidays. Your employer must follow these rules.",
+        "importance": "critical",
+        "icon": "cash-outline",
+        "expandedContent": "As of 2025, the general minimum wage in Alberta is $15.00 per hour. Overtime is generally owed for hours worked over 8 in a day or 44 in a week. Most employees are entitled to at least 2 weeks of vacation after their first year and 3 weeks after five years.",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "Termination Has Rules",
+        "description": "If you're fired without cause, your employer must give you written notice or pay instead of notice. You may be entitled to more than the minimum under 'common law'.",
+        "importance": "critical",
+        "icon": "walk-outline",
+        "expandedContent": "The Employment Standards Code sets the *minimum* notice period. However, courts often award a longer 'common law' notice period based on factors like your age, length of service, and type of job. Being fired 'for cause' (for serious misconduct) means you might not get notice, but it is very difficult for an employer to prove.",
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "title": "Deadlines to Take Action Are Strict",
+        "description": "There are strict time limits, called limitation periods, to make a complaint or file a lawsuit. Missing a deadline can mean losing your rights forever.",
+        "importance": "critical",
+        "icon": "alarm-outline",
+        "expandedContent": "For example, an Employment Standards complaint usually must be filed within six months. A lawsuit for wrongful dismissal generally must be filed within two years of your termination date. Do not delay in seeking advice.",
+        "order": 4,
+        "isActive": true
+      },
+      {
+        "title": "You Have a Right to a Safe Workplace",
+        "description": "Under Occupational Health and Safety (OHS) law, your employer must protect you from hazards, including bullying and harassment. You have the right to refuse unsafe work.",
+        "importance": "important",
+        "icon": "shield-checkmark-outline",
+        "expandedContent": "If you believe work is unsafe, you can refuse to do it. You must report it to your supervisor, who must then investigate. Employers are also required to have policies and procedures to prevent workplace harassment and violence.",
+        "order": 5,
+        "isActive": true
+      },
+      {
+        "title": "Protection from Discrimination",
+        "description": "The Alberta Human Rights Act protects you from being treated unfairly in your job based on your race, gender, age, disability, religion, or other protected grounds.",
+        "importance": "critical",
+        "icon": "people-outline",
+        "expandedContent": "Discrimination can happen in hiring, promotions, pay, or termination. If you believe you've been discriminated against, you can file a complaint with the Alberta Human Rights Commission.",
+        "order": 6,
+        "isActive": true
+      }
+    ],
+    "legalReferences": [
+      {
+        "title": "Employment Standards Code",
+        "type": "provincial_act",
+        "jurisdiction": "alberta",
+        "url": "https://www.qp.alberta.ca/documents/Acts/E09.pdf",
+        "summary": "This is the main law in Alberta that sets the minimum standards for things like pay, work hours, overtime, vacation, and termination for most employees.",
+        "relevantSections": [
+          "Part 2 (Wages, Overtime, Vacation)",
+          "Part 2, Division 7 (Job-Protected Leaves)",
+          "Part 2, Division 8 (Termination)"
+        ],
+        "lastVerified": "2025-08-10",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "Employment Standards Regulation",
+        "type": "regulation",
+        "jurisdiction": "alberta",
+        "url": "https://www.qp.alberta.ca/documents/Regs/1997_014.pdf",
+        "summary": "This document provides specific details and rules that support the Employment Standards Code, including exemptions for certain jobs and industries.",
+        "relevantSections": [
+          "Part 1 (Exemptions)",
+          "Part 2 (Hours of Work and Pay)"
+        ],
+        "lastVerified": "2025-08-10",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "Occupational Health and Safety Act (OHS)",
+        "type": "provincial_act",
+        "jurisdiction": "alberta",
+        "url": "https://www.qp.alberta.ca/documents/Acts/O02P2.pdf",
+        "summary": "This law outlines the responsibilities of employers and employees to ensure a healthy and safe workplace, including the right to refuse unsafe work and rules to prevent harassment.",
+        "relevantSections": [
+          "Part 1 (Obligations)",
+          "Part 2 (Dangerous Work)",
+          "Section 390 of OHS Code (Harassment)"
+        ],
+        "lastVerified": "2025-08-10",
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "title": "Alberta Human Rights Act",
+        "type": "provincial_act",
+        "jurisdiction": "alberta",
+        "url": "https://www.qp.alberta.ca/documents/Acts/A25P5.pdf",
+        "summary": "This act protects Albertans from discrimination in areas like employment based on grounds such as race, religion, gender, age, and disability.",
+        "relevantSections": [
+          "Section 7 (Discrimination regarding employment practices)"
+        ],
+        "lastVerified": "2025-08-10",
+        "order": 4,
+        "isActive": true
+      }
+    ],
+    "commonScenarios": [
+      {
+        "title": "I was fired without warning.",
+        "description": "This is often called a 'wrongful dismissal'. Unless you were fired for 'just cause' (a very serious reason like theft or fraud), your employer must give you termination notice or termination pay. The minimum amount is set by law, but you are often entitled to more 'common law' notice, which can be several weeks or months of pay.",
+        "complexity": "moderate",
+        "urgency": "high",
+        "selfHelpPossible": false,
+        "estimatedCost": "$2,000 - $10,000+",
+        "timeframe": "3 - 12 months",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "My boss cut my pay or changed my job duties.",
+        "description": "If your employer makes a major negative change to your job without your consent (like cutting your salary, demoting you, or changing your location), it may be considered a 'constructive dismissal'. This means you may be able to treat the change as a termination and claim severance, but this is a very complex area of law.",
+        "complexity": "complex",
+        "urgency": "high",
+        "selfHelpPossible": false,
+        "estimatedCost": "$3,000 - $15,000+",
+        "timeframe": "4 - 18 months",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "I'm not being paid for overtime.",
+        "description": "In Alberta, most employees must be paid 1.5 times their regular wage for any hours worked over 8 hours in a day or 44 hours in a week, whichever is greater. If your employer isn't paying this, you can file a complaint with Alberta Employment Standards.",
+        "complexity": "simple",
+        "urgency": "medium",
+        "selfHelpPossible": true,
+        "estimatedCost": "Free (if using ES complaint process)",
+        "timeframe": "2 - 6 months",
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "title": "I'm being bullied at work.",
+        "description": "Workplace bullying and harassment are considered workplace hazards under Alberta's OHS laws. Your employer has a legal duty to investigate and address harassment. You should report the issue according to your company's policy. If the company does not act, you can contact OHS.",
+        "complexity": "moderate",
+        "urgency": "high",
+        "selfHelpPossible": true,
+        "estimatedCost": "Free (OHS) to $2,000+ (Lawyer)",
+        "timeframe": "Varies widely",
+        "order": 4,
+        "isActive": true
+      },
+      {
+        "title": "I'm pregnant and need to take leave.",
+        "description": "Eligible employees in Alberta are entitled to 16 weeks of unpaid maternity leave for birth mothers and 62 weeks of unpaid parental leave for birth or adoptive parents. Your job is protected, meaning you must be given your same or an equivalent job back when you return.",
+        "complexity": "simple",
+        "urgency": "low",
+        "selfHelpPossible": true,
+        "estimatedCost": "Free",
+        "timeframe": "N/A",
+        "order": 5,
+        "isActive": true
+      },
+      {
+        "title": "I'm an 'independent contractor', but I feel like an employee.",
+        "description": "Sometimes employers misclassify employees as contractors to avoid paying benefits, vacation pay, and termination pay. The law looks at the reality of the relationship (like who controls the work and who owns the tools), not just the label. If you are found to be an employee, you could be owed significant back pay and other entitlements.",
+        "complexity": "complex",
+        "urgency": "medium",
+        "selfHelpPossible": false,
+        "estimatedCost": "$3,000 - $10,000+",
+        "timeframe": "6 - 18 months",
+        "order": 6,
+        "isActive": true
+      },
+      {
+        "title": "My employer put me on a temporary layoff.",
+        "description": "In Alberta, a temporary layoff can last up to 90 days in a 120-day period. If it lasts longer without your written agreement, it may be considered a permanent termination, and you would be owed termination pay.",
+        "complexity": "moderate",
+        "urgency": "medium",
+        "selfHelpPossible": false,
+        "estimatedCost": "$1,000 - $5,000",
+        "timeframe": "2 - 9 months",
+        "order": 7,
+        "isActive": true
+      }
+    ],
+    "selfHelpResources": [
+      {
+        "title": "Employment Standards Complaint Form",
+        "type": "form",
+        "description": "Use this to file a formal complaint with the Alberta government if your employer has not followed minimum standards for pay, overtime, vacation, etc.",
+        "downloadUrl": "https://www.alberta.ca/submit-employment-standards-complaint",
+        "externalUrl": null,
+        "prerequisites": [
+          "You must first try to resolve the issue with your employer.",
+          "Your complaint must be about a violation of the Employment Standards Code."
+        ],
+        "difficulty": "beginner",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "Employment Standards Self-Help Kit",
+        "type": "guide",
+        "description": "A step-by-step guide from the Alberta government to help you understand your rights and try to resolve an issue with your employer before filing a formal complaint.",
+        "downloadUrl": null,
+        "externalUrl": "https://www.alberta.ca/employment-standards-self-help-kit",
+        "prerequisites": [],
+        "difficulty": "beginner",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "Termination of Employment & Pay Rules",
+        "type": "guide",
+        "description": "An official government page explaining the minimum notice and pay requirements when an employment relationship ends in Alberta.",
+        "downloadUrl": null,
+        "externalUrl": "https://www.alberta.ca/termination-pay",
+        "prerequisites": [],
+        "difficulty": "intermediate",
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "title": "OHS - Report an Unsafe Work Concern",
+        "type": "form",
+        "description": "Use this to contact Occupational Health and Safety (OHS) if you have a concern about workplace safety or harassment that your employer has not addressed.",
+        "downloadUrl": "https://www.alberta.ca/report-unsafe-work.aspx",
+        "externalUrl": null,
+        "prerequisites": [
+          "You should usually report the concern to your supervisor or employer first."
+        ],
+        "difficulty": "beginner",
+        "order": 4,
+        "isActive": true
+      },
+      {
+        "title": "Alberta Human Rights Commission Complaint Guide",
+        "type": "guide",
+        "description": "Information on how to make a human rights complaint if you believe you have been discriminated against at work.",
+        "downloadUrl": null,
+        "externalUrl": "https://www.albertahumanrights.ab.ca/complaints/Pages/complaints.aspx",
+        "prerequisites": [
+          "Your complaint must be about discrimination based on a protected ground (e.g., race, gender, disability)."
+        ],
+        "difficulty": "intermediate",
+        "order": 5,
+        "isActive": true
+      }
+    ],
+    "decisionNodes": [
+      {
+        "question": "What is your main employment concern?",
+        "type": "question",
+        "options": [
+          {
+            "text": "My job has ended (I was fired, laid off, or I quit).",
+            "nextNodeId": "node_termination",
+            "outcome": null
+          },
+          {
+            "text": "It's about my pay, hours, or vacation.",
+            "nextNodeId": "node_pay_hours",
+            "outcome": null
+          },
+          {
+            "text": "It's about how I'm being treated or workplace safety.",
+            "nextNodeId": "node_treatment_safety",
+            "outcome": null
+          },
+          {
+            "text": "I just need general information about taking a leave.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "self_help",
+              "explanation": "Alberta has several types of job-protected leaves (maternity, parental, illness, etc.). The government website has clear guides on who is eligible and how to take them.",
+              "nextSteps": [
+                "Review the Alberta government's website on Job-Protected Leaves.",
+                "Determine which leave applies to your situation.",
+                "Provide your employer with the required written notice."
+              ]
+            }
+          }
+        ],
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "question": "Why did your job end?",
+        "type": "question",
+        "options": [
+          {
+            "text": "I was let go or laid off without being given a specific reason.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "urgent_lawyer",
+              "explanation": "You are likely entitled to termination pay, possibly much more than the legal minimum. There are strict deadlines to sue for wrongful dismissal, so you should speak with a lawyer immediately.",
+              "nextSteps": [
+                "Do not sign any termination papers or release forms without legal advice.",
+                "Gather your employment records (contract, pay stubs, ROE).",
+                "Contact an employment lawyer for a consultation."
+              ]
+            }
+          },
+          {
+            "text": "My employer made major negative changes and I felt forced to quit.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "urgent_lawyer",
+              "explanation": "This may be a 'constructive dismissal', which is treated like a firing. It is a very complex legal issue that requires immediate advice from an employment lawyer.",
+              "nextSteps": [
+                "Write down all the changes that occurred and when.",
+                "Gather any emails or documents related to the changes.",
+                "Contact an employment lawyer before you resign, if possible."
+              ]
+            }
+          },
+          {
+            "text": "I was fired for 'just cause' (doing something wrong).",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "lawyer_consultation",
+              "explanation": "The standard for an employer to prove 'just cause' is very high. It is reserved for only the most serious misconduct. A lawyer can tell you if your employer's reasons are likely strong enough to deny you termination pay.",
+              "nextSteps": [
+                "Gather all documents related to the incident and your termination.",
+                "Do not sign anything from your employer.",
+                "Book a consultation with an employment lawyer to review your case."
+              ]
+            }
+          }
+        ],
+        "order": 2,
+        "id": "node_termination",
+        "isActive": true
+      },
+      {
+        "question": "What is the issue with your pay or hours?",
+        "type": "question",
+        "options": [
+          {
+            "text": "I'm not getting paid correctly (minimum wage, overtime, holiday pay).",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "self_help",
+              "explanation": "These are minimum standards protected by law. You can use the government's Self-Help Kit to try and resolve it with your employer, and if that fails, file an Employment Standards complaint.",
+              "nextSteps": [
+                "Use the Employment Standards Self-Help Kit to write a demand letter to your employer.",
+                "If the issue is not resolved, file an Employment Standards Complaint online.",
+                "Keep copies of all your pay stubs and records of hours worked."
+              ]
+            }
+          },
+          {
+            "text": "I haven't received my vacation pay.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "self_help",
+              "explanation": "Employers must provide vacation time and vacation pay as required by law. If it's missing from your paycheque or final pay, this is a violation you can address through the Employment Standards complaint process.",
+              "nextSteps": [
+                "First, ask your employer for the pay in writing.",
+                "If that doesn't work, use the Self-Help Kit and then file a formal complaint.",
+                "Check your pay stubs to see how your vacation pay is calculated."
+              ]
+            }
+          }
+        ],
+        "order": 3,
+        "id": "node_pay_hours",
+        "isActive": true
+      },
+      {
+        "question": "What kind of treatment or safety issue are you facing?",
+        "type": "question",
+        "options": [
+          {
+            "text": "My workplace is physically unsafe.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "self_help",
+              "explanation": "You have the right to refuse work that you believe is unsafe. You must report the unsafe condition to your employer, who must investigate. If they don't fix it, you can report it to Alberta OHS.",
+              "nextSteps": [
+                "Report the hazard to your supervisor immediately.",
+                "If the hazard is not fixed, exercise your right to refuse unsafe work.",
+                "Contact Alberta OHS to report the concern."
+              ]
+            }
+          },
+          {
+            "text": "I'm being bullied or harassed by a coworker or manager.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "lawyer_consultation",
+              "explanation": "Employers have a legal duty under OHS law to prevent and address workplace harassment. You should report it internally first. A lawyer can advise you on how to navigate this process and what to do if your employer fails to act.",
+              "nextSteps": [
+                "Document every incident of bullying or harassment (date, time, what happened, witnesses).",
+                "Review your company's harassment policy and follow the reporting steps.",
+                "If your employer doesn't act, consult a lawyer or contact OHS."
+              ]
+            }
+          },
+          {
+            "text": "I'm being treated unfairly because of my race, gender, disability, etc.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "lawyer_consultation",
+              "explanation": "This is a human rights issue. It is illegal for an employer to discriminate against you on protected grounds. You can file a complaint with the Human Rights Commission, but speaking with a lawyer first can help you understand your options.",
+              "nextSteps": [
+                "Document all instances of discriminatory treatment.",
+                "Contact the Alberta Human Rights Commission for information.",
+                "Consider a consultation with a lawyer specializing in human rights."
+              ]
+            }
+          }
+        ],
+        "order": 4,
+        "id": "node_treatment_safety",
+        "isActive": true
+      }
+    ]
+  }

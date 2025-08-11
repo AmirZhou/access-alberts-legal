@@ -1,0 +1,386 @@
+{
+    "legalAreaDetail": {
+      "slug": "debt-and-bankruptcy-alberta",
+      "title": "Debt and Bankruptcy in Alberta",
+      "shortDescription": "Understand your options for managing overwhelming debt in Alberta, from credit counselling and consumer proposals to personal bankruptcy.",
+      "fullDescription": "Dealing with serious debt is stressful and can feel overwhelming. This guide explains the legal options available to Albertans who can't pay their bills. It covers formal processes like consumer proposals and bankruptcy, which are regulated by the federal government but have specific impacts on your life in Alberta.\n\nA consumer proposal is a formal offer made to your creditors to pay a percentage of what you owe over a set period, or to extend the time you have to pay. If accepted, it provides legal protection from your creditors. Bankruptcy is a legal process where you give up some of your assets to a Licensed Insolvency Trustee (LIT) in exchange for having most of your unsecured debts forgiven. Both options provide a 'stay of proceedings,' which legally stops most creditors from contacting you, suing you, or garnishing your wages.\n\nUnderstanding these powerful tools is the first step toward financial recovery. This section provides clear, practical information to help you decide on the best path forward, whether it's working with a credit counsellor, filing a proposal or bankruptcy, or using other self-help strategies.",
+      "urgencyLevel": "high",
+      "complexity": "complex",
+      "estimatedReadTime": 8,
+      "lastUpdated": "2025-08-10",
+      "reviewedBy": "Gemini Legal Content Team",
+      "tags": [
+        "debt",
+        "bankruptcy",
+        "consumer proposal",
+        "licensed insolvency trustee",
+        "LIT",
+        "debt collection",
+        "wage garnishment",
+        "alberta"
+      ],
+      "relatedAreas": [
+        "civil-litigation-alberta",
+        "employment-law-alberta",
+        "family-law-alberta"
+      ],
+      "isActive": true
+    },
+    "keyConsiderations": [
+      {
+        "title": "There Are Alternatives to Bankruptcy",
+        "description": "Bankruptcy is a last resort. A consumer proposal or debt management plan can often resolve debt while letting you keep more assets.",
+        "importance": "critical",
+        "icon": "options-outline",
+        "expandedContent": "Before considering bankruptcy, explore all other options. A Licensed Insolvency Trustee (LIT) is legally required to explain all available solutions, including non-bankruptcy options like a consumer proposal, debt consolidation, or simply creating a better budget. A proposal is often a better choice if you have a steady income and want to keep assets that might be lost in bankruptcy.",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "It Seriously Impacts Your Credit",
+        "description": "Both bankruptcy and consumer proposals will significantly lower your credit score for several years, making it hard to get new loans.",
+        "importance": "critical",
+        "icon": "stats-chart-outline",
+        "expandedContent": "A first-time bankruptcy stays on your credit report for 6-7 years after you are discharged. A consumer proposal stays for 3 years after you complete all payments. During this time, getting credit for things like a mortgage, car loan, or even some rental applications will be very difficult.",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "Not All Debts Are Covered",
+        "description": "Certain debts, like child support, alimony, court fines, and most student loans, are not erased by bankruptcy.",
+        "importance": "critical",
+        "icon": "close-circle-outline",
+        "expandedContent": "Debts that survive bankruptcy include: secured debts (unless you give up the asset), child or spousal support payments, court fines or penalties, debts from fraud, and student loans if you left school less than 7 years ago. You will still be responsible for paying these.",
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "title": "You Must Use a Licensed Insolvency Trustee (LIT)",
+        "description": "Only a federally licensed trustee can administer a consumer proposal or bankruptcy. Their first consultation is usually free.",
+        "importance": "critical",
+        "icon": "person-circle-outline",
+        "expandedContent": "Beware of unregulated debt consultants who charge high fees to simply refer you to a trustee. You should deal directly with an LIT. They are officers of the court and have a duty to act honestly and ethically with both you and your creditors.",
+        "order": 4,
+        "isActive": true
+      },
+      {
+        "title": "You May Lose Some Assets",
+        "description": "In a bankruptcy, you must surrender non-exempt assets to the trustee to be sold for your creditors. Alberta has laws to protect some essential property.",
+        "importance": "important",
+        "icon": "home-outline",
+        "expandedContent": "Alberta's laws exempt certain assets from seizure. This includes a certain amount of equity in your home, one vehicle (up to a certain value), clothing, household furnishings, and tools of your trade. An LIT can tell you exactly which of your assets are protected.",
+        "order": 5,
+        "isActive": true
+      },
+      {
+        "title": "There Are Costs to Filing",
+        "description": "While you don't need cash up front, the cost of the process is paid from your contributions or the sale of your assets.",
+        "importance": "important",
+        "icon": "cash-outline",
+        "expandedContent": "The government sets the fees for the LIT. In bankruptcy, these fees, plus payments to your creditors, come from any non-exempt assets you have and/or required monthly 'surplus income' payments. In a consumer proposal, the trustee's fees are simply part of your single monthly payment.",
+        "order": 6,
+        "isActive": true
+      }
+    ],
+    "legalReferences": [
+      {
+        "title": "Bankruptcy and Insolvency Act (BIA)",
+        "type": "federal_act",
+        "jurisdiction": "federal",
+        "url": "https://laws-lois.justice.gc.ca/eng/acts/b-3/",
+        "summary": "This is the main federal law that governs all bankruptcy and consumer proposal proceedings across Canada. It sets the rules for trustees, creditors, and debtors.",
+        "relevantSections": [
+          "Part III (Consumer Proposals)",
+          "Part II (Bankruptcy Orders)",
+          "Section 69 (Stay of Proceedings)",
+          "Section 178 (Debts Not Released by Discharge)"
+        ],
+        "lastVerified": "2025-08-10",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "Civil Enforcement Act",
+        "type": "provincial_act",
+        "jurisdiction": "alberta",
+        "url": "https://www.alberta.ca/civil-enforcement-act-overview",
+        "summary": "This Alberta law outlines how creditors can collect debts, including seizing property and garnishing wages. It also lists the specific assets that are exempt (protected) from seizure in Alberta.",
+        "relevantSections": [
+          "Part 5 (Garnishment)",
+          "Part 10 (Exemptions)"
+        ],
+        "lastVerified": "2025-08-10",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "Limitations Act",
+        "type": "provincial_act",
+        "jurisdiction": "alberta",
+        "url": "https://www.canlii.org/en/ab/laws/stat/rsa-2000-c-l-12/latest/",
+        "summary": "This Alberta law sets the time limits for creditors to sue you for a debt. For most unsecured debts, if a creditor doesn't sue you within two years of your last payment or acknowledgment of the debt, they lose the right to do so.",
+        "relevantSections": [
+          "Section 3 (Basic Limitation Period)"
+        ],
+        "lastVerified": "2025-08-10",
+        "order": 3,
+        "isActive": true
+      }
+    ],
+    "commonScenarios": [
+      {
+        "title": "Getting Calls from Collection Agencies",
+        "description": "A collection agency has started calling you about an old bill. They call frequently and you're not sure what your rights are or if you even have to pay.",
+        "complexity": "simple",
+        "urgency": "medium",
+        "selfHelpPossible": true,
+        "estimatedCost": "Free",
+        "timeframe": "1-2 days",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "My Wages Are Being Garnished",
+        "description": "Your employer told you that a portion of your paycheque is being sent directly to a creditor because of a court order (a Garnishee Summons).",
+        "complexity": "complex",
+        "urgency": "high",
+        "selfHelpPossible": false,
+        "estimatedCost": "Free consultation, filing costs vary",
+        "timeframe": "Immediate action needed",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "Choosing Between a Consumer Proposal and Bankruptcy",
+        "description": "You have significant debt, a steady income, and assets like a house and car. You need to decide which legal process is better for your situation.",
+        "complexity": "moderate",
+        "urgency": "medium",
+        "selfHelpPossible": false,
+        "estimatedCost": "Free consultation",
+        "timeframe": "1-3 weeks for decision",
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "title": "I've Been Sued for a Debt",
+        "description": "You were served with official court documents, like a Statement of Claim from the Alberta Court of Justice, demanding payment for a debt.",
+        "complexity": "moderate",
+        "urgency": "high",
+        "selfHelpPossible": true,
+        "estimatedCost": "$0 - $500+",
+        "timeframe": "Must respond within 20 days",
+        "order": 4,
+        "isActive": true
+      },
+      {
+        "title": "I'm Worried About Losing My House or Car",
+        "description": "You are considering bankruptcy but have a mortgage and a car loan. You want to know if you can keep these assets through the process.",
+        "complexity": "complex",
+        "urgency": "medium",
+        "selfHelpPossible": false,
+        "estimatedCost": "Free consultation",
+        "timeframe": "1-3 weeks for decision",
+        "order": 5,
+        "isActive": true
+      },
+      {
+        "title": "My Student Loan Debt is Unmanageable",
+        "description": "You have a large government student loan and have been out of school for several years, but you still can't afford the payments.",
+        "complexity": "complex",
+        "urgency": "medium",
+        "selfHelpPossible": false,
+        "estimatedCost": "Free consultation",
+        "timeframe": "Varies",
+        "order": 6,
+        "isActive": true
+      }
+    ],
+    "selfHelpResources": [
+      {
+        "title": "Dealing with Debt Collectors Guide",
+        "type": "guide",
+        "description": "Official Alberta government guide explaining your rights and the rules debt collectors must follow.",
+        "downloadUrl": null,
+        "externalUrl": "https://www.alberta.ca/dealing-with-debt-collectors",
+        "prerequisites": [],
+        "difficulty": "beginner",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "Search for a Licensed Insolvency Trustee (LIT)",
+        "type": "guide",
+        "description": "A directory from the Office of the Superintendent of Bankruptcy to find a licensed trustee in your area.",
+        "downloadUrl": null,
+        "externalUrl": "https://www.ic.gc.ca/eic/site/bsf-osb.nsf/eng/h_br01248.html",
+        "prerequisites": [
+          "A general idea of your debts and assets."
+        ],
+        "difficulty": "beginner",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "Debt Solutions: A Consumer's Guide",
+        "type": "guide",
+        "description": "A comprehensive guide from the Financial Consumer Agency of Canada explaining all debt relief options.",
+        "downloadUrl": null,
+        "externalUrl": "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-solutions-guide.html",
+        "prerequisites": [],
+        "difficulty": "beginner",
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "title": "Budgeting and Debt Calculators",
+        "type": "calculator",
+        "description": "Tools from the Government of Canada to help you build a budget and understand how fast you can pay off debt.",
+        "downloadUrl": null,
+        "externalUrl": "https://www.canada.ca/en/financial-consumer-agency/services/financial-tools/budgeting-debt-management.html",
+        "prerequisites": [
+          "Know your monthly income and expenses."
+        ],
+        "difficulty": "beginner",
+        "order": 4,
+        "isActive": true
+      },
+      {
+        "title": "Responding to a Civil Claim (Provincial Court)",
+        "type": "guide",
+        "description": "Information from Alberta Courts on what to do if you are sued for a debt in Provincial Court, including forms and instructions.",
+        "downloadUrl": null,
+        "externalUrl": "https://www.albertacourts.ca/pc/areas-of-law/civil/claims/responding",
+        "prerequisites": [
+          "You have been served with a Civil Claim form."
+        ],
+        "difficulty": "intermediate",
+        "order": 5,
+        "isActive": true
+      }
+    ],
+    "decisionNodes": [
+      {
+        "question": "What is your most pressing debt issue right now?",
+        "type": "question",
+        "options": [
+          {
+            "text": "I'm getting calls from debt collectors.",
+            "nextNodeId": "q_collectors"
+          },
+          {
+            "text": "My wages are being taken or I've received court papers.",
+            "nextNodeId": "q_legal_action"
+          },
+          {
+            "text": "I can't keep up with payments and need a long-term solution.",
+            "nextNodeId": "q_long_term"
+          }
+        ],
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "question": "Are the collectors violating rules (e.g., calling at all hours, threatening you, discussing your debt with others)?",
+        "type": "question",
+        "options": [
+          {
+            "text": "Yes, their behaviour is harassing.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "self_help",
+              "explanation": "Alberta has strict rules for collection agencies. Harassing behaviour is illegal. You can file a formal complaint and force them to stop.",
+              "nextSteps": [
+                "Review the 'Dealing with Debt Collectors Guide' from the Alberta Government.",
+                "Document every call: date, time, who you spoke to, and what was said.",
+                "File a complaint with Consumer Protection Alberta.",
+                "You can send a registered letter to the agency stating that you will only communicate in writing."
+              ]
+            }
+          },
+          {
+            "text": "No, I just want to understand my rights.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "self_help",
+              "explanation": "Knowing your rights is key. Collectors must provide proof of the debt if you ask. Also, be aware of the 'Limitations Act' - they may not be able to sue you for very old debts.",
+              "nextSteps": [
+                "Read the 'Dealing with Debt Collectors Guide' to understand the rules.",
+                "Ask the collector to provide all communication in writing.",
+                "Do not make a small 'good faith' payment on an old debt, as this can restart the two-year time limit for them to sue you."
+              ]
+            }
+          }
+        ],
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "question": "What kind of legal action are you facing?",
+        "type": "question",
+        "options": [
+          {
+            "text": "I was served court papers (a Claim).",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "urgent_lawyer",
+              "explanation": "You have a strict deadline (usually 20 days in Alberta) to file a response with the court. Ignoring it will lead to a default judgment against you, which allows the creditor to garnish wages and seize assets.",
+              "nextSteps": [
+                "Do NOT ignore the papers. Note the deadline immediately.",
+                "Contact a lawyer or a Licensed Insolvency Trustee (LIT) right away.",
+                "Filing a consumer proposal or bankruptcy will immediately stop the lawsuit."
+              ]
+            }
+          },
+          {
+            "text": "My paycheque is being garnished.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "urgent_lawyer",
+              "explanation": "A wage garnishment means a creditor already has a court judgment against you. This is a serious situation. Filing a consumer proposal or bankruptcy is the only way to legally stop a garnishment.",
+              "nextSteps": [
+                "Contact a Licensed Insolvency Trustee (LIT) immediately. This is an emergency.",
+                "Provide your LIT with a copy of the Garnishee Summons.",
+                "Once you file a proposal or bankruptcy, the LIT will notify your employer to stop the garnishment."
+              ]
+            }
+          }
+        ],
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "question": "Do you have a regular source of income that could support a repayment plan?",
+        "type": "question",
+        "options": [
+          {
+            "text": "Yes, I have steady income.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "lawyer_consultation",
+              "explanation": "With a steady income, you are likely a good candidate for a Consumer Proposal. This allows you to make one affordable monthly payment to your creditors for up to 5 years and you can usually keep all of your assets.",
+              "nextSteps": [
+                "Gather documents showing your income, assets, and debts.",
+                "Schedule a free consultation with a Licensed Insolvency Trustee (LIT).",
+                "Ask the LIT to compare a consumer proposal versus a bankruptcy for your specific situation."
+              ]
+            }
+          },
+          {
+            "text": "No, my income is very low or unreliable.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "lawyer_consultation",
+              "explanation": "If you don't have enough income to fund a repayment plan, bankruptcy may be your most effective option to get a fresh start. It is designed to provide relief for the 'honest but unfortunate debtor'.",
+              "nextSteps": [
+                "Gather documents showing your income (if any), assets, and debts.",
+                "Schedule a free consultation with a Licensed Insolvency Trustee (LIT).",
+                "Discuss the bankruptcy process, including which assets are protected in Alberta and what duties you will have."
+              ]
+            }
+          }
+        ],
+        "order": 4,
+        "isActive": true
+      }
+    ]
+  }

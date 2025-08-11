@@ -1,0 +1,398 @@
+{
+    "legalAreaDetail": {
+      "slug": "small-claims-court",
+      "title": "Small Claims Court",
+      "shortDescription": "A simpler way to sue for money or property valued up to $100,000 in Alberta, designed for people to use without a lawyer.",
+      "fullDescription": "The Alberta Court of Justice, Civil Division, is commonly known as Small Claims Court. It is designed to be a more accessible, faster, and less formal way for people to resolve legal disputes involving money or the recovery of personal property. It's the right place for claims like unpaid loans, contract breaches, property damage, or unpaid invoices, as long as the total amount you are seeking is $100,000 or less.\n\nThe process is streamlined so that individuals can often represent themselves without needing to hire a lawyer, though getting legal advice is always a wise option. The rules are simpler than in the higher Court of King's Bench. Before a case goes to a full trial, parties are often required to participate in mediation or other settlement meetings to encourage resolving the dispute without a judge's final decision.\n\nWinning your case is not the final step. If the other party does not pay you voluntarily, you are responsible for taking further legal steps to 'enforce' the judgment and collect the money owed to you. The court does not collect the funds on your behalf.",
+      "urgencyLevel": "medium",
+      "complexity": "moderate",
+      "estimatedReadTime": 9,
+      "lastUpdated": "2025-08-10",
+      "reviewedBy": "Gemini, Legal Information Specialist",
+      "tags": [
+        "small claims",
+        "civil court",
+        "suing",
+        "debt collection",
+        "contract dispute",
+        "alberta court of justice",
+        "lawsuit",
+        "$100,000 limit"
+      ],
+      "relatedAreas": [
+        "consumer-protection",
+        "landlord-tenant-disputes",
+        "employment-law",
+        "debt-and-bankruptcy"
+      ],
+      "isActive": true
+    },
+    "keyConsiderations": [
+      {
+        "title": "Monetary Limit is $100,000",
+        "description": "You can only sue for up to $100,000. If your claim is for more, you must either reduce it to $100,000 or go to the more complex Court of King's Bench.",
+        "importance": "critical",
+        "icon": "cash-outline",
+        "expandedContent": "If your claim is for $110,000, you cannot sue for that amount in Small Claims Court. You have two choices: 1) Give up the extra $10,000 and sue for the maximum of $100,000. 2) Sue for the full amount in the Court of King's Bench, which is a much more expensive and complicated process where you will almost certainly need a lawyer.",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "Two-Year Time Limit",
+        "description": "You generally have two years to file a claim from the date you discovered the problem. Missing this deadline usually means you lose your right to sue forever.",
+        "importance": "critical",
+        "icon": "calendar-outline",
+        "expandedContent": "This is called a 'limitation period'. The two-year clock starts running from the day you knew, or reasonably should have known, that you had a legal claim. There are very few exceptions to this rule, so it is critical to act promptly.",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "Winning Isn't The End",
+        "description": "Winning your case doesn't guarantee you'll get paid. The court does not collect the money for you; you must take separate steps to enforce the judgment.",
+        "importance": "critical",
+        "icon": "shield-checkmark-outline",
+        "expandedContent": "If you win and the other party (the 'Debtor') refuses to pay, you must start a new process called enforcement. This can involve garnishing wages, seizing bank accounts, or registering a writ against their property. This process has its own set of forms, fees, and procedures.",
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "title": "Self-Representation is Common",
+        "description": "The court is designed for people to represent themselves. However, legal advice can be very helpful, especially if your case is complicated.",
+        "importance": "important",
+        "icon": "people-outline",
+        "expandedContent": "You are not required to have a lawyer. The forms and procedures are simplified for public use. However, a lawyer can provide valuable help, such as reviewing your claim, preparing you for trial, or helping you negotiate a settlement.",
+        "order": 4,
+        "isActive": true
+      },
+      {
+        "title": "Mediation is Likely",
+        "description": "Before a trial, you may have to attend mediation or another dispute resolution meeting to try and settle the case. Many cases are resolved this way.",
+        "importance": "important",
+        "icon": "chatbubbles-outline",
+        "expandedContent": "The court system encourages settlement. You may be scheduled for a pre-trial conference or mediation where a judge or mediator will help you and the other party discuss the issues and try to reach an agreement. This is a mandatory step in many cases.",
+        "order": 5,
+        "isActive": true
+      },
+      {
+        "title": "Costs and Fees",
+        "description": "There are fees to file your claim and other documents. If you win, you may be able to recover some of your costs from the other party, but not always the full amount.",
+        "importance": "helpful",
+        "icon": "receipt-outline",
+        "expandedContent": "You must pay a fee to the court clerk to file your claim. There are other fees for filing additional documents or for serving them on the other party. While you can ask the judge to order the losing party to pay your costs, the amount awarded is based on a set tariff and may not cover all your expenses.",
+        "order": 6,
+        "isActive": true
+      }
+    ],
+    "legalReferences": [
+      {
+        "title": "Provincial Court Civil Procedure Regulation",
+        "type": "regulation",
+        "jurisdiction": "alberta",
+        "url": "https://www.canlii.org/en/ab/laws/regu/alta-reg-176-2018/latest/alta-reg-176-2018.html",
+        "summary": "This regulation contains the specific step-by-step rules you must follow when you sue someone in Small Claims Court, from filing your claim to trial.",
+        "relevantSections": [
+          "Part 1 - Commencement of Action",
+          "Part 4 - Pre-Trial Procedures",
+          "Part 5 - Trial and Judgment"
+        ],
+        "lastVerified": "2025-08-10",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "Court of Justice Act",
+        "type": "provincial_act",
+        "jurisdiction": "alberta",
+        "url": "https://www.canlii.org/en/ab/laws/stat/rsa-2000-c-c-29.5/latest/",
+        "summary": "This is the main law that creates the Alberta Court of Justice (which includes Small Claims Court) and gives it the power to hear civil cases up to $100,000.",
+        "relevantSections": [
+          "Part 4 - Civil Claims",
+          "Section 48 - Jurisdiction"
+        ],
+        "lastVerified": "2025-08-10",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "Limitations Act",
+        "type": "provincial_act",
+        "jurisdiction": "alberta",
+        "url": "https://www.canlii.org/en/ab/laws/stat/rsa-2000-c-l-12/latest/",
+        "summary": "This law sets the deadlines for filing a lawsuit. In most small claims cases, you have two years from when you knew (or should have known) you had a claim.",
+        "relevantSections": [
+          "Section 3"
+        ],
+        "lastVerified": "2025-08-10",
+        "order": 3,
+        "isActive": true
+      }
+    ],
+    "commonScenarios": [
+      {
+        "title": "Unpaid Invoice for Services",
+        "description": "You are a small business owner, contractor, or freelancer, and a client refuses to pay your invoice for work you completed according to your agreement.",
+        "complexity": "simple",
+        "urgency": "medium",
+        "selfHelpPossible": true,
+        "estimatedCost": "$100-$300 in court fees",
+        "timeframe": "3-9 months",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "Unpaid Personal Loan",
+        "description": "You loaned money to a friend, family member, or acquaintance who has not paid it back as promised, whether the agreement was verbal or in writing.",
+        "complexity": "simple",
+        "urgency": "medium",
+        "selfHelpPossible": true,
+        "estimatedCost": "$100-$300 in court fees",
+        "timeframe": "3-9 months",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "Contractor Did Poor Work",
+        "description": "You hired a contractor for home renovations who did a terrible job, left the work unfinished, or caused damage to your property, and they refuse to fix it or refund your money.",
+        "complexity": "moderate",
+        "urgency": "high",
+        "selfHelpPossible": true,
+        "estimatedCost": "$200-$1000 in court fees, plus cost of expert quotes",
+        "timeframe": "6-18 months",
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "title": "Damage to Your Property",
+        "description": "Someone carelessly damaged your property (e.g., a neighbour's tree fell on your shed, someone dented your car door) and their insurance won't cover it or they refuse to pay for repairs.",
+        "complexity": "moderate",
+        "urgency": "medium",
+        "selfHelpPossible": true,
+        "estimatedCost": "$100-$500 in court fees",
+        "timeframe": "4-10 months",
+        "order": 4,
+        "isActive": true
+      },
+      {
+        "title": "Breach of Contract for Goods",
+        "description": "You had an agreement to buy or sell something (like a used vehicle or furniture), and the other person backed out of the deal, causing you financial loss.",
+        "complexity": "moderate",
+        "urgency": "medium",
+        "selfHelpPossible": true,
+        "estimatedCost": "$100-$400 in court fees",
+        "timeframe": "4-12 months",
+        "order": 5,
+        "isActive": true
+      },
+      {
+        "title": "Landlord/Tenant Monetary Dispute",
+        "description": "After a tenancy has ended, a landlord is seeking money for damages that exceed the security deposit, or a tenant is seeking the return of their deposit or other funds from the landlord.",
+        "complexity": "moderate",
+        "urgency": "high",
+        "selfHelpPossible": true,
+        "estimatedCost": "$100-$300 in court fees",
+        "timeframe": "3-9 months",
+        "order": 6,
+        "isActive": true
+      }
+    ],
+    "selfHelpResources": [
+      {
+        "title": "Filing a Civil Claim Guide",
+        "type": "guide",
+        "description": "An official step-by-step guide from the Alberta Courts on how to start and manage a small claims action from beginning to end.",
+        "downloadUrl": "https://albertacourts.ca/docs/default-source/cj/filing-a-civil-claim.pdf?sfvrsn=d2112e86_12",
+        "externalUrl": "https://albertacourts.ca/cj/civil",
+        "prerequisites": [],
+        "difficulty": "beginner",
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "title": "Civil Claim (Form 1)",
+        "type": "form",
+        "description": "This is the main form you fill out to start your lawsuit in Small Claims Court. It outlines who you are suing and why.",
+        "downloadUrl": "https://albertacourts.ca/docs/default-source/cj/form-1---civil-claim.pdf?sfvrsn=71708885_14",
+        "externalUrl": "https://albertacourts.ca/cj/civil/forms",
+        "prerequisites": [
+          "Know the full legal name and address of the person or company you are suing.",
+          "Have a clear, concise summary of your claim and the amount you are seeking."
+        ],
+        "difficulty": "beginner",
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "title": "Dispute Note (Form 2)",
+        "type": "form",
+        "description": "If you are being sued, this is the form you must file to state your defence and explain why you disagree with the claim.",
+        "downloadUrl": "https://albertacourts.ca/docs/default-source/cj/form-2---dispute-note.pdf?sfvrsn=c9718885_12",
+        "externalUrl": "https://albertacourts.ca/cj/civil/forms",
+        "prerequisites": [
+          "You must have been legally served with a Civil Claim form.",
+          "Prepare your reasons for disagreeing with all or part of the claim."
+        ],
+        "difficulty": "beginner",
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "title": "Serving Documents Guide",
+        "type": "guide",
+        "description": "Explains the strict rules for how you must legally deliver your court documents to the other party (known as 'service').",
+        "downloadUrl": "https://albertacourts.ca/docs/default-source/cj/serving-documents.pdf?sfvrsn=22032e86_10",
+        "externalUrl": "https://albertacourts.ca/cj/civil",
+        "prerequisites": [
+          "Have your court documents filed and stamped by the court clerk."
+        ],
+        "difficulty": "intermediate",
+        "order": 4,
+        "isActive": true
+      }
+    ],
+    "decisionNodes": [
+      {
+        "question": "Is your claim for money or the return of property?",
+        "type": "question",
+        "options": [
+          {
+            "text": "Yes, it is.",
+            "nextNodeId": "2"
+          },
+          {
+            "text": "No (e.g., it's about divorce, a will, or a criminal charge).",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "lawyer_consultation",
+              "explanation": "Small Claims Court only handles disputes over money or property. Other issues like family law, wills, or criminal cases are handled in different, specialized courts.",
+              "nextSteps": [
+                "Identify the correct area of law for your issue (e.g., family, criminal).",
+                "Find a lawyer specializing in that area.",
+                "Contact the Law Society of Alberta Referral Service if you need help finding a lawyer."
+              ]
+            }
+          }
+        ],
+        "order": 1,
+        "isActive": true
+      },
+      {
+        "question": "Is the total value of your claim $100,000 or less?",
+        "type": "question",
+        "options": [
+          {
+            "text": "Yes, it is $100,000 or less.",
+            "nextNodeId": "3"
+          },
+          {
+            "text": "No, it is for more than $100,000.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "lawyer_consultation",
+              "explanation": "Claims over $100,000 must be filed in the Court of King's Bench, which has more complex rules. You can abandon the amount over $100,000 to stay in Small Claims, but you should get legal advice before doing so.",
+              "nextSteps": [
+                "Consult with a lawyer about suing in the Court of King's Bench.",
+                "Discuss the risks of giving up part of your claim to stay in Small Claims Court."
+              ]
+            }
+          }
+        ],
+        "order": 2,
+        "isActive": true
+      },
+      {
+        "question": "Did the main problem happen within the last two years?",
+        "type": "question",
+        "options": [
+          {
+            "text": "Yes, it was within the last two years.",
+            "nextNodeId": "4"
+          },
+          {
+            "text": "No, it was more than two years ago.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "urgent_lawyer",
+              "explanation": "Alberta has a strict two-year time limit (limitation period) to file most claims. If you have missed this deadline, you may have lost your right to sue. A lawyer can tell you if any rare exceptions apply.",
+              "nextSteps": [
+                "Immediately gather all documents, emails, and notes with dates.",
+                "Contact a lawyer urgently to discuss if you can still file a claim."
+              ]
+            }
+          },
+          {
+            "text": "I'm not sure when the 'clock' started.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "lawyer_consultation",
+              "explanation": "The two-year time limit starts from when you knew, or should have known, that you had a claim. This 'discoverability' rule can be complex. A lawyer can help you determine your exact deadline.",
+              "nextSteps": [
+                "Create a detailed timeline of all events and communications.",
+                "Book a consultation with a lawyer to review your timeline and advise on your limitation date."
+              ]
+            }
+          }
+        ],
+        "order": 3,
+        "isActive": true
+      },
+      {
+        "question": "Have you tried to resolve this directly with the other person or company?",
+        "type": "question",
+        "options": [
+          {
+            "text": "Yes, I sent a demand letter but they won't pay.",
+            "nextNodeId": "5"
+          },
+          {
+            "text": "No, I haven't contacted them in writing yet.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "self_help",
+              "explanation": "Before suing, you should always try to resolve the issue directly. A formal 'demand letter' shows the court you made a reasonable effort to settle and can sometimes solve the problem without needing to go to court.",
+              "nextSteps": [
+                "Write a professional demand letter that clearly states the problem, what you want, and a deadline to respond.",
+                "Send the letter in a way that gives you proof of delivery (e.g., registered mail or email with a read receipt).",
+                "Keep a copy of the letter for your records."
+              ]
+            }
+          }
+        ],
+        "order": 4,
+        "isActive": true
+      },
+      {
+        "question": "Do you have clear evidence to support your claim (e.g., contracts, invoices, emails, photos)?",
+        "type": "question",
+        "options": [
+          {
+            "text": "Yes, I have good written evidence.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "self_help",
+              "explanation": "With a strong case under $100,000 and clear evidence, you are in a good position to represent yourself in Small Claims Court. Carefully follow the court procedures and use the official forms.",
+              "nextSteps": [
+                "Organize all your evidence in chronological order.",
+                "Go to the 'Self-Help Resources' section to download the 'Civil Claim' form and the 'Filing a Civil Claim' guide.",
+                "Consider a one-time meeting with a lawyer to review your claim before you file it."
+              ]
+            }
+          },
+          {
+            "text": "No, my evidence is mostly verbal or is complicated.",
+            "nextNodeId": null,
+            "outcome": {
+              "recommendation": "lawyer_consultation",
+              "explanation": "Cases that rely on 'he said, she said' arguments or complex evidence can be hard to win on your own. Getting legal advice can help you structure your case and present your evidence effectively.",
+              "nextSteps": [
+                "Write down your memory of all verbal conversations, including dates and who was present.",
+                "Check if you are eligible for assistance from Legal Aid Alberta or a local community legal clinic.",
+                "Consider hiring a lawyer for 'unbundled services' (help with specific tasks like drafting documents or coaching)."
+              ]
+            }
+          }
+        ],
+        "order": 5,
+        "isActive": true
+      }
+    ]
+  }
