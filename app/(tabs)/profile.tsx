@@ -6,12 +6,14 @@ import { useAuthActions } from '@convex-dev/auth/react';
 import { useRouter } from 'expo-router';
 import { api } from '@/convex/_generated/api';
 import { Ionicons } from '@expo/vector-icons';
+import ErrorBoundary, { useErrorHandler } from '@/components/ErrorBoundary';
 
-export default function ProfileScreen() {
+function ProfileScreenContent() {
   const viewer = useQuery(api.users.viewer);
   const { signOut } = useAuthActions();
   const router = useRouter();
   const [isSigningOut, setIsSigningOut] = useState(false);
+  const handleError = useErrorHandler();
 
   const handleSignOut = async () => {
     try {
@@ -22,6 +24,7 @@ export default function ProfileScreen() {
     } catch (error) {
       console.error('Error signing out:', error);
       setIsSigningOut(false);
+      handleError(new Error('Failed to sign out. Please try again.'));
     }
   };
 
@@ -147,5 +150,18 @@ export default function ProfileScreen() {
         </YStack>
       </YStack>
     </View>
+  );
+}
+
+export default function ProfileScreen() {
+  const handleProfileError = (error: Error, errorInfo: any) => {
+    console.error('Profile Screen Error:', error, errorInfo);
+    // In production, send to error tracking service
+  };
+
+  return (
+    <ErrorBoundary onError={handleProfileError}>
+      <ProfileScreenContent />
+    </ErrorBoundary>
   );
 }

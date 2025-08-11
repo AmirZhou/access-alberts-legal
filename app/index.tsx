@@ -8,6 +8,7 @@ import { Button, View, YStack } from "tamagui";
 import { router } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
 import * as SplashScreen from "expo-splash-screen";
+import ErrorBoundary from "@/components/ErrorBoundary";
 
 export default function Index() {
   // Hide splash screen for unauthenticated users after a brief moment
@@ -21,27 +22,38 @@ export default function Index() {
     return () => clearTimeout(timer);
   }, []);
 
-  return (
-    <Pressable
-      onPress={(event) => {
-        if (event.target === event.currentTarget) {
-          Keyboard.dismiss();
-        }
-      }}
-      style={{
-        flex: 1,
-        alignItems: "center",
-        cursor: "auto",
-      }}
-    >
-      <Unauthenticated>
-        <SignIn />
-      </Unauthenticated>
+  const handleAuthError = (error: Error, errorInfo: any) => {
+    console.error('Authentication Error:', error, errorInfo);
+    // In production, send to error tracking service
+  };
 
-      <Authenticated>
-        <Content />
-      </Authenticated>
-    </Pressable>
+  return (
+    <ErrorBoundary onError={handleAuthError}>
+      <Pressable
+        onPress={(event) => {
+          if (event.target === event.currentTarget) {
+            Keyboard.dismiss();
+          }
+        }}
+        style={{
+          flex: 1,
+          alignItems: "center",
+          cursor: "auto",
+        }}
+      >
+        <Unauthenticated>
+          <ErrorBoundary onError={(error, info) => console.error('SignIn Error:', error, info)}>
+            <SignIn />
+          </ErrorBoundary>
+        </Unauthenticated>
+
+        <Authenticated>
+          <ErrorBoundary onError={(error, info) => console.error('Content Error:', error, info)}>
+            <Content />
+          </ErrorBoundary>
+        </Authenticated>
+      </Pressable>
+    </ErrorBoundary>
   );
 }
 

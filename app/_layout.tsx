@@ -7,6 +7,7 @@ import { config } from "@tamagui/config/v3";
 import { Toasts } from "./Toasts";
 import * as SplashScreen from "expo-splash-screen";
 import { useEffect } from "react";
+import ErrorBoundary from "@/components/ErrorBoundary";
 
 // Keep the splash screen visible while we fetch resources
 SplashScreen.preventAutoHideAsync();
@@ -35,33 +36,42 @@ export default function RootLayout() {
     // to ensure proper authentication flow timing
   }, []);
 
+  const handleRootError = (error: Error, errorInfo: any) => {
+    console.error('Root Application Error:', error, errorInfo);
+    // In production, send to error tracking service like Sentry
+  };
+
   return (
-    <TamaguiProvider config={tamaguiConfig}>
-      <Toasts>
-        <ConvexAuthProvider
-          client={convex}
-          storage={
-            window.localStorage === undefined
-              ? secureStorage
-              : window.localStorage
-          }
-        >
-          <Stack>
-            <Stack.Screen name="index" />
-            <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-            <Stack.Screen name="legal-aid" options={{ title: 'Legal Aid' }} />
-            <Stack.Screen name="family-law" options={{ title: 'Family Law' }} />
-            <Stack.Screen name="immigration" options={{ title: 'Immigration' }} />
-            <Stack.Screen name="criminal-law" options={{ title: 'Criminal Law' }} />
-            <Stack.Screen name="housing-law" options={{ title: 'Housing Law' }} />
-            <Stack.Screen name="family-law-resources" options={{ title: 'Family Law Resources' }} />
-            <Stack.Screen name="employment-law" options={{ title: 'Employment Law' }} />
-            <Stack.Screen name="traffic-law" options={{ title: 'Traffic Law' }} />
-            <Stack.Screen name="health-law" options={{ title: 'Health Law' }} />
-            <Stack.Screen name="emergency" options={{ title: 'Emergency Legal Help' }} />
-          </Stack>
-        </ConvexAuthProvider>
-      </Toasts>
-    </TamaguiProvider>
+    <ErrorBoundary onError={handleRootError}>
+      <TamaguiProvider config={tamaguiConfig}>
+        <Toasts>
+          <ConvexAuthProvider
+            client={convex}
+            storage={
+              window.localStorage === undefined
+                ? secureStorage
+                : window.localStorage
+            }
+          >
+            <ErrorBoundary onError={(error, info) => console.error('Navigation Error:', error, info)}>
+              <Stack>
+                <Stack.Screen name="index" />
+                <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+                <Stack.Screen name="legal-aid" options={{ title: 'Legal Aid' }} />
+                <Stack.Screen name="family-law" options={{ title: 'Family Law' }} />
+                <Stack.Screen name="immigration" options={{ title: 'Immigration' }} />
+                <Stack.Screen name="criminal-law" options={{ title: 'Criminal Law' }} />
+                <Stack.Screen name="housing-law" options={{ title: 'Housing Law' }} />
+                <Stack.Screen name="family-law-resources" options={{ title: 'Family Law Resources' }} />
+                <Stack.Screen name="employment-law" options={{ title: 'Employment Law' }} />
+                <Stack.Screen name="traffic-law" options={{ title: 'Traffic Law' }} />
+                <Stack.Screen name="health-law" options={{ title: 'Health Law' }} />
+                <Stack.Screen name="emergency" options={{ title: 'Emergency Legal Help' }} />
+              </Stack>
+            </ErrorBoundary>
+          </ConvexAuthProvider>
+        </Toasts>
+      </TamaguiProvider>
+    </ErrorBoundary>
   );
 }

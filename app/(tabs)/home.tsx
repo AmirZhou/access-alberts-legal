@@ -12,15 +12,18 @@ import {
   quickAccessData,
   legalResourcesData
 } from '../../components/home';
+import ErrorBoundary, { useErrorHandler } from '@/components/ErrorBoundary';
+import ErrorBoundaryTest from '@/components/ErrorBoundaryTest';
 
 /**
  * Main HomeScreen component that serves as the entry point for the Access Alberta Legal app
  * Implements a responsive scrollable layout with header, search, and content sections
  */
-export default function HomeScreen() {
+function HomeScreenContent() {
   const router = useRouter();
   const [searchQuery, setSearchQuery] = useState('');
   const media = useMedia();
+  const handleError = useErrorHandler();
 
   // Responsive spacing configuration
   const getSpacing = () => {
@@ -76,6 +79,7 @@ export default function HomeScreen() {
       router.push(item.route as any);
     } catch (error) {
       console.error('Failed to navigate to quick access item:', error);
+      handleError(new Error('Failed to navigate to quick access item'));
     }
   };
 
@@ -84,6 +88,7 @@ export default function HomeScreen() {
       router.push(resource.route as any);
     } catch (error) {
       console.error('Failed to navigate to legal resource:', error);
+      handleError(new Error('Failed to navigate to legal resource'));
     }
   };
 
@@ -97,6 +102,9 @@ export default function HomeScreen() {
         <YStack>
           {/* Header Section */}
           <HeaderSection onMenuPress={handleMenuPress} />
+          
+          {/* Development Error Boundary Test */}
+          <ErrorBoundaryTest onTestError={handleError} />
           
           {/* Search Input */}
           <SearchInput
@@ -130,5 +138,18 @@ export default function HomeScreen() {
         </YStack>
       </ScrollView>
     </View>
+  );
+}
+
+export default function HomeScreen() {
+  const handleHomeError = (error: Error, errorInfo: any) => {
+    console.error('Home Screen Error:', error, errorInfo);
+    // In production, send to error tracking service
+  };
+
+  return (
+    <ErrorBoundary onError={handleHomeError}>
+      <HomeScreenContent />
+    </ErrorBoundary>
   );
 }
