@@ -68,14 +68,6 @@ const Recommendation = v.union(
   v.literal("legal_aid")
 );
 
-const GeneralResourceType = v.union(
-  v.literal("article"),
-  v.literal("video"),
-  v.literal("podcast"),
-  v.literal("tool"),
-  v.literal("external_site"),
-  v.literal("government_resource")
-);
 
 // --- MAIN SCHEMA DEFINITION ---
 
@@ -83,10 +75,19 @@ export default defineSchema({
   // --- AUTHENTICATION ---
   ...authTables,
   
-  // --- USER MANAGEMENT ---
-  userProfiles: defineTable({
-    userId: v.id("users"),
-    role: UserRole,
+  // --- EXTENDED USERS TABLE (CONVEX AUTH BEST PRACTICE) ---
+  users: defineTable({
+    // Convex Auth default fields (optional, will be managed automatically)
+    name: v.optional(v.string()),
+    email: v.optional(v.string()),
+    emailVerificationTime: v.optional(v.number()),
+    phone: v.optional(v.string()),
+    phoneVerificationTime: v.optional(v.number()),
+    image: v.optional(v.string()),
+    isAnonymous: v.optional(v.boolean()),
+    
+    // --- CUSTOM EXTENDED FIELDS ---
+    role: v.optional(UserRole),
     firstName: v.optional(v.string()),
     lastName: v.optional(v.string()),
     phoneNumber: v.optional(v.string()),
@@ -101,24 +102,21 @@ export default defineSchema({
     })),
     legalInterests: v.optional(v.array(v.id("legalAreaDetails"))),
     preferredLanguages: v.optional(v.array(v.string())),
-    notificationPreferences: v.object({
+    notificationPreferences: v.optional(v.object({
       email: v.boolean(),
       push: v.boolean(),
       sms: v.boolean(),
       legalUpdates: v.boolean(),
       emergencyAlerts: v.boolean(),
-    }),
+    })),
     searchRadius: v.optional(v.number()),
-    createdAt: v.number(),
-    updatedAt: v.number(),
     lastLoginAt: v.optional(v.number()),
-    isActive: v.boolean(),
-    deletedAt: v.optional(v.number()),
-    privacyConsent: v.boolean(),
+    isActive: v.optional(v.boolean()),
+    privacyConsent: v.optional(v.boolean()),
     termsAcceptedAt: v.optional(v.number()),
-    marketingConsent: v.boolean(),
+    marketingConsent: v.optional(v.boolean()),
   })
-    .index("by_user", ["userId"])
+    .index("email", ["email"])
     .index("by_role", ["role"])
     .index("by_active", ["isActive"]),
 
@@ -157,16 +155,6 @@ export default defineSchema({
     .index("by_service", ["serviceId"])
     .index("by_user_and_service", ["userId", "serviceId"]),
 
-  userFavoriteResources: defineTable({
-    userId: v.id("users"),
-    resourceId: v.id("legalResources"),
-    addedAt: v.number(),
-    notes: v.optional(v.string()),
-    tags: v.optional(v.array(v.string())),
-  })
-    .index("by_user", ["userId"])
-    .index("by_resource", ["resourceId"])
-    .index("by_user_and_resource", ["userId", "resourceId"]),
 
   // --- SEARCH HISTORY WITH TYPE-SAFE RELATIONS ---
   
@@ -182,7 +170,6 @@ export default defineSchema({
     resultsCount: v.number(),
     clickedLawyers: v.optional(v.array(v.id("lawyers"))),
     clickedServices: v.optional(v.array(v.id("legalAidServices"))),
-    clickedResources: v.optional(v.array(v.id("legalResources"))),
     clickedAreas: v.optional(v.array(v.id("legalAreaDetails"))),
     searchedAt: v.number(),
   })
@@ -231,18 +218,6 @@ export default defineSchema({
     .index("by_user_and_service", ["userId", "serviceId"])
     .index("by_user_relevance", ["userId", "relevanceScore"]),
 
-  userRecommendationResources: defineTable({
-    userId: v.id("users"),
-    resourceId: v.id("legalResources"),
-    relevanceScore: v.number(),
-    reasons: v.array(v.string()),
-    generatedAt: v.number(),
-    clicked: v.boolean(),
-    dismissed: v.optional(v.boolean()),
-  })
-    .index("by_user", ["userId"])
-    .index("by_user_and_resource", ["userId", "resourceId"])
-    .index("by_user_relevance", ["userId", "relevanceScore"]),
 
   // --- MAIN LEGAL CONTENT ---
   
@@ -386,6 +361,13 @@ export default defineSchema({
     address: v.optional(v.string()),
     website: v.optional(v.string()),
     
+    // Profile images from randomuser.me API
+    profileImage: v.optional(v.object({
+      large: v.string(),
+      medium: v.string(),
+      thumbnail: v.string(),
+    })),
+    
     // Location for geographic filtering
     location: v.optional(v.object({
       city: v.string(),
@@ -463,26 +445,4 @@ export default defineSchema({
     .index("by_walk_in", ["isWalkInAvailable"])
     .index("by_active", ["isActive"]),
 
-  // General resources that can apply to multiple areas
-  legalResources: defineTable({
-    title: v.string(),
-    description: v.string(),
-    type: GeneralResourceType,
-    url: v.optional(v.string()),
-    
-    // Optional: Can be relevant to multiple areas
-    legalAreaIds: v.optional(v.array(v.id("legalAreaDetails"))),
-    
-    tags: v.optional(v.array(v.string())),
-    provider: v.optional(v.string()),
-    lastUpdated: v.optional(v.string()),
-    viewCount: v.optional(v.number()),
-    isActive: v.boolean(),
-    isFeatured: v.optional(v.boolean()),
-    createdAt: v.number(),
-    updatedAt: v.optional(v.number()),
-  })
-    .index("by_type", ["type"])
-    .index("by_active", ["isActive"])
-    .index("by_featured", ["isFeatured"]),
 });

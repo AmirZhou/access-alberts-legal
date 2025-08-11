@@ -10,6 +10,7 @@
 
 import { auth } from "../auth";
 import { ConvexError } from "convex/values";
+import type { Doc } from "../_generated/dataModel";
 
 // User roles for authorization
 export type UserRole = "admin" | "legal_professional" | "client" | "support_staff";
@@ -74,7 +75,7 @@ export async function requireAuth(ctx: any): Promise<string> {
  */
 export async function requireAuthWithUser(ctx: any): Promise<{
   userId: string;
-  user: any;
+  user: Doc<"users">;
 }> {
   const userId = await requireAuth(ctx);
   
@@ -98,17 +99,11 @@ export async function requireAuthWithUser(ctx: any): Promise<{
 export async function requirePermission(
   ctx: any, 
   requiredPermission: Permission
-): Promise<{ userId: string; user: any; userProfile?: any }> {
+): Promise<{ userId: string; user: Doc<"users"> }> {
   const { userId, user } = await requireAuthWithUser(ctx);
   
-  // Get user profile for role information
-  const userProfile = await ctx.db
-    .query("userProfiles")
-    .withIndex("by_user", (q: any) => q.eq("userId", userId))
-    .unique();
-  
-  // Default to 'client' role if no profile exists
-  const userRole: UserRole = userProfile?.role || "client";
+  // Get user role from extended users table
+  const userRole: UserRole = user?.role || "client";
   
   // Check if user's role has the required permission
   const userPermissions = ROLE_PERMISSIONS[userRole] || [];
@@ -120,7 +115,7 @@ export async function requirePermission(
     );
   }
   
-  return { userId, user, userProfile };
+  return { userId, user };
 }
 
 /**
@@ -150,19 +145,18 @@ export async function requireOwnership(
  */
 export async function requireAdmin(ctx: any): Promise<{
   userId: string;
-  user: any;
-  userProfile: any;
+  user: Doc<"users">;
 }> {
-  const { userId, user, userProfile } = await requirePermission(ctx, "admin:system");
+  const { userId, user } = await requirePermission(ctx, "admin:system");
   
   // Additional safety check
-  if (userProfile?.role !== "admin") {
+  if (user?.role !== "admin") {
     throw new ConvexError(
       "Administrative privileges required. This operation is restricted to system administrators."
     );
   }
   
-  return { userId, user, userProfile };
+  return { userId, user };
 }
 
 /**

@@ -41,28 +41,58 @@ npx expo start --web
 
 ## Architecture
 
+### Full-Stack Type Safety with Convex
+This project implements end-to-end type safety using Convex's generated types system:
+
+#### **Type Safety Workflow:**
+1. **Schema Definition**: All data structures defined in `convex/schema.ts` with TypeScript validators
+2. **Generated Types**: `npx convex dev` automatically generates `convex/_generated/dataModel.d.ts`
+3. **Frontend Integration**: Import and use `Doc<"tablename">` and `Id<"tablename">` types throughout React Native components
+4. **Backend Functions**: Use generated types in queries, mutations, and actions for complete type safety
+
+#### **Key Type Safety Patterns:**
+```ts
+// Backend (Convex Functions)
+import { Doc, Id } from "./_generated/dataModel";
+
+export default query({
+  args: { id: v.id("legalAreaDetails") },
+  handler: async (ctx, args) => {
+    const area: Doc<"legalAreaDetails"> | null = await ctx.db.get(args.id);
+    return area;
+  },
+});
+
+// Frontend (React Native)
+import type { Doc, Id } from "../convex/_generated/dataModel";
+
+interface Props {
+  legalArea: Doc<"legalAreaDetails">;
+}
+
+function LegalAreaCard({ legalArea }: Props) {
+  // Fully type-safe access to all schema fields
+  return <Text>{legalArea.title}</Text>;
+}
+```
+
 ### Authentication Flow
 - **Backend**: Convex Auth handles all authentication logic in `convex/auth.ts`
 - **Frontend**: ConvexAuthProvider wraps the app in `app/_layout.tsx` with secure storage integration
 - **UI**: Tab-based authentication showcase in `app/SignIn.tsx` with separate components for each auth method
 
 ### Key Files
+- `convex/schema.ts` - **Database schema with comprehensive TypeScript validators**
+- `convex/_generated/dataModel.d.ts` - **Auto-generated types (DO NOT EDIT)**
 - `convex/auth.ts` - Main authentication configuration with all providers
-- `convex/schema.ts` - Database schema extending Convex Auth tables  
 - `convex/http.ts` - HTTP routes for auth endpoints
 - `app/_layout.tsx` - Root layout with ConvexAuthProvider and secure storage setup
 - `app/index.tsx` - Main app entry with authenticated/unauthenticated routing
 - `app/SignIn.tsx` - Authentication UI with tabbed interface
 
-### Authentication Providers Structure
-- `app/auth/oauth/` - OAuth providers (GitHub, Google)
-- `app/auth/otp/` - OTP authentication (email and SMS)
-- `app/auth/password/` - Password-based authentication with reset
-- `app/auth/SignInFormEmailLink.tsx` - Magic link authentication
-
 ### Tech Stack
 - **Frontend**: Expo, React Native, Tamagui (UI library)
-- **Backend**: Convex (serverless backend)
+- **Backend**: Convex (serverless backend with full TypeScript support)
 - **Auth**: Convex Auth with Auth.js providers
 - **Storage**: Expo SecureStore for tokens
 - **Email**: Resend for OTP/magic links
@@ -99,15 +129,30 @@ This project is the **target destination** for migrating from the **Access Alber
 
 ## Development Notes
 
-- Always start `npx convex dev` before starting the Expo development server
+### **Essential Development Workflow:**
+1. **Always start `npx convex dev` first** - This generates types and watches for schema changes
+2. **Use generated types everywhere** - Import `Doc`, `Id`, and API types from `convex/_generated`
+3. **Check generated code into version control** - Ensures team has latest types
+
+### **Type Safety Best Practices:**
+- **Use `Doc<"tablename">` and `Id<"tablename">`** in both backend and frontend code
+- **Use `WithoutSystemFields<Doc<"tablename">>`** when creating/updating documents
+- **Write all files in TypeScript** (`.ts`/`.tsx`) for full type safety
+- **Use generated API hooks** (`useQuery`, `useMutation`) for end-to-end safety
+- **Leverage `Infer<typeof validator>`** to extract types from validators
+
+### **Authentication & UI:**
 - The app uses conditional rendering based on authentication state via `<Authenticated>` and `<Unauthenticated>` components
 - Authentication state is managed by Convex Auth and persisted via SecureStore on mobile/localStorage on web
 - All auth providers are configured in `convex/auth.ts` and can be easily enabled/disabled
 - **UI Framework**: Use Tamagui components and styling throughout - avoid React Native StyleSheet objects
 - When migrating features from AAL project, always convert styling to Tamagui patterns
+
+### **Development Environment:**
 - Tests use Jest with jest-expo preset
 - Project uses TypeScript with strict type checking enabled
 - Convex functions are located in `convex/` directory with their own TypeScript configuration
+- **Generated types location**: `convex/_generated/` (auto-updated on schema changes)
 
 ## 🏆 Professional Features Implemented
 
@@ -193,11 +238,11 @@ This project is the **target destination** for migrating from the **Access Alber
 
 #### **🔥 CURRENT TOP PRIORITY:**
 
-1. **AUTHORIZATION CHECKS** ⚡ **IMPLEMENTING NOW**
-   - **Issue**: Some mutations still need comprehensive auth checks
-   - **Risk**: Potential unauthorized access - **SECURITY CRITICAL**
-   - **Next Step**: Complete security audit of all mutation functions
-   - **Target**: Every mutation must validate user authentication and authorization
+1. **HOME SCREEN LEGAL AREAS IMPLEMENTATION** ⚡ **ACTIVE DEVELOPMENT**
+   - **Current Task**: Present legalAreaDetails on Home page with proper type safety
+   - **Implementation**: Use generated Convex types (`Doc<"legalAreaDetails">`) throughout
+   - **Pattern**: Follow Resources screen implementation for consistency
+   - **Target**: Professional grid layout with real legal area data
 
 #### **🔶 MEDIUM PRIORITY - POLISH NEEDED:**
 
@@ -317,6 +362,308 @@ When presenting this project, focus on:
 
 ---
 
+## 📋 Database Schema & Sample Data Structures
+
+### **Core Content Tables**
+
+#### **`legalAreaDetails` - Main Legal Information**
+```typescript
+Doc<"legalAreaDetails"> = {
+  _id: Id<"legalAreaDetails">;
+  _creationTime: number;
+  slug: string;
+  title: string;
+  shortDescription: string;
+  fullDescription: string;
+  urgencyLevel: "low" | "medium" | "high" | "emergency";
+  complexity: "simple" | "moderate" | "complex";
+  estimatedReadTime?: number;
+  lastUpdated: string;
+  reviewedBy?: string;
+  tags?: string[];
+  isActive: boolean;
+}
+```
+
+**Sample Data:**
+```json
+{
+  "slug": "family-law-divorce",
+  "title": "Divorce and Separation",
+  "shortDescription": "Legal guidance for ending marriages and common-law relationships",
+  "fullDescription": "Comprehensive information about divorce proceedings, property division, child custody, and spousal support in Alberta.",
+  "urgencyLevel": "high",
+  "complexity": "complex",
+  "estimatedReadTime": 15,
+  "lastUpdated": "2024-12-15",
+  "reviewedBy": "Legal Team",
+  "tags": ["family", "divorce", "custody", "support"],
+  "isActive": true
+}
+```
+
+#### **`lawyers` - Legal Professionals**
+```typescript
+Doc<"lawyers"> = {
+  _id: Id<"lawyers">;
+  _creationTime: number;
+  name: string;
+  firm?: string;
+  specializationAreaIds: Id<"legalAreaDetails">[];
+  primarySpecializationId?: Id<"legalAreaDetails">;
+  phone: string;
+  email?: string;
+  address?: string;
+  website?: string;
+  profileImage?: {
+    large: string;
+    medium: string;
+    thumbnail: string;
+  };
+  location?: {
+    city: string;
+    province: string;
+    postalCode?: string;
+    coordinates?: { lat: number; lng: number };
+  };
+  rating?: number;
+  reviewCount?: number;
+  acceptsLegalAid: boolean;
+  languages: string[];
+  yearsOfExperience?: number;
+  isActive?: boolean;
+  isVerified?: boolean;
+  createdAt: number;
+  updatedAt?: number;
+}
+```
+
+#### **`legalAidServices` - Service Providers**
+```typescript
+Doc<"legalAidServices"> = {
+  _id: Id<"legalAidServices">;
+  _creationTime: number;
+  name: string;
+  description: string;
+  serviceType: string;
+  legalAreaIds: Id<"legalAreaDetails">[];
+  phone: string;
+  email?: string;
+  address?: string;
+  website?: string;
+  location?: {
+    city: string;
+    province: string;
+    postalCode?: string;
+    coordinates?: { lat: number; lng: number };
+  };
+  hoursOfOperation?: string;
+  eligibilityRequirements?: string;
+  isWalkInAvailable: boolean;
+  appointmentRequired: boolean;
+  languages: string[];
+  isEmergency?: boolean;
+  isFree?: boolean;
+  serviceArea?: string;
+  tags?: string[];
+  isActive?: boolean;
+  isDeleted?: boolean;
+  createdAt: number;
+  updatedAt?: number;
+}
+```
+
+### **User Management - Convex Auth Extended Users Table**
+
+#### **`users` - Extended Auth Users Table (BEST PRACTICE)**
+```typescript
+Doc<"users"> = {
+  _id: Id<"users">;
+  _creationTime: number;
+  // Convex Auth default fields
+  name?: string;
+  email?: string;
+  emailVerificationTime?: number;
+  phone?: string;
+  phoneVerificationTime?: number;
+  image?: string;
+  isAnonymous?: boolean;
+  
+  // CUSTOM EXTENDED FIELDS
+  role?: "client" | "legal_professional" | "admin" | "support_staff";
+  firstName?: string;
+  lastName?: string;
+  phoneNumber?: string;
+  location?: {
+    city: string;
+    province: string;
+    postalCode?: string;
+    coordinates?: { lat: number; lng: number };
+  };
+  legalInterests?: Id<"legalAreaDetails">[];
+  preferredLanguages?: string[];
+  notificationPreferences?: {
+    email: boolean;
+    push: boolean;
+    sms: boolean;
+    legalUpdates: boolean;
+    emergencyAlerts: boolean;
+  };
+  searchRadius?: number;
+  lastLoginAt?: number;
+  isActive?: boolean;
+  privacyConsent?: boolean;
+  termsAcceptedAt?: number;
+  marketingConsent?: boolean;
+}
+```
+
+**Schema Implementation:**
+```ts
+// convex/schema.ts
+import { authTables } from "@convex-dev/auth/server";
+import { defineSchema, defineTable } from "convex/server";
+import { v } from "convex/values";
+
+export default defineSchema({
+  ...authTables,
+  // EXTEND the users table (don't create userProfiles)
+  users: defineTable({
+    name: v.optional(v.string()),
+    email: v.optional(v.string()),
+    image: v.optional(v.string()),
+    // Add custom fields
+    role: v.optional(v.union(
+      v.literal("client"),
+      v.literal("legal_professional"),
+      v.literal("admin"),
+      v.literal("support_staff")
+    )),
+    firstName: v.optional(v.string()),
+    lastName: v.optional(v.string()),
+    location: v.optional(v.object({
+      city: v.string(),
+      province: v.string(),
+      postalCode: v.optional(v.string()),
+      coordinates: v.optional(v.object({ 
+        lat: v.number(), 
+        lng: v.number() 
+      })),
+    })),
+    legalInterests: v.optional(v.array(v.id("legalAreaDetails"))),
+    preferredLanguages: v.optional(v.array(v.string())),
+    notificationPreferences: v.optional(v.object({
+      email: v.boolean(),
+      push: v.boolean(),
+      sms: v.boolean(),
+      legalUpdates: v.boolean(),
+      emergencyAlerts: v.boolean(),
+    })),
+    searchRadius: v.optional(v.number()),
+    isActive: v.optional(v.boolean()),
+    privacyConsent: v.optional(v.boolean()),
+    termsAcceptedAt: v.optional(v.number()),
+    marketingConsent: v.optional(v.boolean()),
+  })
+    .index("email", ["email"])
+    .index("by_role", ["role"])
+    .index("by_active", ["isActive"]),
+    
+  // Your other tables...
+});
+```
+
+### **Type Safety Usage Examples**
+
+#### **Backend Query Example - Convex Auth Users:**
+```ts
+// convex/users.ts - Backend queries in convex/ directory
+import { query } from "./_generated/server";
+import { auth } from "./auth";  // ← Same directory import
+import { v } from "convex/values";
+import type { Doc } from "./_generated/dataModel";
+
+// BEST PRACTICE: Get current user with extended fields
+export const getCurrentUser = query({
+  args: {},
+  handler: async (ctx): Promise<Doc<"users"> | null> => {
+    const userId = await auth.getUserId(ctx);
+    return userId ? await ctx.db.get(userId) : null;
+  },
+});
+
+// Get user's dashboard data with relationships
+export const getUserDashboard = query({
+  args: {},
+  handler: async (ctx) => {
+    const userId = await auth.getUserId(ctx);
+    if (!userId) return null;
+
+    const [user, favoriteServices, favoriteAreas] = await Promise.all([
+      ctx.db.get(userId),
+      ctx.db
+        .query("userFavoriteServices")
+        .withIndex("by_user", (q) => q.eq("userId", userId))
+        .collect(),
+      ctx.db
+        .query("userFavoriteAreas")
+        .withIndex("by_user", (q) => q.eq("userId", userId))
+        .collect(),
+    ]);
+
+    return { user, favoriteServices, favoriteAreas };
+  },
+});
+```
+
+#### **Frontend Component Example - User Profile:**
+```tsx
+// app/(tabs)/profile.tsx - Frontend component in app/ directory
+import { useQuery } from "../convex/_generated/react";  // ← From project root
+import { api } from "../convex/_generated/api";
+import type { Doc } from "../convex/_generated/dataModel";
+import { Text, YStack, Card } from "@tamagui/core";
+
+export function UserProfile() {
+  // BEST PRACTICE: Get current user directly from extended users table
+  const currentUser = useQuery(api.users.getCurrentUser);
+  
+  if (!currentUser) return <LoginPrompt />;
+
+  return (
+    <YStack space="$4" padding="$4">
+      <Text fontSize="$6" fontWeight="bold">
+        {currentUser.name || `${currentUser.firstName} ${currentUser.lastName}`}
+      </Text>
+      <Text color="$gray10">{currentUser.email}</Text>
+      {currentUser.location && (
+        <Text>{currentUser.location.city}, {currentUser.location.province}</Text>
+      )}
+      <Text>Role: {currentUser.role || 'client'}</Text>
+      {currentUser.legalInterests && (
+        <Text>Interested in {currentUser.legalInterests.length} legal areas</Text>
+      )}
+    </YStack>
+  );
+}
+
+// Type-safe user data access throughout app
+interface UserProps {
+  user: Doc<"users">; // Directly use extended users table
+}
+
+function UserCard({ user }: UserProps) {
+  return (
+    <Card padding="$4">
+      <Text fontWeight="bold">{user.firstName} {user.lastName}</Text>
+      {user.location && <Text>{user.location.city}</Text>}
+    </Card>
+  );
+}
+```
+
+---
+
 ## ❌ NEVER MENTION IN INTERVIEWS:
 - "It's still a work in progress"
 - "I was planning to add validation later" 
@@ -357,31 +704,26 @@ Instead say: "Let me walk you through the comprehensive error handling strategy.
 - **todo-low-4**: Add accessibility improvements
 - **todo-low-5**: Implement advanced analytics and user tracking
 
-### **📱 FEATURE IMPLEMENTATION ROADMAP**
+### **📱 CURRENT DEVELOPMENT ROADMAP**
 
-#### **Core App Features (High Priority)**
-- **✅ feature-1**: ~~Implement Resources tab with legal resource listing and search~~ **COMPLETED & ENHANCED**
-- **✅ feature-5**: ~~Implement user favorites and bookmarks functionality~~ **COMPLETED**
-- **✅ feature-3**: ~~Implement search functionality with filters and results~~ **COMPLETED**
-- **feature-2**: Complete legal category detail screens (family law, criminal law, etc.)
-- **feature-4**: Add lawyer directory and lawyer detail screens
+#### **✅ COMPLETED FEATURES**
+- **Resources Screen**: Full-featured legal aid services with search, filtering, favorites
+- **User Favorites**: Complete heart-based favorites system with visual feedback
+- **Advanced Search**: Multi-field search with real-time results and analytics
+- **Professional UI**: Tamagui-based components with consistent design system
+- **Backend Integration**: Type-safe Convex queries with 39+ legal aid services
+- **✅ Convex Auth Best Practices**: Extended `users` table instead of separate `userProfiles`
+- **✅ Correct Project Structure**: Proper frontend/backend separation with correct import paths
+- **✅ Type Safety Documentation**: Complete schema and usage examples with proper file paths
 
-#### **Enhanced UX Features (Medium Priority)**
-- **feature-6**: Add legal aid services listing and detail screens
-- **feature-7**: Implement Help tab with FAQ and contact information
-- **feature-8**: Implement user profile editing and preferences
+#### **🔥 ACTIVE DEVELOPMENT**
+- **Home Screen Legal Areas**: Implement legalAreaDetails grid with proper type safety
+- **Type-Safe Architecture**: Follow generated Convex types throughout implementation
 
-#### **Advanced Features (Lower Priority)**
-- **feature-9**: Add push notifications and alerts system
-- **feature-10**: Implement offline support for critical resources
-
-#### **Missing Key Screens**
-- Resource Detail Screen (individual resource pages)
-- Lawyer Detail Screen (lawyer profile with contact/booking)
-- Search Results Screen (filtered search results)
-- Favorites/Bookmarks Screen (user's saved items)
-- Legal Aid Office Detail Screen (specific office information)
-- Settings Screen (user preferences and app settings)
+#### **🎯 NEXT PRIORITIES**
+- **Legal Area Detail Screens**: Individual pages for each legal area
+- **Help Tab Implementation**: FAQ and contact information
+- **Lawyer Directory**: Professional lawyer listing with search capabilities
 
 ---
 
