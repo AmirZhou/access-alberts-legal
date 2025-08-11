@@ -1,4 +1,5 @@
 import { query, mutation } from './_generated/server';
+import { requireDevelopmentMode } from './lib/auth';
 
 export const getAll = query({
   args: {},
@@ -10,6 +11,9 @@ export const getAll = query({
 export const seedData = mutation({
   args: {},
   handler: async (ctx) => {
+    // SECURITY: Require admin authentication and development mode for seeding operations
+    await requireDevelopmentMode(ctx);
+    
     // Clear existing data
     const existing = await ctx.db.query("categories").collect();
     for (const item of existing) {

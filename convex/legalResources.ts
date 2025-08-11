@@ -1,5 +1,6 @@
 import { query, mutation } from './_generated/server';
 import { v } from 'convex/values';
+import { requireDevelopmentMode } from './lib/auth';
 
 // Basic query functions
 export const getAll = query({
@@ -280,6 +281,9 @@ export const getResourcesWithFilters = query({
 export const seedData = mutation({
   args: {},
   handler: async (ctx) => {
+    // SECURITY: Require admin authentication and development mode for seeding operations
+    await requireDevelopmentMode(ctx);
+    
     // Clear existing data
     const existing = await ctx.db.query("legalResources").collect();
     for (const item of existing) {
