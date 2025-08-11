@@ -21,6 +21,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { Linking, Alert, RefreshControl } from 'react-native';
 import ErrorBoundary, { useErrorHandler } from '@/components/ErrorBoundary';
 import { useAuthActions } from "@convex-dev/auth/react";
+import { PageHeader } from '@/components/shared';
 
 type FilterType = 'all' | 'free' | 'emergency' | 'guides' | 'forms' | 'services' | 'favorites';
 
@@ -52,6 +53,11 @@ function ResourcesScreenContent() {
   
   const media = useMedia();
   const handleError = useErrorHandler();
+
+  const handleMenuPress = () => {
+    // TODO: Implement menu/drawer navigation when menu component is available
+    console.log('Menu pressed - drawer navigation not yet implemented');
+  };
 
   // Convex queries with error handling
   const allResources = useQuery(api.legalResources.getAll);
@@ -409,6 +415,8 @@ function ResourcesScreenContent() {
 
   return (
     <View flex={1} backgroundColor="$background">
+      <PageHeader title="Legal Resources" onMenuPress={handleMenuPress} />
+      
       <ScrollView
         flex={1}
         refreshControl={
@@ -416,15 +424,10 @@ function ResourcesScreenContent() {
         }
       >
         <YStack padding="$4" gap="$4">
-          {/* Header */}
-          <YStack gap="$2">
-            <H3 color="$color" fontWeight="bold">
-              Legal Resources
-            </H3>
-            <Text fontSize="$3" color="$gray10">
-              Find legal help, forms, guides, and services across Alberta
-            </Text>
-          </YStack>
+          {/* Subtitle */}
+          <Text fontSize="$3" color="$gray10">
+            Find legal help, forms, guides, and services across Alberta
+          </Text>
 
           {/* Search Input */}
           <XStack alignItems="center" gap="$2">

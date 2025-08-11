@@ -55,7 +55,7 @@ export default function RootLayout() {
           >
             <ErrorBoundary onError={(error, info) => console.error('Navigation Error:', error, info)}>
               <Stack>
-                <Stack.Screen name="index" />
+                <Stack.Screen name="index" options={{ headerShown: false }} />
                 <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
                 <Stack.Screen name="legal-aid" options={{ title: 'Legal Aid' }} />
                 <Stack.Screen name="family-law" options={{ title: 'Family Law' }} />

@@ -69,33 +69,23 @@ export const HeaderSection: React.FC<HeaderSectionProps> = ({
   return (
     <XStack
       justifyContent="space-between"
-      alignItems="flex-start"
+      alignItems="center"
       paddingHorizontal={paddingHorizontal}
       paddingTop={paddingTop}
       paddingBottom={paddingBottom}
       backgroundColor={homeTheme.colors.background}
     >
-      <YStack flex={1} paddingRight={homeTheme.spacing.md}>
-        <Text
-          fontSize={titleSize}
-          fontWeight={titleWeight}
-          color={homeTheme.colors.text}
-          lineHeight={titleSize}
-          numberOfLines={2}
-        >
-          Access Alberta Legal
-        </Text>
-        <Text
-          fontSize={subtitleSize}
-          color={homeTheme.colors.textSecondary}
-          marginTop={titleSpacing}
-          lineHeight={subtitleSize}
-          numberOfLines={1}
-          fontWeight={homeTheme.typography.body.fontWeight}
-        >
-          Your guide to legal resources
-        </Text>
-      </YStack>
+      <Text
+        fontSize={titleSize}
+        fontWeight={titleWeight}
+        color={homeTheme.colors.text}
+        lineHeight={titleSize}
+        numberOfLines={2}
+        flex={1}
+        paddingRight={homeTheme.spacing.md}
+      >
+        Access Alberta Legal
+      </Text>
       
       <Button
         size={buttonSize}

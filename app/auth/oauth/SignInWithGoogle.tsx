@@ -1,5 +1,5 @@
 import { useAuthActions } from "@convex-dev/auth/react";
-import { Search } from "@tamagui/lucide-icons";
+import { LogIn } from "@tamagui/lucide-icons";
 import { useState } from "react";
 import { Button } from "tamagui";
 import { makeRedirectUri } from "expo-auth-session";
@@ -33,8 +33,8 @@ export function SignInWithGoogle() {
 
   return (
     <Button
-      icon={Search}
-      size="$5"
+      icon={LogIn}
+      size="$4"
       themeInverse
       onPress={handleSignIn}
       disabled={submitting}

@@ -3,7 +3,6 @@ import { ScrollView, YStack, View, useMedia } from 'tamagui';
 import { useRouter } from 'expo-router';
 import { 
   HeaderSection, 
-  SearchInput,
   SectionTitle,
   QuickAccessCarousel,
   LegalResourcesGrid,
@@ -13,7 +12,6 @@ import {
   legalResourcesData
 } from '../../components/home';
 import ErrorBoundary, { useErrorHandler } from '@/components/ErrorBoundary';
-import ErrorBoundaryTest from '@/components/ErrorBoundaryTest';
 
 /**
  * Main HomeScreen component that serves as the entry point for the Access Alberta Legal app
@@ -21,7 +19,6 @@ import ErrorBoundaryTest from '@/components/ErrorBoundaryTest';
  */
 function HomeScreenContent() {
   const router = useRouter();
-  const [searchQuery, setSearchQuery] = useState('');
   const media = useMedia();
   const handleError = useErrorHandler();
 
@@ -68,11 +65,7 @@ function HomeScreenContent() {
     console.log('Menu pressed - drawer navigation not yet implemented');
   };
 
-  const handleSearch = (query: string) => {
-    // TODO: Implement search functionality when search screen is available
-    console.log('Search query:', query);
-    // For now, just update the search state
-  };
+
 
   const handleQuickAccessPress = (item: QuickAccessItem) => {
     try {
@@ -102,17 +95,6 @@ function HomeScreenContent() {
         <YStack>
           {/* Header Section */}
           <HeaderSection onMenuPress={handleMenuPress} />
-          
-          {/* Development Error Boundary Test */}
-          <ErrorBoundaryTest onTestError={handleError} />
-          
-          {/* Search Input */}
-          <SearchInput
-            placeholder="Search for legal topics, lawyers, or services"
-            onSearch={handleSearch}
-            value={searchQuery}
-            onChangeText={setSearchQuery}
-          />
 
           {/* Quick Access Section */}
           <SectionTitle 
