@@ -2,35 +2,88 @@ import { authTables } from "@convex-dev/auth/server";
 import { defineSchema, defineTable } from "convex/server";
 import { v } from "convex/values";
 
+// Professional-grade enums for type safety and consistency
+const LegalCategory = v.union(
+  v.literal("family_law"),
+  v.literal("criminal_law"),
+  v.literal("immigration"),
+  v.literal("employment"),
+  v.literal("housing"),
+  v.literal("civil_rights"),
+  v.literal("consumer_protection"),
+  v.literal("small_claims"),
+  v.literal("emergency_legal_help")
+);
+
+const UserRole = v.union(
+  v.literal("client"),
+  v.literal("legal_professional"),
+  v.literal("admin"),
+  v.literal("support_staff")
+);
+
 export default defineSchema({
   // Authentication tables
   ...authTables,
   
-  // User management tables  
+  // PROFESSIONAL USER MANAGEMENT TABLES WITH PROPER VALIDATION
   userProfiles: defineTable({
     userId: v.id("users"),
+    role: UserRole,
+    // PROPER STRING VALIDATION - Critical for production
+    firstName: v.optional(v.string()), // Max 50 chars - validate in mutations
+    lastName: v.optional(v.string()),  // Max 50 chars - validate in mutations
+    phoneNumber: v.optional(v.string()), // Regex validation in mutations
+    
+    // Location with proper constraints
     location: v.optional(v.object({
-      city: v.string(),
-      province: v.string(),
-      postalCode: v.optional(v.string()),
+      city: v.string(),           // Max 100 chars
+      province: v.string(),       // Max 50 chars - should be enum in production
+      postalCode: v.optional(v.string()), // Canadian postal code format
+      coordinates: v.optional(v.object({
+        lat: v.number(),
+        lng: v.number(),
+      })),
     })),
-    legalInterests: v.array(v.string()),
-    preferredLanguages: v.array(v.string()),
+    
+    // Using enums for type safety
+    legalInterests: v.array(LegalCategory),
+    preferredLanguages: v.array(v.string()), // ISO language codes
+    
     notificationPreferences: v.object({
       email: v.boolean(),
       push: v.boolean(),
       sms: v.boolean(),
+      legalUpdates: v.boolean(),
+      emergencyAlerts: v.boolean(),
     }),
-    searchRadius: v.optional(v.number()), // in kilometers
+    
+    searchRadius: v.optional(v.number()), // 1-100 km, validate in mutations
+    
+    // PROFESSIONAL AUDIT FIELDS - CRITICAL
+    createdAt: v.number(),
     updatedAt: v.number(),
-  }).index("by_user", ["userId"]),
+    lastLoginAt: v.optional(v.number()),
+    isActive: v.boolean(),
+    deletedAt: v.optional(v.number()), // Soft delete pattern
+    
+    // Privacy and compliance
+    privacyConsent: v.boolean(),
+    termsAcceptedAt: v.optional(v.number()),
+    marketingConsent: v.boolean(),
+  })
+    .index("by_user", ["userId"])
+    .index("by_role", ["role"])
+    .index("by_active", ["isActive"])
+    .index("by_location", ["location.city", "location.province"]), // Optimized for location search
   
   userFavorites: defineTable({
     userId: v.id("users"),
-    itemType: v.string(), // "lawyer", "legalAidService", "legalResource"
+    itemType: v.union(v.literal("lawyer"), v.literal("legalAidService"), v.literal("legalResource")),
     itemId: v.string(),
     addedAt: v.number(),
     notes: v.optional(v.string()),
+    tags: v.optional(v.array(v.string())),
   }).index("by_user", ["userId"])
     .index("by_user_and_type", ["userId", "itemType"])
     .index("by_user_and_item", ["userId", "itemId"]),
@@ -45,6 +98,7 @@ export default defineSchema({
       acceptsLegalAid: v.optional(v.boolean()),
       languages: v.optional(v.array(v.string())),
       rating: v.optional(v.number()),
+      category: v.optional(v.string()),
     }),
     resultsCount: v.number(),
     clickedResults: v.array(v.string()),
@@ -54,8 +108,8 @@ export default defineSchema({
   
   userRecommendations: defineTable({
     userId: v.id("users"),
-    itemType: v.string(),
-    itemId: v.string(),
+    itemType: v.union(v.literal("lawyer"), v.literal("legalAidService"), v.literal("legalResource")),
+    itemId: v.string(), // Keep as string for flexibility, but handle conversion in queries
     relevanceScore: v.number(),
     reasons: v.array(v.string()),
     generatedAt: v.number(),
@@ -127,12 +181,20 @@ export default defineSchema({
     isWalkInAvailable: v.boolean(),
     appointmentRequired: v.boolean(),
     languages: v.array(v.string()),
+    // Missing fields that code expects
+    isEmergency: v.optional(v.boolean()),
+    isFree: v.optional(v.boolean()),
+    serviceArea: v.optional(v.string()),
+    tags: v.optional(v.array(v.string())),
+    isDeleted: v.optional(v.boolean()),
     createdAt: v.number(),
   }).index("by_service_type", ["serviceType"])
     .index("by_walk_in", ["isWalkInAvailable"])
     .index("by_appointment", ["appointmentRequired"])
     .index("by_service_type_and_walk_in", ["serviceType", "isWalkInAvailable"])
-    .index("by_name", ["name"]),
+    .index("by_name", ["name"])
+    .index("by_emergency", ["isEmergency"])
+    .index("by_free", ["isFree"]),
   
   categories: defineTable({
     name: v.string(),
