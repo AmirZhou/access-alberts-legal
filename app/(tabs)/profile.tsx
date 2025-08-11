@@ -7,7 +7,6 @@ import { useRouter } from 'expo-router';
 import { api } from '@/convex/_generated/api';
 import { Ionicons } from '@expo/vector-icons';
 import ErrorBoundary, { useErrorHandler } from '@/components/ErrorBoundary';
-import { PageHeader } from '@/components/shared';
 
 function ProfileScreenContent() {
   const viewer = useQuery(api.users.viewer);
@@ -15,11 +14,6 @@ function ProfileScreenContent() {
   const router = useRouter();
   const [isSigningOut, setIsSigningOut] = useState(false);
   const handleError = useErrorHandler();
-
-  const handleMenuPress = () => {
-    // TODO: Implement menu/drawer navigation when menu component is available
-    console.log('Menu pressed - drawer navigation not yet implemented');
-  };
 
   const handleSignOut = async () => {
     try {
@@ -62,13 +56,19 @@ function ProfileScreenContent() {
 
   return (
     <View flex={1} backgroundColor="$background">
-      <PageHeader title="Profile" onMenuPress={handleMenuPress} />
-      
-      <ScrollView flex={1}>
-        <YStack gap="$6" paddingHorizontal="$4" paddingTop="$4" paddingBottom="$8">
+      <ScrollView flex={1} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: 60 }}>
+        <YStack gap="$6" paddingHorizontal="$4" paddingBottom="$8">
           
           {/* User Info Card */}
-          <Card elevate size="$4" bordered>
+          <Card 
+            size="$4" 
+            bordered 
+            shadowRadius={3} 
+            shadowOpacity={0.06} 
+            shadowOffset={{ width: 0, height: 1 }} 
+            shadowColor="$shadowColor"
+            elevation={2}
+          >
             <Card.Header>
               <YStack gap="$4" alignItems="center" padding="$4">
                 {/* Avatar placeholder */}

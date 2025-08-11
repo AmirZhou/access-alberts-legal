@@ -265,7 +265,16 @@ function ResourcesScreenContent() {
   );
 
   const ResourceCard = ({ resource }: { resource: ResourceItem }) => (
-    <Card size="$4" bordered marginBottom="$3" elevate>
+    <Card 
+      size="$4" 
+      bordered 
+      marginBottom="$3" 
+      shadowRadius={3} 
+      shadowOpacity={0.06} 
+      shadowOffset={{ width: 0, height: 1 }} 
+      shadowColor="$shadowColor"
+      elevation={2}
+    >
       <Card.Header>
         <XStack alignItems="flex-start" gap="$3">
           <YStack flex={1} gap="$2">
