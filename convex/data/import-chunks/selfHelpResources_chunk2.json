@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Applying for a Record Suspension (Pardon)",
+    "type": "guide",
+    "description": "After you have completed your sentence and waited a specific period, you can apply to have your criminal record kept separate from other records.",
+    "externalUrl": "https://www.canada.ca/en/parole-board/services/record-suspensions.html",
+    "prerequisites": [
+      "Completed entire sentence (jail, probation, fines).",
+      "Waited the required time (5 or 10 years)."
+    ],
+    "difficulty": "intermediate",
+    "order": 5,
+    "isActive": true,
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  },
+  {
+    "title": "Dealing with Debt Collectors Guide",
+    "type": "guide",
+    "description": "Official Alberta government guide explaining your rights and the rules debt collectors must follow.",
+    "externalUrl": "https://www.alberta.ca/dealing-with-debt-collectors",
+    "prerequisites": [],
+    "difficulty": "beginner",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd75kp4vq9jg4tzdddvfyrxby17nfgms"
+  },
+  {
+    "title": "Search for a Licensed Insolvency Trustee (LIT)",
+    "type": "guide",
+    "description": "A directory from the Office of the Superintendent of Bankruptcy to find a licensed trustee in your area.",
+    "externalUrl": "https://www.ic.gc.ca/eic/site/bsf-osb.nsf/eng/h_br01248.html",
+    "prerequisites": [
+      "A general idea of your debts and assets."
+    ],
+    "difficulty": "beginner",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd75kp4vq9jg4tzdddvfyrxby17nfgms"
+  },
+  {
+    "title": "Debt Solutions: A Consumer's Guide",
+    "type": "guide",
+    "description": "A comprehensive guide from the Financial Consumer Agency of Canada explaining all debt relief options.",
+    "externalUrl": "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-solutions-guide.html",
+    "prerequisites": [],
+    "difficulty": "beginner",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd75kp4vq9jg4tzdddvfyrxby17nfgms"
+  },
+  {
+    "title": "Budgeting and Debt Calculators",
+    "type": "calculator",
+    "description": "Tools from the Government of Canada to help you build a budget and understand how fast you can pay off debt.",
+    "externalUrl": "https://www.canada.ca/en/financial-consumer-agency/services/financial-tools/budgeting-debt-management.html",
+    "prerequisites": [
+      "Know your monthly income and expenses."
+    ],
+    "difficulty": "beginner",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd75kp4vq9jg4tzdddvfyrxby17nfgms"
+  },
+  {
+    "title": "Responding to a Civil Claim (Provincial Court)",
+    "type": "guide",
+    "description": "Information from Alberta Courts on what to do if you are sued for a debt in Provincial Court, including forms and instructions.",
+    "externalUrl": "https://www.albertacourts.ca/pc/areas-of-law/civil/claims/responding",
+    "prerequisites": [
+      "You have been served with a Civil Claim form."
+    ],
+    "difficulty": "intermediate",
+    "order": 5,
+    "isActive": true,
+    "legalAreaId": "nd75kp4vq9jg4tzdddvfyrxby17nfgms"
+  },
+  {
+    "title": "Employment Standards Complaint Form",
+    "type": "form",
+    "description": "Use this to file a formal complaint with the Alberta government if your employer has not followed minimum standards for pay, overtime, vacation, etc.",
+    "downloadUrl": "https://www.alberta.ca/submit-employment-standards-complaint",
+    "prerequisites": [
+      "You must first try to resolve the issue with your employer.",
+      "Your complaint must be about a violation of the Employment Standards Code."
+    ],
+    "difficulty": "beginner",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "title": "Employment Standards Self-Help Kit",
+    "type": "guide",
+    "description": "A step-by-step guide from the Alberta government to help you understand your rights and try to resolve an issue with your employer before filing a formal complaint.",
+    "externalUrl": "https://www.alberta.ca/employment-standards-self-help-kit",
+    "prerequisites": [],
+    "difficulty": "beginner",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  }
+]

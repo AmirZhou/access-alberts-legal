@@ -1,0 +1,96 @@
+[
+  {
+    "title": "Alberta Child Support Guidelines",
+    "type": "regulation",
+    "jurisdiction": "alberta",
+    "url": "https://www.canlii.org/en/ab/laws/regu/alta-reg-147-2005/latest/alta-reg-147-2005.html",
+    "summary": "This regulation provides the tables and rules for calculating the base amount of child support in Alberta. It is based on the paying parent's income and the number of children.",
+    "relevantSections": [
+      "3 (Amount of child support)",
+      "Schedule 1 (Tables)"
+    ],
+    "lastVerified": "2025-08-10T00:00:00Z",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "title": "Residential Tenancies Act (RTA)",
+    "type": "provincial_act",
+    "jurisdiction": "alberta",
+    "url": "https://open.alberta.ca/publications/r17p1",
+    "summary": "This is the main law governing landlord and tenant rights and responsibilities in Alberta. It covers almost every aspect of renting.",
+    "relevantSections": [
+      "Part 1: Application of the Act",
+      "Part 2: Tenancy Agreements",
+      "Part 3: Security Deposits",
+      "Part 4: Termination of Tenancies"
+    ],
+    "lastVerified": "2025-08-01",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk"
+  },
+  {
+    "title": "Residential Tenancy Ministerial Regulation",
+    "type": "regulation",
+    "jurisdiction": "alberta",
+    "url": "https://open.alberta.ca/publications/2004_194",
+    "summary": "This regulation provides specific details for the RTA, such as the annual interest rate for security deposits and other requirements.",
+    "relevantSections": [
+      "Section 2: Security Deposit Trust Account",
+      "Section 3: Interest Payable on Security Deposits"
+    ],
+    "lastVerified": "2025-08-01",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk"
+  },
+  {
+    "title": "Public Health Act",
+    "type": "provincial_act",
+    "jurisdiction": "alberta",
+    "url": "https://open.alberta.ca/publications/p37",
+    "summary": "This law is important when a rental property has serious health and safety issues, like mould, pests, or lack of heat or water.",
+    "relevantSections": [
+      "Part 1: Nuisances",
+      "Section 62.1: Order to Remedy"
+    ],
+    "lastVerified": "2025-08-01",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk"
+  },
+  {
+    "title": "RTDRS Rules of Practice and Procedure",
+    "type": "court_rule",
+    "jurisdiction": "alberta",
+    "url": "https://www.alberta.ca/rtdrs-rules-of-practice-and-procedure.aspx",
+    "summary": "These are the official rules for how hearings and applications work at the Residential Tenancy Dispute Resolution Service (RTDRS).",
+    "relevantSections": [
+      "Rule 7: Applying for a Hearing",
+      "Rule 13: Evidence",
+      "Rule 20: Adjournments"
+    ],
+    "lastVerified": "2025-08-01",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk"
+  },
+  {
+    "title": "Immigration and Refugee Protection Act (IRPA)",
+    "type": "federal_act",
+    "jurisdiction": "federal",
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/i-2.5/",
+    "summary": "This is the main federal law that governs all immigration and refugee matters in Canada.",
+    "relevantSections": [
+      "Part 1 (Requirements)",
+      "Part 2 (Refugee Protection)",
+      "Part 5 (Enforcement)"
+    ],
+    "lastVerified": "2025-08-10",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd7e8p6cbf8039jn1n8nezkysx7nekh0"
+  }
+]

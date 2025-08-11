@@ -1,0 +1,439 @@
+{
+  "legalAreaDetail": {
+    "slug": "housing-tenancy-law",
+    "title": "Housing & Tenancy Law",
+    "shortDescription": "Rules for landlords and tenants in Alberta, covering leases, rent, repairs, and evictions.",
+    "fullDescription": "Housing and Tenancy Law in Alberta sets the rules for both landlords and tenants. The main law is the Residential Tenancies Act (RTA). This law helps make sure that renting a home is fair for everyone involved. It covers important topics like lease agreements, how much a security deposit can be, when and how rent can be increased, and who is responsible for repairs.\n\nWhether you are renting an apartment, a house, or a basement suite, this law protects your rights and outlines your responsibilities. For example, a landlord must provide a safe and clean place to live, and a tenant must pay rent on time and not damage the property.\n\nIf there is a disagreement between a landlord and a tenant that they can't solve on their own, they can use the Residential Tenancy Dispute Resolution Service (RTDRS). This service is a less formal and faster way to solve problems than going to court. Understanding these rules helps prevent problems and ensures you know what to do if an issue comes up.",
+    "urgencyLevel": "high",
+    "complexity": "moderate",
+    "estimatedReadTime": 15,
+    "lastUpdated": "2025-08-10T23:24:26-06:00",
+    "reviewedBy": "Gemini Legal AI, cross-referenced with Alberta Government resources",
+    "tags": [
+      "renting",
+      "landlord",
+      "tenant",
+      "lease",
+      "eviction",
+      "security deposit",
+      "repairs",
+      "RTDRS",
+      "Alberta"
+    ],
+    "isActive": true
+  },
+  "keyConsiderations": [
+    {
+      "title": "The Lease Agreement is Crucial",
+      "description": "Always get a written lease. It's a legal contract that outlines all the rules, rent amount, and length of your tenancy, protecting both you and your landlord.",
+      "importance": "critical",
+      "icon": "document-text-outline",
+      "expandedContent": "A written lease, also called a residential tenancy agreement, is your most important document. It should include the names of the landlord and tenant, the address of the rental property, the amount of rent and when it's due, and what is included (like utilities or parking). It also states whether it's a fixed-term lease (with a specific end date) or a periodic lease (month-to-month). Without a written lease, it's much harder to prove what you agreed to.",
+      "order": 1,
+      "isActive": true
+    },
+    {
+      "title": "Security Deposit Rules",
+      "description": "A landlord cannot ask for more than one month's rent as a security deposit and must pay you interest on it each year.",
+      "importance": "critical",
+      "icon": "shield-checkmark-outline",
+      "expandedContent": "The security deposit (also called a damage deposit) can't be more than one month's rent at the time you move in. The landlord must keep this money in a separate trust account and must pay you interest on it annually at the rate set by the government. Completing a signed move-in and move-out inspection report with your landlord is the best way to protect your deposit.",
+      "order": 2,
+      "isActive": true
+    },
+    {
+      "title": "Repairs and Maintenance",
+      "description": "Your landlord must ensure the property is habitable and meets health and safety standards. Tenants must keep the property reasonably clean.",
+      "importance": "important",
+      "icon": "build-outline",
+      "expandedContent": "Landlords are responsible for major repairs to things like the furnace, plumbing, and electrical systems. They must also deal with things that make the home unsafe, like a leaky roof or a pest infestation. If something needs fixing, you must notify your landlord in writing. As a tenant, you are responsible for routine cleanliness and repairing any damage you or your guests cause.",
+      "order": 3,
+      "isActive": true
+    },
+    {
+      "title": "Ending a Tenancy (Notice Periods)",
+      "description": "Both landlords and tenants must give proper written notice to end a tenancy. The amount of notice depends on the type of lease and the reason.",
+      "importance": "critical",
+      "icon": "exit-outline",
+      "expandedContent": "For a month-to-month tenancy, a tenant must give one full month's notice before the first day of the next rental period. A landlord must give three full months' notice. For serious problems, like not paying rent, a landlord can give a 14-day eviction notice. For extreme cases, like causing significant damage, a 24-hour notice is possible. Notice must always be in writing.",
+      "order": 4,
+      "isActive": true
+    },
+    {
+      "title": "Dispute Resolution (RTDRS)",
+      "description": "Most landlord-tenant disputes in Alberta are handled by the Residential Tenancy Dispute Resolution Service (RTDRS), not the courts.",
+      "importance": "important",
+      "icon": "hammer-outline",
+      "expandedContent": "The RTDRS is designed to be a quicker, less expensive, and less formal way to resolve conflicts. You can apply to the RTDRS for issues like unpaid rent, return of a security deposit, or getting an order for the other party to comply with the law. Their decisions are legally binding.",
+      "order": 5,
+      "isActive": true
+    }
+  ],
+  "legalReferences": [
+    {
+      "title": "Residential Tenancies Act (RTA)",
+      "type": "provincial_act",
+      "jurisdiction": "alberta",
+      "url": "https://open.alberta.ca/publications/r17p1",
+      "summary": "This is the main law governing landlord and tenant rights and responsibilities in Alberta. It covers almost every aspect of renting.",
+      "relevantSections": [
+        "Part 1: Application of the Act",
+        "Part 2: Tenancy Agreements",
+        "Part 3: Security Deposits",
+        "Part 4: Termination of Tenancies"
+      ],
+      "lastVerified": "2025-08-01",
+      "order": 1,
+      "isActive": true
+    },
+    {
+      "title": "Residential Tenancy Ministerial Regulation",
+      "type": "regulation",
+      "jurisdiction": "alberta",
+      "url": "https://open.alberta.ca/publications/2004_194",
+      "summary": "This regulation provides specific details for the RTA, such as the annual interest rate for security deposits and other requirements.",
+      "relevantSections": [
+        "Section 2: Security Deposit Trust Account",
+        "Section 3: Interest Payable on Security Deposits"
+      ],
+      "lastVerified": "2025-08-01",
+      "order": 2,
+      "isActive": true
+    },
+    {
+      "title": "Public Health Act",
+      "type": "provincial_act",
+      "jurisdiction": "alberta",
+      "url": "https://open.alberta.ca/publications/p37",
+      "summary": "This law is important when a rental property has serious health and safety issues, like mould, pests, or lack of heat or water.",
+      "relevantSections": [
+        "Part 1: Nuisances",
+        "Section 62.1: Order to Remedy"
+      ],
+      "lastVerified": "2025-08-01",
+      "order": 3,
+      "isActive": true
+    },
+    {
+      "title": "RTDRS Rules of Practice and Procedure",
+      "type": "court_rule",
+      "jurisdiction": "alberta",
+      "url": "https://www.alberta.ca/rtdrs-rules-of-practice-and-procedure.aspx",
+      "summary": "These are the official rules for how hearings and applications work at the Residential Tenancy Dispute Resolution Service (RTDRS).",
+      "relevantSections": [
+        "Rule 7: Applying for a Hearing",
+        "Rule 13: Evidence",
+        "Rule 20: Adjournments"
+      ],
+      "lastVerified": "2025-08-01",
+      "order": 4,
+      "isActive": true
+    }
+  ],
+  "commonScenarios": [
+    {
+      "title": "My landlord wants to evict me.",
+      "description": "If you receive an eviction notice, check it carefully. For non-payment of rent, it must be a 14-day notice giving you a clear deadline to pay or move out. For a major breach, like threatening others or seriously damaging the property, it can be a 24-hour notice. If you disagree with the notice, you can dispute it at the RTDRS, but you must act before the notice period ends.",
+      "complexity": "complex",
+      "urgency": "emergency",
+      "selfHelpPossible": false,
+      "estimatedCost": "$75 (RTDRS application fee) - $3000+ (if lawyer needed)",
+      "timeframe": "1-4 weeks",
+      "order": 1,
+      "isActive": true
+    },
+    {
+      "title": "My landlord won't return my security deposit.",
+      "description": "After you move out, your landlord has 10 days to either return your full deposit or give you a written statement of deductions (e.g., for damages or cleaning). If they don't, or if you disagree with the deductions, you can apply to the RTDRS to get your money back. Having a completed move-in/out inspection report and photos is very strong evidence.",
+      "complexity": "simple",
+      "urgency": "medium",
+      "selfHelpPossible": true,
+      "estimatedCost": "$75 (RTDRS application fee)",
+      "timeframe": "1-3 months",
+      "order": 2,
+      "isActive": true
+    },
+    {
+      "title": "My unit needs major repairs (e.g., no heat, leaky roof).",
+      "description": "First, give your landlord a written notice detailing the problem. If they do not act in a reasonable time, your next step depends on the issue. For health and safety problems (no heat, pests, mould), contact Alberta Health Services Environmental Public Health. They can order the landlord to fix it. You can also apply to the RTDRS for a remedy, such as ending the tenancy or getting compensation.",
+      "complexity": "moderate",
+      "urgency": "high",
+      "selfHelpPossible": true,
+      "estimatedCost": "Free (AHS) - $75 (RTDRS)",
+      "timeframe": "2-6 weeks",
+      "order": 3,
+      "isActive": true
+    },
+    {
+      "title": "My landlord entered my home without proper notice.",
+      "description": "A landlord must give you 24 hours' written notice before entering your home, unless it's an emergency (like a fire or flood) or you have given permission. The notice must state the reason for entry and the date/time. If this happens repeatedly, you can apply to the RTDRS for an order to stop the landlord from entering illegally.",
+      "complexity": "simple",
+      "urgency": "low",
+      "selfHelpPossible": true,
+      "estimatedCost": "$75 (RTDRS application fee)",
+      "timeframe": "3-8 weeks",
+      "order": 4,
+      "isActive": true
+    },
+    {
+      "title": "I need to break my fixed-term lease early.",
+      "description": "You are legally responsible for the rent until the end of your fixed-term lease. However, you can ask your landlord if you can 'assign' or 'sublet' the lease to a new tenant. A landlord cannot unreasonably refuse your request to assign the lease. Another option is to negotiate a mutual agreement with your landlord to end the tenancy, but they may ask you to pay a fee.",
+      "complexity": "moderate",
+      "urgency": "medium",
+      "selfHelpPossible": true,
+      "estimatedCost": "Potential loss of 1-2 months' rent",
+      "timeframe": "1-2 months",
+      "order": 5,
+      "isActive": true
+    },
+    {
+      "title": "My landlord increased the rent.",
+      "description": "A landlord cannot increase rent during a fixed-term lease. For a periodic (e.g., month-to-month) tenancy, they must give you proper written notice (3 months for monthly tenancy). Rent can only be increased once every 12 months. An illegal rent increase is not enforceable.",
+      "complexity": "simple",
+      "urgency": "medium",
+      "selfHelpPossible": true,
+      "estimatedCost": "Free",
+      "timeframe": "N/A",
+      "order": 6,
+      "isActive": true
+    }
+  ],
+  "selfHelpResources": [
+    {
+      "title": "Information for Tenants (Service Alberta)",
+      "type": "guide",
+      "description": "An official guide from the Alberta government explaining tenant rights and responsibilities in plain language.",
+      "downloadUrl": null,
+      "externalUrl": "https://www.alberta.ca/information-for-tenants.aspx",
+      "prerequisites": [
+        "None"
+      ],
+      "difficulty": "beginner",
+      "order": 1,
+      "isActive": true
+    },
+    {
+      "title": "RTDRS Application and Forms",
+      "type": "form",
+      "description": "The official forms needed to start a dispute at the RTDRS, including the main Application form.",
+      "downloadUrl": "https://www.alberta.ca/rtdrs-forms-and-documents.aspx",
+      "externalUrl": null,
+      "prerequisites": [
+        "Know the landlord's full name and address",
+        "Have a clear reason for your claim"
+      ],
+      "difficulty": "intermediate",
+      "order": 2,
+      "isActive": true
+    },
+    {
+      "title": "Rental Inspection Reports (Move-in/Move-out)",
+      "type": "template",
+      "description": "A template form for landlords and tenants to document the condition of the rental property at the start and end of a tenancy.",
+      "downloadUrl": "https://www.alberta.ca/rental-forms-and-notices.aspx",
+      "externalUrl": null,
+      "prerequisites": [
+        "Must be completed at the beginning and end of tenancy",
+        "Both landlord and tenant should be present"
+      ],
+      "difficulty": "beginner",
+      "order": 3,
+      "isActive": true
+    },
+    {
+      "title": "Notice to Terminate Tenancy by Tenant",
+      "type": "form",
+      "description": "The official form a tenant should use to give their landlord written notice that they are moving out.",
+      "downloadUrl": "https://www.alberta.ca/rental-forms-and-notices.aspx",
+      "externalUrl": null,
+      "prerequisites": [
+        "Know your required notice period (e.g., one full rental month for monthly tenancy)"
+      ],
+      "difficulty": "beginner",
+      "order": 4,
+      "isActive": true
+    }
+  ],
+  "decisionNodes": [
+    {
+      "question": "What is your main housing issue about?",
+      "type": "question",
+      "options": [
+        {
+          "text": "I received an eviction notice",
+          "nextNodeId": "eviction_type"
+        },
+        {
+          "text": "My landlord won't return my security deposit",
+          "nextNodeId": "deposit_issue"
+        },
+        {
+          "text": "The rental unit needs repairs or is unsafe",
+          "nextNodeId": "repair_issue"
+        },
+        {
+          "text": "Something else (rent increase, privacy, breaking lease)",
+          "nextNodeId": "general_issue"
+        }
+      ],
+      "order": 1,
+      "isActive": true,
+      "nodeId": "node_1"
+    },
+    {
+      "question": "Why did the eviction notice say you are being evicted?",
+      "type": "question",
+      "options": [
+        {
+          "text": "For seriously damaging the property or threatening someone (24-hour notice)",
+          "nextNodeId": null,
+          "outcome": {
+            "recommendation": "urgent_lawyer",
+            "explanation": "A 24-hour eviction is for the most serious situations and requires immediate action. You have very little time to respond.",
+            "nextSteps": [
+              "Contact a lawyer or Legal Aid Alberta immediately.",
+              "Do not leave the property until you get legal advice.",
+              "Prepare any evidence you have (witnesses, messages)."
+            ]
+          }
+        },
+        {
+          "text": "For not paying rent or another breach (14-day notice)",
+          "nextNodeId": null,
+          "outcome": {
+            "recommendation": "lawyer_consultation",
+            "explanation": "You have a short, strict deadline to either fix the problem (e.g., pay the rent) or move out. If you disagree, you must file a dispute with the RTDRS before the deadline.",
+            "nextSteps": [
+              "Check the notice for errors and make sure the dates are correct.",
+              "If possible, pay the full rent owed immediately.",
+              "If you want to dispute it, apply to the RTDRS right away.",
+              "Consider a consultation with a lawyer to understand your chances."
+            ]
+          }
+        },
+        {
+          "text": "My landlord just wants me to move out (end of periodic tenancy)",
+          "nextNodeId": null,
+          "outcome": {
+            "recommendation": "self_help",
+            "explanation": "If you have a month-to-month lease, a landlord can end the tenancy without cause, but they must give you proper written notice (usually 3 months).",
+            "nextSteps": [
+              "Check the date on the notice. It must give you three full rental months of notice.",
+              "If the notice period is too short, it is invalid. You can inform your landlord in writing.",
+              "Start looking for a new place to live."
+            ]
+          }
+        }
+      ],
+      "order": 2,
+      "isActive": true,
+      "nodeId": "node_2"
+    },
+    {
+      "question": "Did you complete a move-out inspection and get a statement of deductions from your landlord within 10 days of moving out?",
+      "type": "question",
+      "options": [
+        {
+          "text": "Yes, but I disagree with what my landlord charged me for.",
+          "nextNodeId": null,
+          "outcome": {
+            "recommendation": "self_help",
+            "explanation": "You can dispute the deductions at the RTDRS. Your move-in/move-out inspection reports are the most important evidence.",
+            "nextSteps": [
+              "Gather your evidence: copy of the lease, inspection reports, photos/videos.",
+              "Fill out the RTDRS application form and submit it with the $75 fee.",
+              "Serve the documents to your landlord as instructed by the RTDRS."
+            ]
+          }
+        },
+        {
+          "text": "No, my landlord didn't do an inspection with me or send a statement.",
+          "nextNodeId": null,
+          "outcome": {
+            "recommendation": "self_help",
+            "explanation": "If the landlord fails to do a proper inspection or provide a statement of account within 10 days, they may lose their right to claim any of the deposit. You can apply to the RTDRS for a full refund.",
+            "nextSteps": [
+              "Fill out the RTDRS application form for the full return of your deposit.",
+              "Submit the application and the $75 fee.",
+              "Explain in your application that the landlord did not follow the proper procedures."
+            ]
+          }
+        }
+      ],
+      "order": 3,
+      "isActive": true,
+      "nodeId": "node_3"
+    },
+    {
+      "question": "Have you given your landlord a formal WRITTEN notice about the repairs?",
+      "type": "question",
+      "options": [
+        {
+          "text": "Yes, but they haven't fixed the problem.",
+          "nextNodeId": null,
+          "outcome": {
+            "recommendation": "self_help",
+            "explanation": "If written notice doesn't work, your next step is to contact outside authorities. You cannot stop paying rent.",
+            "nextSteps": [
+              "If it's a health hazard (mould, pests, no heat), call Alberta Health Services Environmental Public Health.",
+              "For any repair issue, you can apply to the RTDRS.",
+              "Ask the RTDRS for an order to have the landlord do the repairs, or for compensation (rent reduction)."
+            ]
+          }
+        },
+        {
+          "text": "No, I only told them in person or on the phone.",
+          "nextNodeId": null,
+          "outcome": {
+            "recommendation": "self_help",
+            "explanation": "You need a paper trail. The first legal step is always to put your request in writing to create a formal record.",
+            "nextSteps": [
+              "Write a letter or email to your landlord.",
+              "Clearly list the specific repairs that are needed.",
+              "Keep a copy of the letter/email for your records.",
+              "Give the landlord a reasonable deadline to respond or complete the repairs."
+            ]
+          }
+        }
+      ],
+      "order": 4,
+      "isActive": true,
+      "nodeId": "node_4"
+    },
+    {
+      "question": "Does your issue involve a strict legal deadline?",
+      "type": "question",
+      "options": [
+        {
+          "text": "Yes, like an eviction notice or a time limit to file a claim.",
+          "nextNodeId": null,
+          "outcome": {
+            "recommendation": "lawyer_consultation",
+            "explanation": "Missing a deadline can mean losing your rights automatically. It's best to get advice to make sure you act correctly and on time.",
+            "nextSteps": [
+              "Find the exact deadline date.",
+              "Contact Legal Aid Alberta or a lawyer that specializes in tenancy law.",
+              "Gather all your documents related to the issue."
+            ]
+          }
+        },
+        {
+          "text": "No, it's an ongoing issue without a specific deadline.",
+          "nextNodeId": null,
+          "outcome": {
+            "recommendation": "self_help",
+            "explanation": "Many general issues can be resolved by understanding your rights and using the self-help resources available.",
+            "nextSteps": [
+              "Read the 'Information for Tenants' guide from Service Alberta.",
+              "If you want to file a claim, use the RTDRS forms.",
+              "For extra help, contact a non-profit tenant advisory service in your city."
+            ]
+          }
+        }
+      ],
+      "order": 5,
+      "isActive": true,
+      "nodeId": "node_5"
+    }
+  ]
+}

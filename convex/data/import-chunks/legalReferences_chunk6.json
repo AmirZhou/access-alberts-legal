@@ -1,0 +1,77 @@
+[
+  {
+    "title": "Wills and Succession Act",
+    "type": "provincial_act",
+    "jurisdiction": "alberta",
+    "url": "https://www.kings-printer.alberta.ca/1266.cfm?page=W12-2.cfm&leg_type=Acts&isbncln=9780779844079",
+    "summary": "This is the main law in Alberta that governs how wills are made, what makes them valid, and who inherits property if someone dies without a will.",
+    "relevantSections": [
+      "Part 1 (Survivorship)",
+      "Part 2 (Wills)",
+      "Part 3 (Distribution of Intestate Estates)"
+    ],
+    "lastVerified": "2025-08-10T23:41:11Z",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  },
+  {
+    "title": "Estate Administration Act",
+    "type": "provincial_act",
+    "jurisdiction": "alberta",
+    "url": "https://www.kings-printer.alberta.ca/1266.cfm?page=E12-5.cfm&leg_type=Acts&isbncln=9780779843331",
+    "summary": "This law outlines the duties and powers of a Personal Representative (Executor) and the process for administering an estate in Alberta.",
+    "relevantSections": [
+      "Section 5 (Core duties)",
+      "Section 10 (Notice to beneficiaries)",
+      "Part 3 (Accounting and Distribution)"
+    ],
+    "lastVerified": "2025-08-10T23:41:11Z",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  },
+  {
+    "title": "Personal Directives Act",
+    "type": "provincial_act",
+    "jurisdiction": "alberta",
+    "url": "https://www.kings-printer.alberta.ca/1266.cfm?page=P06.cfm&leg_type=Acts&isbncln=9780779843706",
+    "summary": "This law allows you to write a 'Personal Directive' to name someone to make personal and health care decisions for you if you are unable to.",
+    "relevantSections": [
+      "Part 1 (Making a Personal Directive)"
+    ],
+    "lastVerified": "2025-08-10T23:41:11Z",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  },
+  {
+    "title": "Powers of Attorney Act",
+    "type": "provincial_act",
+    "jurisdiction": "alberta",
+    "url": "https://www.kings-printer.alberta.ca/1266.cfm?page=P20.cfm&leg_type=Acts&isbncln=9780779843799",
+    "summary": "This law governs how you can give someone the legal authority to manage your financial affairs through an 'Enduring Power of Attorney'.",
+    "relevantSections": [
+      "Section 2 (Enduring Power of Attorney)"
+    ],
+    "lastVerified": "2025-08-10T23:41:11Z",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  },
+  {
+    "title": "Surrogate Rules (Alta Reg 130/1995)",
+    "type": "court_rule",
+    "jurisdiction": "alberta",
+    "url": "https://www.kings-printer.alberta.ca/1266.cfm?page=1995_130.cfm&leg_type=Regs&isbncln=9780779822695",
+    "summary": "These are the court rules that set out the specific procedures and forms required for estate matters, such as applying for a Grant of Probate.",
+    "relevantSections": [
+      "Part 1 (Non-contentious Matters)",
+      "Schedule A (Forms)"
+    ],
+    "lastVerified": "2025-08-10T23:41:11Z",
+    "order": 5,
+    "isActive": true,
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  }
+]

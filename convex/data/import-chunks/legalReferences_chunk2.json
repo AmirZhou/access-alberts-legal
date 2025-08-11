@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Youth Criminal Justice Act",
+    "type": "federal_act",
+    "jurisdiction": "federal",
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/y-1.5/",
+    "summary": "This law applies to people aged 12 to 17 who are charged with a crime. It has different rules and goals than the adult system.",
+    "relevantSections": [
+      "All"
+    ],
+    "lastVerified": "2025-08-01T00:00:00Z",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  },
+  {
+    "title": "Alberta Criminal Practice Note",
+    "type": "court_rule",
+    "jurisdiction": "alberta",
+    "url": "https://albertacourts.ca/pc/resources/practice-notes/criminal-practice-note",
+    "summary": "These are rules and procedures specific to how criminal cases are handled in Alberta's Provincial Court.",
+    "relevantSections": [
+      "All"
+    ],
+    "lastVerified": "2025-08-01T00:00:00Z",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  },
+  {
+    "title": "Bankruptcy and Insolvency Act (BIA)",
+    "type": "federal_act",
+    "jurisdiction": "federal",
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/b-3/",
+    "summary": "This is the main federal law that governs all bankruptcy and consumer proposal proceedings across Canada. It sets the rules for trustees, creditors, and debtors.",
+    "relevantSections": [
+      "Part III (Consumer Proposals)",
+      "Part II (Bankruptcy Orders)",
+      "Section 69 (Stay of Proceedings)",
+      "Section 178 (Debts Not Released by Discharge)"
+    ],
+    "lastVerified": "2025-08-10",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd75kp4vq9jg4tzdddvfyrxby17nfgms"
+  },
+  {
+    "title": "Civil Enforcement Act",
+    "type": "provincial_act",
+    "jurisdiction": "alberta",
+    "url": "https://www.alberta.ca/civil-enforcement-act-overview",
+    "summary": "This Alberta law outlines how creditors can collect debts, including seizing property and garnishing wages. It also lists the specific assets that are exempt (protected) from seizure in Alberta.",
+    "relevantSections": [
+      "Part 5 (Garnishment)",
+      "Part 10 (Exemptions)"
+    ],
+    "lastVerified": "2025-08-10",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd75kp4vq9jg4tzdddvfyrxby17nfgms"
+  },
+  {
+    "title": "Limitations Act",
+    "type": "provincial_act",
+    "jurisdiction": "alberta",
+    "url": "https://www.canlii.org/en/ab/laws/stat/rsa-2000-c-l-12/latest/",
+    "summary": "This Alberta law sets the time limits for creditors to sue you for a debt. For most unsecured debts, if a creditor doesn't sue you within two years of your last payment or acknowledgment of the debt, they lose the right to do so.",
+    "relevantSections": [
+      "Section 3 (Basic Limitation Period)"
+    ],
+    "lastVerified": "2025-08-10",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd75kp4vq9jg4tzdddvfyrxby17nfgms"
+  },
+  {
+    "title": "Employment Standards Code",
+    "type": "provincial_act",
+    "jurisdiction": "alberta",
+    "url": "https://www.qp.alberta.ca/documents/Acts/E09.pdf",
+    "summary": "This is the main law in Alberta that sets the minimum standards for things like pay, work hours, overtime, vacation, and termination for most employees.",
+    "relevantSections": [
+      "Part 2 (Wages, Overtime, Vacation)",
+      "Part 2, Division 7 (Job-Protected Leaves)",
+      "Part 2, Division 8 (Termination)"
+    ],
+    "lastVerified": "2025-08-10",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  }
+]

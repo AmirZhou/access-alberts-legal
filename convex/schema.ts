@@ -2,18 +2,7 @@ import { authTables } from "@convex-dev/auth/server";
 import { defineSchema, defineTable } from "convex/server";
 import { v } from "convex/values";
 
-// Professional-grade enums for type safety and consistency
-const LegalCategory = v.union(
-  v.literal("family_law"),
-  v.literal("criminal_law"),
-  v.literal("immigration"),
-  v.literal("employment"),
-  v.literal("housing"),
-  v.literal("civil_rights"),
-  v.literal("consumer_protection"),
-  v.literal("small_claims"),
-  v.literal("emergency_legal_help")
-);
+// --- ENUMS for Type Safety ---
 
 const UserRole = v.union(
   v.literal("client"),
@@ -22,34 +11,96 @@ const UserRole = v.union(
   v.literal("support_staff")
 );
 
+const UrgencyLevel = v.union(
+  v.literal("low"),
+  v.literal("medium"),
+  v.literal("high"),
+  v.literal("emergency")
+);
+
+const ComplexityLevel = v.union(
+  v.literal("simple"),
+  v.literal("moderate"),
+  v.literal("complex")
+);
+
+const ImportanceLevel = v.union(
+  v.literal("critical"),
+  v.literal("important"),
+  v.literal("helpful")
+);
+
+const LegalReferenceType = v.union(
+  v.literal("federal_act"),
+  v.literal("provincial_act"),
+  v.literal("regulation"),
+  v.literal("court_rule")
+);
+
+const Jurisdiction = v.union(
+  v.literal("federal"),
+  v.literal("alberta")
+);
+
+const ResourceType = v.union(
+  v.literal("guide"),
+  v.literal("form"),
+  v.literal("calculator"),
+  v.literal("checklist"),
+  v.literal("template")
+);
+
+const DifficultyLevel = v.union(
+  v.literal("beginner"),
+  v.literal("intermediate"),
+  v.literal("advanced")
+);
+
+const DecisionNodeType = v.union(
+  v.literal("question"),
+  v.literal("outcome")
+);
+
+const Recommendation = v.union(
+  v.literal("self_help"),
+  v.literal("lawyer_consultation"),
+  v.literal("urgent_lawyer"),
+  v.literal("legal_aid")
+);
+
+const GeneralResourceType = v.union(
+  v.literal("article"),
+  v.literal("video"),
+  v.literal("podcast"),
+  v.literal("tool"),
+  v.literal("external_site"),
+  v.literal("government_resource")
+);
+
+// --- MAIN SCHEMA DEFINITION ---
+
 export default defineSchema({
-  // Authentication tables
+  // --- AUTHENTICATION ---
   ...authTables,
   
-  // PROFESSIONAL USER MANAGEMENT TABLES WITH PROPER VALIDATION
+  // --- USER MANAGEMENT ---
   userProfiles: defineTable({
     userId: v.id("users"),
     role: UserRole,
-    // PROPER STRING VALIDATION - Critical for production
-    firstName: v.optional(v.string()), // Max 50 chars - validate in mutations
-    lastName: v.optional(v.string()),  // Max 50 chars - validate in mutations
-    phoneNumber: v.optional(v.string()), // Regex validation in mutations
-    
-    // Location with proper constraints
+    firstName: v.optional(v.string()),
+    lastName: v.optional(v.string()),
+    phoneNumber: v.optional(v.string()),
     location: v.optional(v.object({
-      city: v.string(),           // Max 100 chars
-      province: v.string(),       // Max 50 chars - should be enum in production
-      postalCode: v.optional(v.string()), // Canadian postal code format
-      coordinates: v.optional(v.object({
-        lat: v.number(),
-        lng: v.number(),
+      city: v.string(),
+      province: v.string(),
+      postalCode: v.optional(v.string()),
+      coordinates: v.optional(v.object({ 
+        lat: v.number(), 
+        lng: v.number() 
       })),
     })),
-    
-    // Using enums for type safety
-    legalInterests: v.array(LegalCategory),
-    preferredLanguages: v.array(v.string()), // ISO language codes
-    
+    legalInterests: v.optional(v.array(v.id("legalAreaDetails"))),
+    preferredLanguages: v.optional(v.array(v.string())),
     notificationPreferences: v.object({
       email: v.boolean(),
       push: v.boolean(),
@@ -57,278 +108,381 @@ export default defineSchema({
       legalUpdates: v.boolean(),
       emergencyAlerts: v.boolean(),
     }),
-    
-    searchRadius: v.optional(v.number()), // 1-100 km, validate in mutations
-    
-    // PROFESSIONAL AUDIT FIELDS - CRITICAL
+    searchRadius: v.optional(v.number()),
     createdAt: v.number(),
     updatedAt: v.number(),
     lastLoginAt: v.optional(v.number()),
     isActive: v.boolean(),
-    deletedAt: v.optional(v.number()), // Soft delete pattern
-    
-    // Privacy and compliance
+    deletedAt: v.optional(v.number()),
     privacyConsent: v.boolean(),
     termsAcceptedAt: v.optional(v.number()),
     marketingConsent: v.boolean(),
   })
     .index("by_user", ["userId"])
     .index("by_role", ["role"])
-    .index("by_active", ["isActive"])
-    .index("by_location", ["location.city", "location.province"]), // Optimized for location search
+    .index("by_active", ["isActive"]),
+
+  // --- SEPARATE FAVORITE TABLES FOR TYPE SAFETY ---
   
-  userFavorites: defineTable({
+  userFavoriteAreas: defineTable({
     userId: v.id("users"),
-    itemType: v.union(v.literal("lawyer"), v.literal("legalAidService"), v.literal("legalResource")),
-    itemId: v.string(),
+    legalAreaId: v.id("legalAreaDetails"),
     addedAt: v.number(),
     notes: v.optional(v.string()),
     tags: v.optional(v.array(v.string())),
-  }).index("by_user", ["userId"])
-    .index("by_user_and_type", ["userId", "itemType"])
-    .index("by_user_and_item", ["userId", "itemId"]),
+  })
+    .index("by_user", ["userId"])
+    .index("by_area", ["legalAreaId"])
+    .index("by_user_and_area", ["userId", "legalAreaId"]),
+
+  userFavoriteLawyers: defineTable({
+    userId: v.id("users"),
+    lawyerId: v.id("lawyers"),
+    addedAt: v.number(),
+    notes: v.optional(v.string()),
+    tags: v.optional(v.array(v.string())),
+  })
+    .index("by_user", ["userId"])
+    .index("by_lawyer", ["lawyerId"])
+    .index("by_user_and_lawyer", ["userId", "lawyerId"]),
+
+  userFavoriteServices: defineTable({
+    userId: v.id("users"),
+    serviceId: v.id("legalAidServices"),
+    addedAt: v.number(),
+    notes: v.optional(v.string()),
+    tags: v.optional(v.array(v.string())),
+  })
+    .index("by_user", ["userId"])
+    .index("by_service", ["serviceId"])
+    .index("by_user_and_service", ["userId", "serviceId"]),
+
+  userFavoriteResources: defineTable({
+    userId: v.id("users"),
+    resourceId: v.id("legalResources"),
+    addedAt: v.number(),
+    notes: v.optional(v.string()),
+    tags: v.optional(v.array(v.string())),
+  })
+    .index("by_user", ["userId"])
+    .index("by_resource", ["resourceId"])
+    .index("by_user_and_resource", ["userId", "resourceId"]),
+
+  // --- SEARCH HISTORY WITH TYPE-SAFE RELATIONS ---
   
   userSearchHistory: defineTable({
     userId: v.id("users"),
-    searchType: v.string(), // "lawyer", "legalAid", "resource"
     searchQuery: v.optional(v.string()),
     filters: v.object({
-      specialty: v.optional(v.array(v.string())),
+      legalAreaId: v.optional(v.id("legalAreaDetails")),
       location: v.optional(v.string()),
       acceptsLegalAid: v.optional(v.boolean()),
       languages: v.optional(v.array(v.string())),
-      rating: v.optional(v.number()),
-      category: v.optional(v.string()),
     }),
     resultsCount: v.number(),
-    clickedResults: v.array(v.string()),
+    clickedLawyers: v.optional(v.array(v.id("lawyers"))),
+    clickedServices: v.optional(v.array(v.id("legalAidServices"))),
+    clickedResources: v.optional(v.array(v.id("legalResources"))),
+    clickedAreas: v.optional(v.array(v.id("legalAreaDetails"))),
     searchedAt: v.number(),
-  }).index("by_user", ["userId"])
-    .index("by_user_and_type", ["userId", "searchType"]),
+  })
+    .index("by_user", ["userId"])
+    .index("by_search_date", ["searchedAt"])
+    .index("by_user_recent", ["userId", "searchedAt"]),
+
+  // --- SEPARATE RECOMMENDATION TABLES ---
   
-  userRecommendations: defineTable({
+  userRecommendationAreas: defineTable({
     userId: v.id("users"),
-    itemType: v.union(v.literal("lawyer"), v.literal("legalAidService"), v.literal("legalResource")),
-    itemId: v.string(), // Keep as string for flexibility, but handle conversion in queries
+    legalAreaId: v.id("legalAreaDetails"),
     relevanceScore: v.number(),
     reasons: v.array(v.string()),
     generatedAt: v.number(),
     clicked: v.boolean(),
-  }).index("by_user", ["userId"])
-    .index("by_user_and_type", ["userId", "itemType"]),
+    dismissed: v.optional(v.boolean()),
+  })
+    .index("by_user", ["userId"])
+    .index("by_user_and_area", ["userId", "legalAreaId"])
+    .index("by_user_relevance", ["userId", "relevanceScore"]),
 
-  // Legal content tables
-  legalResources: defineTable({
-    title: v.string(),
-    description: v.string(),
-    category: v.string(),
-    type: v.string(), // "resource", "guide", "form", "service"
-    url: v.optional(v.string()),
-    phone: v.optional(v.string()),
-    email: v.optional(v.string()),
-    address: v.optional(v.string()),
-    tags: v.array(v.string()),
-    isEmergency: v.boolean(),
-    isFree: v.boolean(),
-    eligibilityRequirements: v.optional(v.string()),
-    hoursOfOperation: v.optional(v.string()),
-    languages: v.optional(v.array(v.string())),
-    serviceArea: v.optional(v.string()), // Calgary, Edmonton, Province-wide, etc.
-    lastUpdated: v.optional(v.number()),
-    createdAt: v.number(),
-  }).index("by_category", ["category"])
-    .index("by_emergency", ["isEmergency"])
-    .index("by_free", ["isFree"])
-    .index("by_type", ["type"])
-    .index("by_service_area", ["serviceArea"])
-    .index("by_category_and_emergency", ["category", "isEmergency"])
-    .index("by_category_and_free", ["category", "isFree"])
-    .index("by_emergency_and_free", ["isEmergency", "isFree"])
-    .index("by_category_and_service_area", ["category", "serviceArea"])
-    .index("by_emergency_and_service_area", ["isEmergency", "serviceArea"]),
-  
-  lawyers: defineTable({
-    name: v.string(),
-    firm: v.optional(v.string()),
-    specialties: v.array(v.string()),
-    phone: v.string(),
-    email: v.optional(v.string()),
-    address: v.optional(v.string()),
-    website: v.optional(v.string()),
-    rating: v.optional(v.number()),
-    reviewCount: v.optional(v.number()),
-    acceptsLegalAid: v.boolean(),
-    languages: v.array(v.string()),
-    yearsOfExperience: v.optional(v.number()),
-    createdAt: v.number(),
-  }).index("by_legal_aid", ["acceptsLegalAid"])
-    .index("by_rating", ["rating"])
-    .index("by_name", ["name"])
-    .index("by_legal_aid_and_rating", ["acceptsLegalAid", "rating"])
-    .index("by_experience", ["yearsOfExperience"]),
-  
-  legalAidServices: defineTable({
-    name: v.string(),
-    description: v.string(),
-    serviceType: v.string(), // "clinic", "program", "hotline"
-    phone: v.string(),
-    email: v.optional(v.string()),
-    address: v.optional(v.string()),
-    website: v.optional(v.string()),
-    hoursOfOperation: v.optional(v.string()),
-    eligibilityRequirements: v.optional(v.string()),
-    areasOfLaw: v.array(v.string()),
-    isWalkInAvailable: v.boolean(),
-    appointmentRequired: v.boolean(),
-    languages: v.array(v.string()),
-    // Missing fields that code expects
-    isEmergency: v.optional(v.boolean()),
-    isFree: v.optional(v.boolean()),
-    serviceArea: v.optional(v.string()),
-    tags: v.optional(v.array(v.string())),
-    isDeleted: v.optional(v.boolean()),
-    createdAt: v.number(),
-  }).index("by_service_type", ["serviceType"])
-    .index("by_walk_in", ["isWalkInAvailable"])
-    .index("by_appointment", ["appointmentRequired"])
-    .index("by_service_type_and_walk_in", ["serviceType", "isWalkInAvailable"])
-    .index("by_name", ["name"])
-    .index("by_emergency", ["isEmergency"])
-    .index("by_free", ["isFree"]),
-  
-  categories: defineTable({
-    name: v.string(),
-    description: v.string(),
-    icon: v.string(),
-    color: v.string(),
-    isEmergency: v.boolean(),
-    albertaSpecificInfo: v.optional(v.string()),
-    commonIssues: v.array(v.string()),
-    relatedStatutes: v.optional(v.array(v.string())),
-    governmentResources: v.optional(v.array(v.string())),
-    priorityLevel: v.optional(v.number()), // 1-5, with 1 being highest priority
-    createdAt: v.number(),
-  }).index("by_emergency", ["isEmergency"])
-    .index("by_name", ["name"])
-    .index("by_priority", ["priorityLevel"]),
+  userRecommendationLawyers: defineTable({
+    userId: v.id("users"),
+    lawyerId: v.id("lawyers"),
+    relevanceScore: v.number(),
+    reasons: v.array(v.string()),
+    generatedAt: v.number(),
+    clicked: v.boolean(),
+    dismissed: v.optional(v.boolean()),
+  })
+    .index("by_user", ["userId"])
+    .index("by_user_and_lawyer", ["userId", "lawyerId"])
+    .index("by_user_relevance", ["userId", "relevanceScore"]),
 
-  // LEGAL AREA DATA TABLES FOR DETAILED CONTENT
+  userRecommendationServices: defineTable({
+    userId: v.id("users"),
+    serviceId: v.id("legalAidServices"),
+    relevanceScore: v.number(),
+    reasons: v.array(v.string()),
+    generatedAt: v.number(),
+    clicked: v.boolean(),
+    dismissed: v.optional(v.boolean()),
+  })
+    .index("by_user", ["userId"])
+    .index("by_user_and_service", ["userId", "serviceId"])
+    .index("by_user_relevance", ["userId", "relevanceScore"]),
+
+  userRecommendationResources: defineTable({
+    userId: v.id("users"),
+    resourceId: v.id("legalResources"),
+    relevanceScore: v.number(),
+    reasons: v.array(v.string()),
+    generatedAt: v.number(),
+    clicked: v.boolean(),
+    dismissed: v.optional(v.boolean()),
+  })
+    .index("by_user", ["userId"])
+    .index("by_user_and_resource", ["userId", "resourceId"])
+    .index("by_user_relevance", ["userId", "relevanceScore"]),
+
+  // --- MAIN LEGAL CONTENT ---
+  
   legalAreaDetails: defineTable({
     slug: v.string(),
     title: v.string(),
     shortDescription: v.string(),
     fullDescription: v.string(),
-    urgencyLevel: v.union(v.literal("low"), v.literal("medium"), v.literal("high"), v.literal("emergency")),
-    complexity: v.union(v.literal("simple"), v.literal("moderate"), v.literal("complex")),
-    estimatedReadTime: v.number(),
-    lastUpdated: v.number(), // Unix timestamp
-    reviewedBy: v.string(),
-    tags: v.array(v.string()),
-    relatedAreas: v.array(v.string()),
+    urgencyLevel: UrgencyLevel,
+    complexity: ComplexityLevel,
+    estimatedReadTime: v.optional(v.number()),
+    lastUpdated: v.string(),
+    reviewedBy: v.optional(v.string()),
+    tags: v.optional(v.array(v.string())),
     isActive: v.boolean(),
-    createdAt: v.number(), // Unix timestamp
   })
     .index("by_slug", ["slug"])
-    .index("by_urgency", ["urgencyLevel"])
-    .index("by_complexity", ["complexity"])
     .index("by_active", ["isActive"])
-    .index("by_urgency_and_complexity", ["urgencyLevel", "complexity"])
-    .index("by_active_and_urgency", ["isActive", "urgencyLevel"]),
+    .index("by_complexity", ["complexity"])
+    .index("by_urgency", ["urgencyLevel"]),
 
+  // Junction table for related areas (avoids circular references)
+  legalAreaRelations: defineTable({
+    fromAreaId: v.id("legalAreaDetails"),
+    toAreaId: v.id("legalAreaDetails"),
+    relationType: v.optional(v.union(
+      v.literal("related"),
+      v.literal("prerequisite"),
+      v.literal("alternative"),
+      v.literal("subcategory")
+    )),
+    order: v.optional(v.number()),
+  })
+    .index("by_from_area", ["fromAreaId"])
+    .index("by_to_area", ["toAreaId"])
+    .index("by_type", ["relationType"]),
+
+  // --- CHILD TABLES WITH PROPER RELATIONS ---
+  
   keyConsiderations: defineTable({
-    legalAreaSlug: v.string(), // Reference to legal area slug
+    legalAreaId: v.id("legalAreaDetails"),
     title: v.string(),
     description: v.string(),
-    importance: v.union(v.literal("critical"), v.literal("important"), v.literal("helpful")),
-    icon: v.string(),
+    importance: ImportanceLevel,
+    icon: v.optional(v.string()),
     expandedContent: v.optional(v.string()),
     order: v.number(),
     isActive: v.boolean(),
   })
-    .index("by_legal_area", ["legalAreaSlug"])
-    .index("by_importance", ["importance"])
-    .index("by_order", ["legalAreaSlug", "order"])
-    .index("by_legal_area_and_active", ["legalAreaSlug", "isActive"]),
+    .index("by_legalAreaId", ["legalAreaId"])
+    .index("by_legalAreaId_and_order", ["legalAreaId", "order"])
+    .index("by_active", ["legalAreaId", "isActive"])
+    .index("by_importance", ["legalAreaId", "importance"]),
 
   legalReferences: defineTable({
-    legalAreaSlug: v.string(), // Reference to legal area slug
+    legalAreaId: v.id("legalAreaDetails"),
     title: v.string(),
-    type: v.union(v.literal("federal_act"), v.literal("provincial_act"), v.literal("regulation"), v.literal("case_law"), v.literal("other")),
-    jurisdiction: v.union(v.literal("federal"), v.literal("alberta"), v.literal("municipal"), v.literal("other")),
-    url: v.string(),
-    summary: v.string(),
-    relevantSections: v.array(v.string()),
-    lastVerified: v.number(), // Unix timestamp
+    type: LegalReferenceType,
+    jurisdiction: Jurisdiction,
+    url: v.optional(v.string()),
+    summary: v.optional(v.string()),
+    relevantSections: v.optional(v.array(v.string())),
+    lastVerified: v.optional(v.string()),
     order: v.number(),
     isActive: v.boolean(),
   })
-    .index("by_legal_area", ["legalAreaSlug"])
-    .index("by_type", ["type"])
+    .index("by_legalAreaId", ["legalAreaId"])
+    .index("by_legalAreaId_and_order", ["legalAreaId", "order"])
     .index("by_jurisdiction", ["jurisdiction"])
-    .index("by_order", ["legalAreaSlug", "order"])
-    .index("by_legal_area_and_active", ["legalAreaSlug", "isActive"]),
+    .index("by_type", ["type"]),
 
   commonScenarios: defineTable({
-    legalAreaSlug: v.string(), // Reference to legal area slug
+    legalAreaId: v.id("legalAreaDetails"),
     title: v.string(),
     description: v.string(),
-    complexity: v.union(v.literal("simple"), v.literal("moderate"), v.literal("complex")),
-    urgency: v.union(v.literal("low"), v.literal("medium"), v.literal("high"), v.literal("emergency")),
+    complexity: ComplexityLevel,
+    urgency: UrgencyLevel,
     selfHelpPossible: v.boolean(),
-    estimatedCost: v.string(),
-    timeframe: v.string(),
+    estimatedCost: v.optional(v.string()),
+    timeframe: v.optional(v.string()),
     order: v.number(),
     isActive: v.boolean(),
   })
-    .index("by_legal_area", ["legalAreaSlug"])
-    .index("by_complexity", ["complexity"])
-    .index("by_urgency", ["urgency"])
-    .index("by_self_help", ["selfHelpPossible"])
-    .index("by_order", ["legalAreaSlug", "order"])
-    .index("by_legal_area_and_active", ["legalAreaSlug", "isActive"]),
+    .index("by_legalAreaId", ["legalAreaId"])
+    .index("by_legalAreaId_and_order", ["legalAreaId", "order"])
+    .index("by_complexity", ["legalAreaId", "complexity"])
+    .index("by_self_help", ["selfHelpPossible"]),
 
   selfHelpResources: defineTable({
-    legalAreaSlug: v.string(), // Reference to legal area slug
+    legalAreaId: v.id("legalAreaDetails"),
     title: v.string(),
-    type: v.union(v.literal("guide"), v.literal("form"), v.literal("calculator"), v.literal("checklist"), v.literal("other")),
+    type: ResourceType,
     description: v.string(),
     downloadUrl: v.optional(v.string()),
     externalUrl: v.optional(v.string()),
-    prerequisites: v.array(v.string()),
-    difficulty: v.union(v.literal("beginner"), v.literal("intermediate"), v.literal("advanced")),
+    prerequisites: v.optional(v.array(v.string())),
+    difficulty: DifficultyLevel,
     order: v.number(),
     isActive: v.boolean(),
   })
-    .index("by_legal_area", ["legalAreaSlug"])
+    .index("by_legalAreaId", ["legalAreaId"])
+    .index("by_legalAreaId_and_order", ["legalAreaId", "order"])
     .index("by_type", ["type"])
-    .index("by_difficulty", ["difficulty"])
-    .index("by_order", ["legalAreaSlug", "order"])
-    .index("by_legal_area_and_active", ["legalAreaSlug", "isActive"]),
-
+    .index("by_difficulty", ["legalAreaId", "difficulty"]),
+  
   decisionNodes: defineTable({
-    legalAreaSlug: v.string(), // Reference to legal area slug
-    nodeId: v.string(), // Unique identifier for this node (e.g., "q1", "q2")
+    legalAreaId: v.id("legalAreaDetails"),
     question: v.string(),
-    type: v.union(v.literal("question"), v.literal("outcome")),
+    nodeId: v.string(),
+    type: DecisionNodeType,
     options: v.optional(v.array(v.object({
       text: v.string(),
       nextNodeId: v.optional(v.string()),
       outcome: v.optional(v.object({
-        recommendation: v.union(v.literal("self_help"), v.literal("lawyer_consultation"), v.literal("urgent_lawyer"), v.literal("mediation"), v.literal("other")),
+        recommendation: Recommendation,
         explanation: v.string(),
         nextSteps: v.array(v.string()),
       })),
     }))),
-    outcome: v.optional(v.object({
-      recommendation: v.union(v.literal("self_help"), v.literal("lawyer_consultation"), v.literal("urgent_lawyer"), v.literal("mediation"), v.literal("other")),
-      explanation: v.string(),
-      nextSteps: v.array(v.string()),
-    })),
     order: v.number(),
     isActive: v.boolean(),
   })
-    .index("by_legal_area", ["legalAreaSlug"])
-    .index("by_node_id", ["legalAreaSlug", "nodeId"])
-    .index("by_order", ["legalAreaSlug", "order"])
-    .index("by_legal_area_and_active", ["legalAreaSlug", "isActive"]),
+    .index("by_legalAreaId", ["legalAreaId"])
+    .index("by_legalAreaId_and_order", ["legalAreaId", "order"])
+    .index("by_nodeId", ["legalAreaId", "nodeId"]),
+
+  // --- SERVICE PROVIDER TABLES WITH DIRECT RELATIONS ---
+  
+  lawyers: defineTable({
+    name: v.string(),
+    firm: v.optional(v.string()),
+    
+    // DIRECT RELATION: Array of legal area IDs this lawyer practices
+    specializationAreaIds: v.array(v.id("legalAreaDetails")),
+    
+    // Optional: Track primary specialization separately
+    primarySpecializationId: v.optional(v.id("legalAreaDetails")),
+    
+    phone: v.string(),
+    email: v.optional(v.string()),
+    address: v.optional(v.string()),
+    website: v.optional(v.string()),
+    
+    // Location for geographic filtering
+    location: v.optional(v.object({
+      city: v.string(),
+      province: v.string(),
+      postalCode: v.optional(v.string()),
+      coordinates: v.optional(v.object({ 
+        lat: v.number(), 
+        lng: v.number() 
+      })),
+    })),
+    
+    rating: v.optional(v.number()),
+    reviewCount: v.optional(v.number()),
+    acceptsLegalAid: v.boolean(),
+    languages: v.array(v.string()),
+    yearsOfExperience: v.optional(v.number()),
+    
+    // Operational fields
+    isActive: v.optional(v.boolean()),
+    isVerified: v.optional(v.boolean()),
+    createdAt: v.number(),
+    updatedAt: v.optional(v.number()),
+  })
+    .index("by_legal_aid", ["acceptsLegalAid"])
+    .index("by_rating", ["rating"])
+    .index("by_active", ["isActive"])
+    .index("by_primary_specialization", ["primarySpecializationId"]),
+
+  legalAidServices: defineTable({
+    name: v.string(),
+    description: v.string(),
+    serviceType: v.string(),
+    
+    // DIRECT RELATION: Array of legal area IDs this service covers
+    legalAreaIds: v.array(v.id("legalAreaDetails")),
+    
+    phone: v.string(),
+    email: v.optional(v.string()),
+    address: v.optional(v.string()),
+    website: v.optional(v.string()),
+    
+    // Location for geographic filtering
+    location: v.optional(v.object({
+      city: v.string(),
+      province: v.string(),
+      postalCode: v.optional(v.string()),
+      coordinates: v.optional(v.object({ 
+        lat: v.number(), 
+        lng: v.number() 
+      })),
+    })),
+    
+    hoursOfOperation: v.optional(v.string()),
+    eligibilityRequirements: v.optional(v.string()),
+    isWalkInAvailable: v.boolean(),
+    appointmentRequired: v.boolean(),
+    languages: v.array(v.string()),
+    isEmergency: v.optional(v.boolean()),
+    isFree: v.optional(v.boolean()),
+    
+    // Geographic coverage area
+    serviceArea: v.optional(v.string()),
+    
+    tags: v.optional(v.array(v.string())),
+    
+    // Operational fields
+    isActive: v.optional(v.boolean()),
+    isDeleted: v.optional(v.boolean()),
+    createdAt: v.number(),
+    updatedAt: v.optional(v.number()),
+  })
+    .index("by_service_type", ["serviceType"])
+    .index("by_emergency", ["isEmergency"])
+    .index("by_free", ["isFree"])
+    .index("by_walk_in", ["isWalkInAvailable"])
+    .index("by_active", ["isActive"]),
+
+  // General resources that can apply to multiple areas
+  legalResources: defineTable({
+    title: v.string(),
+    description: v.string(),
+    type: GeneralResourceType,
+    url: v.optional(v.string()),
+    
+    // Optional: Can be relevant to multiple areas
+    legalAreaIds: v.optional(v.array(v.id("legalAreaDetails"))),
+    
+    tags: v.optional(v.array(v.string())),
+    provider: v.optional(v.string()),
+    lastUpdated: v.optional(v.string()),
+    viewCount: v.optional(v.number()),
+    isActive: v.boolean(),
+    isFeatured: v.optional(v.boolean()),
+    createdAt: v.number(),
+    updatedAt: v.optional(v.number()),
+  })
+    .index("by_type", ["type"])
+    .index("by_active", ["isActive"])
+    .index("by_featured", ["isFeatured"]),
 });

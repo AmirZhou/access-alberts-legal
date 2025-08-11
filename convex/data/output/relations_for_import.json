@@ -1,0 +1,147 @@
+[
+  {
+    "fromSlug": "consumer-protection",
+    "toSlug": "small-claims-court",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "consumer-protection",
+    "toSlug": "contract-law",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "consumer-protection",
+    "toSlug": "landlord-tenant-disputes",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "criminal-law",
+    "toSlug": "youth-criminal-justice",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "criminal-law",
+    "toSlug": "traffic-offences",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "criminal-law",
+    "toSlug": "canadian-charter-rights",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "debt-and-bankruptcy-alberta",
+    "toSlug": "civil-litigation-alberta",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "debt-and-bankruptcy-alberta",
+    "toSlug": "employment-law-alberta",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "debt-and-bankruptcy-alberta",
+    "toSlug": "family-law-alberta",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "employment-law-ab",
+    "toSlug": "human-rights-law",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "employment-law-ab",
+    "toSlug": "disability-law",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "employment-law-ab",
+    "toSlug": "personal-injury-law",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "family-law",
+    "toSlug": "wills-and-estates",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "family-law",
+    "toSlug": "real-estate-law",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "family-law",
+    "toSlug": "restraining-orders",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "family-law",
+    "toSlug": "civil-litigation",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "housing-tenancy-law",
+    "toSlug": "human-rights-law",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "housing-tenancy-law",
+    "toSlug": "small-claims-court",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "housing-tenancy-law",
+    "toSlug": "debt-and-collections",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "immigration-law",
+    "toSlug": "employment-law",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "immigration-law",
+    "toSlug": "family-law",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "immigration-law",
+    "toSlug": "business-law",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "small-claims-court",
+    "toSlug": "consumer-protection",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "small-claims-court",
+    "toSlug": "landlord-tenant-disputes",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "small-claims-court",
+    "toSlug": "employment-law",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "small-claims-court",
+    "toSlug": "debt-and-bankruptcy",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "wills-and-estates",
+    "toSlug": "family-law",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "wills-and-estates",
+    "toSlug": "real-estate-law",
+    "relationType": "related"
+  },
+  {
+    "fromSlug": "wills-and-estates",
+    "toSlug": "adult-guardianship-and-trusteeship",
+    "relationType": "related"
+  }
+]

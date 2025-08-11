@@ -1,0 +1,1309 @@
+[
+  {
+    "question": "What is your consumer issue about?",
+    "type": "question",
+    "options": [
+      {
+        "text": "A product or service is faulty or not as promised.",
+        "nextNodeId": "faulty_product_node",
+        "outcome": null
+      },
+      {
+        "text": "I want to cancel a contract I recently signed.",
+        "nextNodeId": "cancel_contract_node",
+        "outcome": null
+      },
+      {
+        "text": "I feel I was misled or unfairly pressured into a purchase.",
+        "nextNodeId": "misled_sale_node",
+        "outcome": null
+      },
+      {
+        "text": "I was charged for something I didn't agree to.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "In Alberta, you generally don't have to pay for goods or services you didn't ask for (negative option billing). You should formally notify the business in writing that you are rejecting the offer.",
+          "nextSteps": [
+            "Do not use the product or service.",
+            "Write a letter or email to the business stating you did not agree to the purchase and are not paying.",
+            "If they continue to demand payment, consider filing a consumer complaint."
+          ]
+        }
+      }
+    ],
+    "order": 1,
+    "isActive": true,
+    "nodeId": "start_node",
+    "legalAreaSlug": "consumer-protection"
+  },
+  {
+    "question": "Have you already contacted the business to try and resolve the problem?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, and they refused to help or offered an unfair solution.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "Since direct contact failed, your next step is to make a formal complaint. This creates an official record and may lead to mediation or investigation by the government.",
+          "nextSteps": [
+            "Gather all your documents: receipts, contracts, photos, and emails.",
+            "Use the 'File a Consumer Complaint Form' in our Self-Help Resources.",
+            "If your claim is for money under $50,000, you can also consider suing in Small Claims Court."
+          ]
+        }
+      },
+      {
+        "text": "No, I haven't contacted them yet.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "The first step is always to contact the business directly. Most issues can be resolved this way without needing legal action. Give them a chance to make it right.",
+          "nextSteps": [
+            "Call or visit the business. Explain the problem calmly and clearly.",
+            "State what you want (a refund, repair, or replacement).",
+            "If they don't help, send a formal complaint letter or email to create a paper trail before taking further action."
+          ]
+        }
+      }
+    ],
+    "order": 2,
+    "isActive": true,
+    "nodeId": "faulty_product_node",
+    "legalAreaSlug": "consumer-protection"
+  },
+  {
+    "question": "Was the contract for a gym membership, a payday loan, or something you bought from a door-to-door salesperson, AND did you sign it less than 10 days ago?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, one of those applies.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "You likely have a legal right to cancel the contract under the 10-day 'cooling-off' period. You must act immediately as the deadline is strict.",
+          "nextSteps": [
+            "You must provide a written cancellation notice. An email or registered letter is best.",
+            "Check our Key Considerations for more on the 'Cooling-Off Period'.",
+            "The notice just needs to state you are cancelling the contract, your name, and the date.",
+            "No reason is needed."
+          ]
+        }
+      },
+      {
+        "text": "No, none of those apply.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Cancelling a standard contract is difficult unless the business agrees or they have breached the contract terms. You need to review the contract's cancellation clause and may need legal advice.",
+          "nextSteps": [
+            "Read your contract carefully, looking for any clauses about cancellation or termination.",
+            "If the business misled you or didn't deliver, you may have grounds to cancel.",
+            "Consult with a lawyer to understand your options, as improperly breaking a contract can have financial consequences."
+          ]
+        }
+      }
+    ],
+    "order": 3,
+    "isActive": true,
+    "nodeId": "cancel_contract_node",
+    "legalAreaSlug": "consumer-protection"
+  },
+  {
+    "question": "Do you believe the business made a false or misleading claim about the product, service, or price?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I believe they were dishonest.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "Making false or misleading claims is an 'Unfair Practice' under the Consumer Protection Act. You have strong rights in this situation, which can include cancelling the contract and getting your money back.",
+          "nextSteps": [
+            "Document exactly what the false claim was and how it influenced your decision.",
+            "Contact the business, state that you believe an unfair practice occurred, and request a resolution.",
+            "If they don't cooperate, file a formal complaint with Consumer Protection Alberta immediately."
+          ]
+        }
+      },
+      {
+        "text": "No, they just used high-pressure tactics.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Putting a consumer under 'undue pressure' to enter a transaction is also an Unfair Practice. However, proving this can be more difficult than proving a false claim.",
+          "nextSteps": [
+            "Write down the details of the interaction while they are fresh in your mind.",
+            "If you have the right to cancel (e.g., within a 10-day cooling-off period), use it.",
+            "If not, filing a consumer complaint is a good step. A lawyer can advise on the strength of your claim."
+          ]
+        }
+      }
+    ],
+    "order": 4,
+    "isActive": true,
+    "nodeId": "misled_sale_node",
+    "legalAreaSlug": "consumer-protection"
+  },
+  {
+    "question": "Have you been charged with a crime, or are you currently under investigation by police?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I have been charged or am being investigated.",
+        "nextNodeId": "2",
+        "outcome": null
+      },
+      {
+        "text": "No, I am a victim or witness to a crime.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "This section is for people accused of crimes. As a victim or witness, your role is different. You may want to contact police or a support service.",
+          "nextSteps": [
+            "Contact your local police service to report the crime if you haven't already.",
+            "Search online for 'Alberta Victim Services' to find support and information.",
+            "The Crown prosecutor's office may contact you if you are needed as a witness."
+          ]
+        }
+      }
+    ],
+    "order": 1,
+    "isActive": true,
+    "nodeId": "node_1",
+    "legalAreaSlug": "criminal-law"
+  },
+  {
+    "question": "Are you currently under arrest or in police custody?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "This is an emergency. You need to exercise your rights immediately and get legal advice before you say or do anything else.",
+          "nextSteps": [
+            "Clearly state: 'I wish to remain silent.'",
+            "Clearly state: 'I want to speak with my lawyer.'",
+            "Do not answer questions or talk about the case with anyone until you speak to a lawyer.",
+            "If you don't have a lawyer, ask to call the free 24/7 duty counsel service from Legal Aid."
+          ]
+        }
+      },
+      {
+        "text": "No",
+        "nextNodeId": "3",
+        "outcome": null
+      }
+    ],
+    "order": 2,
+    "isActive": true,
+    "nodeId": "node_2",
+    "legalAreaSlug": "criminal-law"
+  },
+  {
+    "question": "Have you been given a document with a court date (e.g., an Appearance Notice or a bail release form)?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I have a court date.",
+        "nextNodeId": "4",
+        "outcome": null
+      },
+      {
+        "text": "No, police just want to 'talk' or are investigating.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "It is critical to get legal advice before speaking with police, even if you are not charged. A lawyer can advise you on your rights and may be able to speak to police for you.",
+          "nextSteps": [
+            "Do not go talk to the police without first consulting a lawyer.",
+            "Contact a private criminal defence lawyer for a consultation.",
+            "Follow the lawyer's advice exactly."
+          ]
+        }
+      }
+    ],
+    "order": 3,
+    "isActive": true,
+    "nodeId": "node_3",
+    "legalAreaSlug": "criminal-law"
+  },
+  {
+    "question": "Based on your income, do you believe you can afford to hire a private lawyer? (This can cost several thousand dollars or more).",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I can likely afford a lawyer.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Since you have the means, you should hire a private defence lawyer. They can manage your case from start to finish and provide a full defence.",
+          "nextSteps": [
+            "Find and hire a criminal defence lawyer immediately.",
+            "Provide your lawyer with all documents you received from the police.",
+            "Do not miss your first court appearance. Your lawyer will advise if they can go for you."
+          ]
+        }
+      },
+      {
+        "text": "No, I cannot afford a lawyer.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "legal_aid",
+          "explanation": "You should apply for a government-funded lawyer through Legal Aid Alberta. Also, free 'Duty Counsel' lawyers are at the courthouse to help you on your first appearance.",
+          "nextSteps": [
+            "Go to the Legal Aid Alberta website and start an application.",
+            "Make sure you attend your first court date. Arrive early.",
+            "At the courthouse, find the Duty Counsel office and ask for their help."
+          ]
+        }
+      }
+    ],
+    "order": 4,
+    "isActive": true,
+    "nodeId": "node_4",
+    "legalAreaSlug": "criminal-law"
+  },
+  {
+    "question": "What is your most pressing debt issue right now?",
+    "type": "question",
+    "options": [
+      {
+        "text": "I'm getting calls from debt collectors.",
+        "nextNodeId": "q_collectors"
+      },
+      {
+        "text": "My wages are being taken or I've received court papers.",
+        "nextNodeId": "q_legal_action"
+      },
+      {
+        "text": "I can't keep up with payments and need a long-term solution.",
+        "nextNodeId": "q_long_term"
+      }
+    ],
+    "order": 1,
+    "isActive": true,
+    "nodeId": "node_1",
+    "legalAreaSlug": "debt-and-bankruptcy-alberta"
+  },
+  {
+    "question": "Are the collectors violating rules (e.g., calling at all hours, threatening you, discussing your debt with others)?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, their behaviour is harassing.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "Alberta has strict rules for collection agencies. Harassing behaviour is illegal. You can file a formal complaint and force them to stop.",
+          "nextSteps": [
+            "Review the 'Dealing with Debt Collectors Guide' from the Alberta Government.",
+            "Document every call: date, time, who you spoke to, and what was said.",
+            "File a complaint with Consumer Protection Alberta.",
+            "You can send a registered letter to the agency stating that you will only communicate in writing."
+          ]
+        }
+      },
+      {
+        "text": "No, I just want to understand my rights.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "Knowing your rights is key. Collectors must provide proof of the debt if you ask. Also, be aware of the 'Limitations Act' - they may not be able to sue you for very old debts.",
+          "nextSteps": [
+            "Read the 'Dealing with Debt Collectors Guide' to understand the rules.",
+            "Ask the collector to provide all communication in writing.",
+            "Do not make a small 'good faith' payment on an old debt, as this can restart the two-year time limit for them to sue you."
+          ]
+        }
+      }
+    ],
+    "order": 2,
+    "isActive": true,
+    "nodeId": "node_2",
+    "legalAreaSlug": "debt-and-bankruptcy-alberta"
+  },
+  {
+    "question": "What kind of legal action are you facing?",
+    "type": "question",
+    "options": [
+      {
+        "text": "I was served court papers (a Claim).",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "You have a strict deadline (usually 20 days in Alberta) to file a response with the court. Ignoring it will lead to a default judgment against you, which allows the creditor to garnish wages and seize assets.",
+          "nextSteps": [
+            "Do NOT ignore the papers. Note the deadline immediately.",
+            "Contact a lawyer or a Licensed Insolvency Trustee (LIT) right away.",
+            "Filing a consumer proposal or bankruptcy will immediately stop the lawsuit."
+          ]
+        }
+      },
+      {
+        "text": "My paycheque is being garnished.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "A wage garnishment means a creditor already has a court judgment against you. This is a serious situation. Filing a consumer proposal or bankruptcy is the only way to legally stop a garnishment.",
+          "nextSteps": [
+            "Contact a Licensed Insolvency Trustee (LIT) immediately. This is an emergency.",
+            "Provide your LIT with a copy of the Garnishee Summons.",
+            "Once you file a proposal or bankruptcy, the LIT will notify your employer to stop the garnishment."
+          ]
+        }
+      }
+    ],
+    "order": 3,
+    "isActive": true,
+    "nodeId": "node_3",
+    "legalAreaSlug": "debt-and-bankruptcy-alberta"
+  },
+  {
+    "question": "Do you have a regular source of income that could support a repayment plan?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I have steady income.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "With a steady income, you are likely a good candidate for a Consumer Proposal. This allows you to make one affordable monthly payment to your creditors for up to 5 years and you can usually keep all of your assets.",
+          "nextSteps": [
+            "Gather documents showing your income, assets, and debts.",
+            "Schedule a free consultation with a Licensed Insolvency Trustee (LIT).",
+            "Ask the LIT to compare a consumer proposal versus a bankruptcy for your specific situation."
+          ]
+        }
+      },
+      {
+        "text": "No, my income is very low or unreliable.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "If you don't have enough income to fund a repayment plan, bankruptcy may be your most effective option to get a fresh start. It is designed to provide relief for the 'honest but unfortunate debtor'.",
+          "nextSteps": [
+            "Gather documents showing your income (if any), assets, and debts.",
+            "Schedule a free consultation with a Licensed Insolvency Trustee (LIT).",
+            "Discuss the bankruptcy process, including which assets are protected in Alberta and what duties you will have."
+          ]
+        }
+      }
+    ],
+    "order": 4,
+    "isActive": true,
+    "nodeId": "node_4",
+    "legalAreaSlug": "debt-and-bankruptcy-alberta"
+  },
+  {
+    "question": "What is your main employment concern?",
+    "type": "question",
+    "options": [
+      {
+        "text": "My job has ended (I was fired, laid off, or I quit).",
+        "nextNodeId": "node_termination",
+        "outcome": null
+      },
+      {
+        "text": "It's about my pay, hours, or vacation.",
+        "nextNodeId": "node_pay_hours",
+        "outcome": null
+      },
+      {
+        "text": "It's about how I'm being treated or workplace safety.",
+        "nextNodeId": "node_treatment_safety",
+        "outcome": null
+      },
+      {
+        "text": "I just need general information about taking a leave.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "Alberta has several types of job-protected leaves (maternity, parental, illness, etc.). The government website has clear guides on who is eligible and how to take them.",
+          "nextSteps": [
+            "Review the Alberta government's website on Job-Protected Leaves.",
+            "Determine which leave applies to your situation.",
+            "Provide your employer with the required written notice."
+          ]
+        }
+      }
+    ],
+    "order": 1,
+    "isActive": true,
+    "nodeId": "node_1",
+    "legalAreaSlug": "employment-law-ab"
+  },
+  {
+    "question": "Why did your job end?",
+    "type": "question",
+    "options": [
+      {
+        "text": "I was let go or laid off without being given a specific reason.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "You are likely entitled to termination pay, possibly much more than the legal minimum. There are strict deadlines to sue for wrongful dismissal, so you should speak with a lawyer immediately.",
+          "nextSteps": [
+            "Do not sign any termination papers or release forms without legal advice.",
+            "Gather your employment records (contract, pay stubs, ROE).",
+            "Contact an employment lawyer for a consultation."
+          ]
+        }
+      },
+      {
+        "text": "My employer made major negative changes and I felt forced to quit.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "This may be a 'constructive dismissal', which is treated like a firing. It is a very complex legal issue that requires immediate advice from an employment lawyer.",
+          "nextSteps": [
+            "Write down all the changes that occurred and when.",
+            "Gather any emails or documents related to the changes.",
+            "Contact an employment lawyer before you resign, if possible."
+          ]
+        }
+      },
+      {
+        "text": "I was fired for 'just cause' (doing something wrong).",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "The standard for an employer to prove 'just cause' is very high. It is reserved for only the most serious misconduct. A lawyer can tell you if your employer's reasons are likely strong enough to deny you termination pay.",
+          "nextSteps": [
+            "Gather all documents related to the incident and your termination.",
+            "Do not sign anything from your employer.",
+            "Book a consultation with an employment lawyer to review your case."
+          ]
+        }
+      }
+    ],
+    "order": 2,
+    "isActive": true,
+    "nodeId": "node_termination",
+    "legalAreaSlug": "employment-law-ab"
+  },
+  {
+    "question": "What is the issue with your pay or hours?",
+    "type": "question",
+    "options": [
+      {
+        "text": "I'm not getting paid correctly (minimum wage, overtime, holiday pay).",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "These are minimum standards protected by law. You can use the government's Self-Help Kit to try and resolve it with your employer, and if that fails, file an Employment Standards complaint.",
+          "nextSteps": [
+            "Use the Employment Standards Self-Help Kit to write a demand letter to your employer.",
+            "If the issue is not resolved, file an Employment Standards Complaint online.",
+            "Keep copies of all your pay stubs and records of hours worked."
+          ]
+        }
+      },
+      {
+        "text": "I haven't received my vacation pay.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "Employers must provide vacation time and vacation pay as required by law. If it's missing from your paycheque or final pay, this is a violation you can address through the Employment Standards complaint process.",
+          "nextSteps": [
+            "First, ask your employer for the pay in writing.",
+            "If that doesn't work, use the Self-Help Kit and then file a formal complaint.",
+            "Check your pay stubs to see how your vacation pay is calculated."
+          ]
+        }
+      }
+    ],
+    "order": 3,
+    "isActive": true,
+    "nodeId": "node_pay_hours",
+    "legalAreaSlug": "employment-law-ab"
+  },
+  {
+    "question": "What kind of treatment or safety issue are you facing?",
+    "type": "question",
+    "options": [
+      {
+        "text": "My workplace is physically unsafe.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "You have the right to refuse work that you believe is unsafe. You must report the unsafe condition to your employer, who must investigate. If they don't fix it, you can report it to Alberta OHS.",
+          "nextSteps": [
+            "Report the hazard to your supervisor immediately.",
+            "If the hazard is not fixed, exercise your right to refuse unsafe work.",
+            "Contact Alberta OHS to report the concern."
+          ]
+        }
+      },
+      {
+        "text": "I'm being bullied or harassed by a coworker or manager.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Employers have a legal duty under OHS law to prevent and address workplace harassment. You should report it internally first. A lawyer can advise you on how to navigate this process and what to do if your employer fails to act.",
+          "nextSteps": [
+            "Document every incident of bullying or harassment (date, time, what happened, witnesses).",
+            "Review your company's harassment policy and follow the reporting steps.",
+            "If your employer doesn't act, consult a lawyer or contact OHS."
+          ]
+        }
+      },
+      {
+        "text": "I'm being treated unfairly because of my race, gender, disability, etc.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "This is a human rights issue. It is illegal for an employer to discriminate against you on protected grounds. You can file a complaint with the Human Rights Commission, but speaking with a lawyer first can help you understand your options.",
+          "nextSteps": [
+            "Document all instances of discriminatory treatment.",
+            "Contact the Alberta Human Rights Commission for information.",
+            "Consider a consultation with a lawyer specializing in human rights."
+          ]
+        }
+      }
+    ],
+    "order": 4,
+    "isActive": true,
+    "nodeId": "node_treatment_safety",
+    "legalAreaSlug": "employment-law-ab"
+  },
+  {
+    "question": "What is your main family law issue right now?",
+    "type": "question",
+    "options": [
+      {
+        "text": "I am dealing with a separation or divorce.",
+        "nextNodeId": "q2"
+      },
+      {
+        "text": "I need help with parenting or support for a child.",
+        "nextNodeId": "q4"
+      },
+      {
+        "text": "I am concerned about family violence.",
+        "nextNodeId": "q5"
+      }
+    ],
+    "order": 1,
+    "isActive": true,
+    "nodeId": "node_1",
+    "legalAreaSlug": "family-law"
+  },
+  {
+    "question": "Are you and your ex-partner legally married?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, we are married.",
+        "nextNodeId": "q3"
+      },
+      {
+        "text": "No, we lived together (common-law).",
+        "nextNodeId": "q3"
+      }
+    ],
+    "order": 2,
+    "isActive": true,
+    "nodeId": "node_2",
+    "legalAreaSlug": "family-law"
+  },
+  {
+    "question": "Do you and your ex-partner agree on all major issues (parenting, support, property)?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, we agree on everything.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "If you both agree, you may be able to complete the process with minimal legal help. For married couples, this is an 'uncontested divorce'. For common-law, you need a 'Separation Agreement'.",
+          "nextSteps": [
+            "Draft a detailed Separation Agreement listing everything you agreed to.",
+            "Each person MUST get independent legal advice from their own lawyer before signing.",
+            "If married, use the Alberta Courts Divorce Kit to file the paperwork."
+          ]
+        }
+      },
+      {
+        "text": "No, we disagree on one or more things.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Disagreements on important issues require legal advice to ensure your rights are protected and you reach a fair outcome. A lawyer can help you negotiate or represent you in court.",
+          "nextSteps": [
+            "Gather all your financial documents (tax returns, bank statements).",
+            "Make a list of the issues you disagree on.",
+            "Book an initial consultation with a family lawyer."
+          ]
+        }
+      }
+    ],
+    "order": 3,
+    "isActive": true,
+    "nodeId": "node_3",
+    "legalAreaSlug": "family-law"
+  },
+  {
+    "question": "Are you trying to create a new parenting/support order, or change an existing one?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Create a new order.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Establishing legal rights and responsibilities for the first time is a critical step. Legal advice can ensure the order is fair, complete, and follows the law.",
+          "nextSteps": [
+            "Use the online Child Support Calculator to get an estimate.",
+            "Consider proposing mediation to the other parent to reach an agreement.",
+            "If you cannot agree, you will need to file an application in court."
+          ]
+        }
+      },
+      {
+        "text": "Change an existing order.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "To change a court order, you must prove there has been a 'material change in circumstances' since the order was made. A lawyer can tell you if your situation qualifies.",
+          "nextSteps": [
+            "Gather documents that prove the change (e.g., new job letter, pay stubs, proof of a move).",
+            "Book a consultation with a family lawyer to discuss your options."
+          ]
+        }
+      }
+    ],
+    "order": 4,
+    "isActive": true,
+    "nodeId": "node_4",
+    "legalAreaSlug": "family-law"
+  },
+  {
+    "question": "Are you or your child in immediate physical danger?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I am afraid for our safety right now.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "Your safety is the number one priority. You may need an Emergency Protection Order (EPO), which a judge can grant quickly to provide immediate protection.",
+          "nextSteps": [
+            "If you are in danger now, call 911.",
+            "Go to the nearest courthouse and ask the clerk about applying for an EPO.",
+            "Contact a local women's shelter for support and resources.",
+            "Contact a family lawyer who has experience with EPOs."
+          ]
+        }
+      },
+      {
+        "text": "No, but there is a history of conflict or threats.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Even if the danger isn't immediate, you can take legal steps to ensure safety, such as getting a Restraining Order or an order for exclusive possession of the family home.",
+          "nextSteps": [
+            "Write down a detailed history of all incidents.",
+            "Keep any threatening texts, emails, or voicemails as evidence.",
+            "Speak with a family lawyer to plan your next steps safely."
+          ]
+        }
+      }
+    ],
+    "order": 5,
+    "isActive": true,
+    "nodeId": "node_5",
+    "legalAreaSlug": "family-law"
+  },
+  {
+    "question": "What is your main housing issue about?",
+    "type": "question",
+    "options": [
+      {
+        "text": "I received an eviction notice",
+        "nextNodeId": "eviction_type"
+      },
+      {
+        "text": "My landlord won't return my security deposit",
+        "nextNodeId": "deposit_issue"
+      },
+      {
+        "text": "The rental unit needs repairs or is unsafe",
+        "nextNodeId": "repair_issue"
+      },
+      {
+        "text": "Something else (rent increase, privacy, breaking lease)",
+        "nextNodeId": "general_issue"
+      }
+    ],
+    "order": 1,
+    "isActive": true,
+    "nodeId": "node_1",
+    "legalAreaSlug": "housing-tenancy-law"
+  },
+  {
+    "question": "Why did the eviction notice say you are being evicted?",
+    "type": "question",
+    "options": [
+      {
+        "text": "For seriously damaging the property or threatening someone (24-hour notice)",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "A 24-hour eviction is for the most serious situations and requires immediate action. You have very little time to respond.",
+          "nextSteps": [
+            "Contact a lawyer or Legal Aid Alberta immediately.",
+            "Do not leave the property until you get legal advice.",
+            "Prepare any evidence you have (witnesses, messages)."
+          ]
+        }
+      },
+      {
+        "text": "For not paying rent or another breach (14-day notice)",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "You have a short, strict deadline to either fix the problem (e.g., pay the rent) or move out. If you disagree, you must file a dispute with the RTDRS before the deadline.",
+          "nextSteps": [
+            "Check the notice for errors and make sure the dates are correct.",
+            "If possible, pay the full rent owed immediately.",
+            "If you want to dispute it, apply to the RTDRS right away.",
+            "Consider a consultation with a lawyer to understand your chances."
+          ]
+        }
+      },
+      {
+        "text": "My landlord just wants me to move out (end of periodic tenancy)",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "If you have a month-to-month lease, a landlord can end the tenancy without cause, but they must give you proper written notice (usually 3 months).",
+          "nextSteps": [
+            "Check the date on the notice. It must give you three full rental months of notice.",
+            "If the notice period is too short, it is invalid. You can inform your landlord in writing.",
+            "Start looking for a new place to live."
+          ]
+        }
+      }
+    ],
+    "order": 2,
+    "isActive": true,
+    "nodeId": "node_2",
+    "legalAreaSlug": "housing-tenancy-law"
+  },
+  {
+    "question": "Did you complete a move-out inspection and get a statement of deductions from your landlord within 10 days of moving out?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, but I disagree with what my landlord charged me for.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "You can dispute the deductions at the RTDRS. Your move-in/move-out inspection reports are the most important evidence.",
+          "nextSteps": [
+            "Gather your evidence: copy of the lease, inspection reports, photos/videos.",
+            "Fill out the RTDRS application form and submit it with the $75 fee.",
+            "Serve the documents to your landlord as instructed by the RTDRS."
+          ]
+        }
+      },
+      {
+        "text": "No, my landlord didn't do an inspection with me or send a statement.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "If the landlord fails to do a proper inspection or provide a statement of account within 10 days, they may lose their right to claim any of the deposit. You can apply to the RTDRS for a full refund.",
+          "nextSteps": [
+            "Fill out the RTDRS application form for the full return of your deposit.",
+            "Submit the application and the $75 fee.",
+            "Explain in your application that the landlord did not follow the proper procedures."
+          ]
+        }
+      }
+    ],
+    "order": 3,
+    "isActive": true,
+    "nodeId": "node_3",
+    "legalAreaSlug": "housing-tenancy-law"
+  },
+  {
+    "question": "Have you given your landlord a formal WRITTEN notice about the repairs?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, but they haven't fixed the problem.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "If written notice doesn't work, your next step is to contact outside authorities. You cannot stop paying rent.",
+          "nextSteps": [
+            "If it's a health hazard (mould, pests, no heat), call Alberta Health Services Environmental Public Health.",
+            "For any repair issue, you can apply to the RTDRS.",
+            "Ask the RTDRS for an order to have the landlord do the repairs, or for compensation (rent reduction)."
+          ]
+        }
+      },
+      {
+        "text": "No, I only told them in person or on the phone.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "You need a paper trail. The first legal step is always to put your request in writing to create a formal record.",
+          "nextSteps": [
+            "Write a letter or email to your landlord.",
+            "Clearly list the specific repairs that are needed.",
+            "Keep a copy of the letter/email for your records.",
+            "Give the landlord a reasonable deadline to respond or complete the repairs."
+          ]
+        }
+      }
+    ],
+    "order": 4,
+    "isActive": true,
+    "nodeId": "node_4",
+    "legalAreaSlug": "housing-tenancy-law"
+  },
+  {
+    "question": "Does your issue involve a strict legal deadline?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, like an eviction notice or a time limit to file a claim.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Missing a deadline can mean losing your rights automatically. It's best to get advice to make sure you act correctly and on time.",
+          "nextSteps": [
+            "Find the exact deadline date.",
+            "Contact Legal Aid Alberta or a lawyer that specializes in tenancy law.",
+            "Gather all your documents related to the issue."
+          ]
+        }
+      },
+      {
+        "text": "No, it's an ongoing issue without a specific deadline.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "Many general issues can be resolved by understanding your rights and using the self-help resources available.",
+          "nextSteps": [
+            "Read the 'Information for Tenants' guide from Service Alberta.",
+            "If you want to file a claim, use the RTDRS forms.",
+            "For extra help, contact a non-profit tenant advisory service in your city."
+          ]
+        }
+      }
+    ],
+    "order": 5,
+    "isActive": true,
+    "nodeId": "node_5",
+    "legalAreaSlug": "housing-tenancy-law"
+  },
+  {
+    "question": "What is your main immigration goal right now?",
+    "type": "question",
+    "options": [
+      {
+        "text": "To visit, work, or study temporarily",
+        "nextNodeId": "2",
+        "outcome": null
+      },
+      {
+        "text": "To live in Canada permanently",
+        "nextNodeId": "3",
+        "outcome": null
+      },
+      {
+        "text": "My application was refused or I'm facing removal",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "Appeals and removal orders have very strict and short deadlines. You need to speak with a lawyer immediately to understand your rights and options before you run out of time.",
+          "nextSteps": [
+            "Do not leave Canada if you have a pending removal order without getting legal advice.",
+            "Gather all documents from IRCC, especially the refusal letter.",
+            "Contact an immigration lawyer for an urgent consultation."
+          ]
+        }
+      },
+      {
+        "text": "I am in Canada and fear returning to my home country",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "Making a refugee claim is a serious legal process. A lawyer can help you prepare your case and represent you at your hearing. Legal Aid may be available to cover the costs.",
+          "nextSteps": [
+            "Contact Legal Aid Alberta to see if you qualify for help.",
+            "Find a lawyer who specializes in refugee law.",
+            "Start writing down the reasons you fear returning to your country."
+          ]
+        }
+      }
+    ],
+    "order": 1,
+    "isActive": true,
+    "nodeId": "node_1",
+    "legalAreaSlug": "immigration-law"
+  },
+  {
+    "question": "Are you applying to work or to study?",
+    "type": "question",
+    "options": [
+      {
+        "text": "To work",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Work permits can be complex. You need to know if your employer needs an LMIA, if your job is exempt, or if you qualify for a special permit. A consultation can clarify the best path.",
+          "nextSteps": [
+            "Get a copy of your written job offer and employer's contact info.",
+            "Use the 'Come to Canada Tool' on the IRCC website for a preliminary check.",
+            "Book a consultation with an immigration lawyer or registered consultant."
+          ]
+        }
+      },
+      {
+        "text": "To study",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "Study permit applications are generally straightforward if you have an acceptance letter and proof of funds. You can likely complete this yourself using the IRCC website.",
+          "nextSteps": [
+            "Get your Letter of Acceptance from your school.",
+            "Gather proof of financial support (bank statements, etc.).",
+            "Apply online through your IRCC Secure Account."
+          ]
+        }
+      }
+    ],
+    "order": 2,
+    "isActive": true,
+    "nodeId": "node_2",
+    "legalAreaSlug": "immigration-law"
+  },
+  {
+    "question": "Do you have a skilled job offer from an Alberta employer?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I have a skilled job offer in Alberta.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "You may be eligible for the Alberta Advantage Immigration Program (AAIP). This is a strong option for permanent residence but has very specific requirements. A lawyer can assess your eligibility and help with the two-part (provincial then federal) application.",
+          "nextSteps": [
+            "Check the AAIP streams on the Alberta website to see if your job fits.",
+            "Gather documents like your job offer, language test results, and education assessment.",
+            "Book a consultation to confirm your eligibility and plan the application."
+          ]
+        }
+      },
+      {
+        "text": "No, I don't have a job offer.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Without a job offer, your best path is likely the federal Express Entry system. Your eligibility depends on a points score. A lawyer can help you calculate your score accurately and find ways to improve it.",
+          "nextSteps": [
+            "Take an approved language test (IELTS or CELPIP).",
+            "Get your foreign education assessed by an organization like WES.",
+            "Create an Express Entry profile on the IRCC website.",
+            "Consult a lawyer to review your profile and strategy."
+          ]
+        }
+      }
+    ],
+    "order": 3,
+    "isActive": true,
+    "nodeId": "node_3",
+    "legalAreaSlug": "immigration-law"
+  },
+  {
+    "question": "Is your claim for money or the return of property?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, it is.",
+        "nextNodeId": "2"
+      },
+      {
+        "text": "No (e.g., it's about divorce, a will, or a criminal charge).",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Small Claims Court only handles disputes over money or property. Other issues like family law, wills, or criminal cases are handled in different, specialized courts.",
+          "nextSteps": [
+            "Identify the correct area of law for your issue (e.g., family, criminal).",
+            "Find a lawyer specializing in that area.",
+            "Contact the Law Society of Alberta Referral Service if you need help finding a lawyer."
+          ]
+        }
+      }
+    ],
+    "order": 1,
+    "isActive": true,
+    "nodeId": "node_1",
+    "legalAreaSlug": "small-claims-court"
+  },
+  {
+    "question": "Is the total value of your claim $100,000 or less?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, it is $100,000 or less.",
+        "nextNodeId": "3"
+      },
+      {
+        "text": "No, it is for more than $100,000.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Claims over $100,000 must be filed in the Court of King's Bench, which has more complex rules. You can abandon the amount over $100,000 to stay in Small Claims, but you should get legal advice before doing so.",
+          "nextSteps": [
+            "Consult with a lawyer about suing in the Court of King's Bench.",
+            "Discuss the risks of giving up part of your claim to stay in Small Claims Court."
+          ]
+        }
+      }
+    ],
+    "order": 2,
+    "isActive": true,
+    "nodeId": "node_2",
+    "legalAreaSlug": "small-claims-court"
+  },
+  {
+    "question": "Did the main problem happen within the last two years?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, it was within the last two years.",
+        "nextNodeId": "4"
+      },
+      {
+        "text": "No, it was more than two years ago.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "Alberta has a strict two-year time limit (limitation period) to file most claims. If you have missed this deadline, you may have lost your right to sue. A lawyer can tell you if any rare exceptions apply.",
+          "nextSteps": [
+            "Immediately gather all documents, emails, and notes with dates.",
+            "Contact a lawyer urgently to discuss if you can still file a claim."
+          ]
+        }
+      },
+      {
+        "text": "I'm not sure when the 'clock' started.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "The two-year time limit starts from when you knew, or should have known, that you had a claim. This 'discoverability' rule can be complex. A lawyer can help you determine your exact deadline.",
+          "nextSteps": [
+            "Create a detailed timeline of all events and communications.",
+            "Book a consultation with a lawyer to review your timeline and advise on your limitation date."
+          ]
+        }
+      }
+    ],
+    "order": 3,
+    "isActive": true,
+    "nodeId": "node_3",
+    "legalAreaSlug": "small-claims-court"
+  },
+  {
+    "question": "Have you tried to resolve this directly with the other person or company?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I sent a demand letter but they won't pay.",
+        "nextNodeId": "5"
+      },
+      {
+        "text": "No, I haven't contacted them in writing yet.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "Before suing, you should always try to resolve the issue directly. A formal 'demand letter' shows the court you made a reasonable effort to settle and can sometimes solve the problem without needing to go to court.",
+          "nextSteps": [
+            "Write a professional demand letter that clearly states the problem, what you want, and a deadline to respond.",
+            "Send the letter in a way that gives you proof of delivery (e.g., registered mail or email with a read receipt).",
+            "Keep a copy of the letter for your records."
+          ]
+        }
+      }
+    ],
+    "order": 4,
+    "isActive": true,
+    "nodeId": "node_4",
+    "legalAreaSlug": "small-claims-court"
+  },
+  {
+    "question": "Do you have clear evidence to support your claim (e.g., contracts, invoices, emails, photos)?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I have good written evidence.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "With a strong case under $100,000 and clear evidence, you are in a good position to represent yourself in Small Claims Court. Carefully follow the court procedures and use the official forms.",
+          "nextSteps": [
+            "Organize all your evidence in chronological order.",
+            "Go to the 'Self-Help Resources' section to download the 'Civil Claim' form and the 'Filing a Civil Claim' guide.",
+            "Consider a one-time meeting with a lawyer to review your claim before you file it."
+          ]
+        }
+      },
+      {
+        "text": "No, my evidence is mostly verbal or is complicated.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Cases that rely on 'he said, she said' arguments or complex evidence can be hard to win on your own. Getting legal advice can help you structure your case and present your evidence effectively.",
+          "nextSteps": [
+            "Write down your memory of all verbal conversations, including dates and who was present.",
+            "Check if you are eligible for assistance from Legal Aid Alberta or a local community legal clinic.",
+            "Consider hiring a lawyer for 'unbundled services' (help with specific tasks like drafting documents or coaching)."
+          ]
+        }
+      }
+    ],
+    "order": 5,
+    "isActive": true,
+    "nodeId": "node_5",
+    "legalAreaSlug": "small-claims-court"
+  },
+  {
+    "question": "What is your main goal regarding wills and estates?",
+    "type": "question",
+    "options": [
+      {
+        "text": "I want to plan for my own future (e.g., make a will).",
+        "nextNodeId": "plan_future"
+      },
+      {
+        "text": "Someone has passed away and I need to handle their estate.",
+        "nextNodeId": "handle_estate"
+      }
+    ],
+    "order": 1,
+    "isActive": true,
+    "nodeId": "node_1",
+    "legalAreaSlug": "wills-and-estates"
+  },
+  {
+    "question": "How complex are your family and financial situations?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Fairly simple (e.g., married or single, clear beneficiaries, no business).",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "For simple situations, you can use government forms for Personal Directives and Powers of Attorney. You can also use a holograph (handwritten) will or a will kit, but a lawyer-drafted will is always safest to avoid errors.",
+          "nextSteps": [
+            "Review the Self-Help Resources for Personal Directives and Powers of Attorney.",
+            "Consider a will kit or an online will service for a very simple will.",
+            "Book a consultation with a lawyer for a professionally drafted will to ensure it's valid."
+          ]
+        }
+      },
+      {
+        "text": "Complex (e.g., blended family, business owner, want to exclude a relative).",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Complex situations require careful planning to ensure your wishes are legally enforceable and to minimize potential challenges to your will. A lawyer is essential to navigate these issues.",
+          "nextSteps": [
+            "Gather documents about your assets, debts, and family structure.",
+            "Make a list of your wishes for your beneficiaries.",
+            "Contact a lawyer specializing in wills and estates."
+          ]
+        }
+      }
+    ],
+    "order": 2,
+    "isActive": true,
+    "nodeId": "plan_future",
+    "legalAreaSlug": "wills-and-estates"
+  },
+  {
+    "question": "Did the person who passed away have a will?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I have the will and I am the Personal Representative (Executor).",
+        "nextNodeId": "executor_probate"
+      },
+      {
+        "text": "No, they did not have a will.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "Dying without a will (intestacy) makes the process much more complex. The law determines who can apply to administer the estate and who will inherit. Legal advice is critical to navigate this correctly.",
+          "nextSteps": [
+            "Do not distribute any of the deceased's property.",
+            "Secure personal documents like their ID and death certificate.",
+            "Contact a lawyer immediately to start the 'Grant of Administration' process."
+          ]
+        }
+      },
+      {
+        "text": "I don't know or I can't find a will.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "It's important to do a thorough search for a will before assuming there isn't one. A lawyer can help you with the search process and advise on what to do if no will can be found.",
+          "nextSteps": [
+            "Search the deceased's home, safe deposit box, and computer files.",
+            "Ask their lawyer, accountant, or close family members.",
+            "If no will is found, consult a lawyer to proceed as if there is no will (intestacy)."
+          ]
+        }
+      }
+    ],
+    "order": 3,
+    "isActive": true,
+    "nodeId": "handle_estate",
+    "legalAreaSlug": "wills-and-estates"
+  },
+  {
+    "question": "Do financial institutions (like banks) or the Land Titles Office require a 'Grant of Probate' to release the assets?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I've been told probate is required.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Applying for a Grant of Probate is a formal court process with specific forms and notice requirements. While you can do it yourself, it's technical and most people hire a lawyer to ensure it's done correctly and efficiently.",
+          "nextSteps": [
+            "Gather the original will, death certificate, and a list of all assets and debts.",
+            "Use the 'Checklist for Personal Representative' in the Self-Help section.",
+            "Contact a lawyer to prepare and file the probate application."
+          ]
+        }
+      },
+      {
+        "text": "No, the assets were all jointly owned or have named beneficiaries.",
+        "nextNodeId": null,
+        "outcome": {
+          "recommendation": "legal_aid",
+          "explanation": "If all assets pass outside the will (e.g., joint bank accounts, property held in joint tenancy, life insurance with a named beneficiary), probate may not be needed. However, it's wise to get a quick confirmation.",
+          "nextSteps": [
+            "Present the death certificate to financial institutions for jointly held assets.",
+            "Contact the insurance/pension company for assets with named beneficiaries.",
+            "Consider a free consultation with Legal Aid or a lawyer to confirm no further steps are needed."
+          ]
+        }
+      }
+    ],
+    "order": 4,
+    "isActive": true,
+    "nodeId": "executor_probate",
+    "legalAreaSlug": "wills-and-estates"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Contracts Can Be Verbal or Written",
+    "description": "An employment agreement sets out your job's terms. It can be a formal written document or a verbal agreement, but it can't provide less than Alberta's minimum legal standards.",
+    "importance": "critical",
+    "icon": "document-text-outline",
+    "expandedContent": "Even if you never signed anything, you have an employment contract. The terms might have been discussed verbally, written in an offer letter, or implied by how you've been working. A key rule is that no contract can take away your basic rights under the Employment Standards Code.",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "title": "Minimum Standards Are Law",
+    "description": "Alberta has laws for minimum wage, hours of work, overtime pay, vacation time and pay, and general holidays. Your employer must follow these rules.",
+    "importance": "critical",
+    "icon": "cash-outline",
+    "expandedContent": "As of 2025, the general minimum wage in Alberta is $15.00 per hour. Overtime is generally owed for hours worked over 8 in a day or 44 in a week. Most employees are entitled to at least 2 weeks of vacation after their first year and 3 weeks after five years.",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "title": "Termination Has Rules",
+    "description": "If you're fired without cause, your employer must give you written notice or pay instead of notice. You may be entitled to more than the minimum under 'common law'.",
+    "importance": "critical",
+    "icon": "walk-outline",
+    "expandedContent": "The Employment Standards Code sets the *minimum* notice period. However, courts often award a longer 'common law' notice period based on factors like your age, length of service, and type of job. Being fired 'for cause' (for serious misconduct) means you might not get notice, but it is very difficult for an employer to prove.",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "title": "Deadlines to Take Action Are Strict",
+    "description": "There are strict time limits, called limitation periods, to make a complaint or file a lawsuit. Missing a deadline can mean losing your rights forever.",
+    "importance": "critical",
+    "icon": "alarm-outline",
+    "expandedContent": "For example, an Employment Standards complaint usually must be filed within six months. A lawsuit for wrongful dismissal generally must be filed within two years of your termination date. Do not delay in seeking advice.",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "title": "You Have a Right to a Safe Workplace",
+    "description": "Under Occupational Health and Safety (OHS) law, your employer must protect you from hazards, including bullying and harassment. You have the right to refuse unsafe work.",
+    "importance": "important",
+    "icon": "shield-checkmark-outline",
+    "expandedContent": "If you believe work is unsafe, you can refuse to do it. You must report it to your supervisor, who must then investigate. Employers are also required to have policies and procedures to prevent workplace harassment and violence.",
+    "order": 5,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "title": "Protection from Discrimination",
+    "description": "The Alberta Human Rights Act protects you from being treated unfairly in your job based on your race, gender, age, disability, religion, or other protected grounds.",
+    "importance": "critical",
+    "icon": "people-outline",
+    "expandedContent": "Discrimination can happen in hiring, promotions, pay, or termination. If you believe you've been discriminated against, you can file a complaint with the Alberta Human Rights Commission.",
+    "order": 6,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "title": "Best Interests of the Child",
+    "description": "Every decision about parenting and guardianship must prioritize the child's safety, well-being, and development above all else.",
+    "importance": "critical",
+    "icon": "body-outline",
+    "expandedContent": "When judges make decisions about where a child will live or who makes decisions for them, they only look at what is best for that child. They consider things like the child's relationship with each parent, the child's needs, and any history of family violence. Parents are expected to focus on this principle when making their own parenting plans.",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "title": "Full Financial Disclosure",
+    "description": "You and your ex-partner are legally required to share complete and honest information about your finances.",
+    "importance": "critical",
+    "icon": "document-text-outline",
+    "expandedContent": "To divide property or calculate support, both people must provide documents like tax returns, pay stubs, and bank statements. Hiding assets or income is illegal and has serious consequences in court. This process ensures a fair outcome based on the true financial picture.",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  }
+]

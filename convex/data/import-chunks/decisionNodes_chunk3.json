@@ -1,0 +1,202 @@
+[
+  {
+    "question": "What is your main employment concern?",
+    "type": "question",
+    "options": [
+      {
+        "text": "My job has ended (I was fired, laid off, or I quit).",
+        "nextNodeId": "node_termination"
+      },
+      {
+        "text": "It's about my pay, hours, or vacation.",
+        "nextNodeId": "node_pay_hours"
+      },
+      {
+        "text": "It's about how I'm being treated or workplace safety.",
+        "nextNodeId": "node_treatment_safety"
+      },
+      {
+        "text": "I just need general information about taking a leave.",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "Alberta has several types of job-protected leaves (maternity, parental, illness, etc.). The government website has clear guides on who is eligible and how to take them.",
+          "nextSteps": [
+            "Review the Alberta government's website on Job-Protected Leaves.",
+            "Determine which leave applies to your situation.",
+            "Provide your employer with the required written notice."
+          ]
+        }
+      }
+    ],
+    "order": 1,
+    "isActive": true,
+    "nodeId": "node_1",
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "question": "Why did your job end?",
+    "type": "question",
+    "options": [
+      {
+        "text": "I was let go or laid off without being given a specific reason.",
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "You are likely entitled to termination pay, possibly much more than the legal minimum. There are strict deadlines to sue for wrongful dismissal, so you should speak with a lawyer immediately.",
+          "nextSteps": [
+            "Do not sign any termination papers or release forms without legal advice.",
+            "Gather your employment records (contract, pay stubs, ROE).",
+            "Contact an employment lawyer for a consultation."
+          ]
+        }
+      },
+      {
+        "text": "My employer made major negative changes and I felt forced to quit.",
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "This may be a 'constructive dismissal', which is treated like a firing. It is a very complex legal issue that requires immediate advice from an employment lawyer.",
+          "nextSteps": [
+            "Write down all the changes that occurred and when.",
+            "Gather any emails or documents related to the changes.",
+            "Contact an employment lawyer before you resign, if possible."
+          ]
+        }
+      },
+      {
+        "text": "I was fired for 'just cause' (doing something wrong).",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "The standard for an employer to prove 'just cause' is very high. It is reserved for only the most serious misconduct. A lawyer can tell you if your employer's reasons are likely strong enough to deny you termination pay.",
+          "nextSteps": [
+            "Gather all documents related to the incident and your termination.",
+            "Do not sign anything from your employer.",
+            "Book a consultation with an employment lawyer to review your case."
+          ]
+        }
+      }
+    ],
+    "order": 2,
+    "isActive": true,
+    "nodeId": "node_termination",
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "question": "What is the issue with your pay or hours?",
+    "type": "question",
+    "options": [
+      {
+        "text": "I'm not getting paid correctly (minimum wage, overtime, holiday pay).",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "These are minimum standards protected by law. You can use the government's Self-Help Kit to try and resolve it with your employer, and if that fails, file an Employment Standards complaint.",
+          "nextSteps": [
+            "Use the Employment Standards Self-Help Kit to write a demand letter to your employer.",
+            "If the issue is not resolved, file an Employment Standards Complaint online.",
+            "Keep copies of all your pay stubs and records of hours worked."
+          ]
+        }
+      },
+      {
+        "text": "I haven't received my vacation pay.",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "Employers must provide vacation time and vacation pay as required by law. If it's missing from your paycheque or final pay, this is a violation you can address through the Employment Standards complaint process.",
+          "nextSteps": [
+            "First, ask your employer for the pay in writing.",
+            "If that doesn't work, use the Self-Help Kit and then file a formal complaint.",
+            "Check your pay stubs to see how your vacation pay is calculated."
+          ]
+        }
+      }
+    ],
+    "order": 3,
+    "isActive": true,
+    "nodeId": "node_pay_hours",
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "question": "What kind of treatment or safety issue are you facing?",
+    "type": "question",
+    "options": [
+      {
+        "text": "My workplace is physically unsafe.",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "You have the right to refuse work that you believe is unsafe. You must report the unsafe condition to your employer, who must investigate. If they don't fix it, you can report it to Alberta OHS.",
+          "nextSteps": [
+            "Report the hazard to your supervisor immediately.",
+            "If the hazard is not fixed, exercise your right to refuse unsafe work.",
+            "Contact Alberta OHS to report the concern."
+          ]
+        }
+      },
+      {
+        "text": "I'm being bullied or harassed by a coworker or manager.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Employers have a legal duty under OHS law to prevent and address workplace harassment. You should report it internally first. A lawyer can advise you on how to navigate this process and what to do if your employer fails to act.",
+          "nextSteps": [
+            "Document every incident of bullying or harassment (date, time, what happened, witnesses).",
+            "Review your company's harassment policy and follow the reporting steps.",
+            "If your employer doesn't act, consult a lawyer or contact OHS."
+          ]
+        }
+      },
+      {
+        "text": "I'm being treated unfairly because of my race, gender, disability, etc.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "This is a human rights issue. It is illegal for an employer to discriminate against you on protected grounds. You can file a complaint with the Human Rights Commission, but speaking with a lawyer first can help you understand your options.",
+          "nextSteps": [
+            "Document all instances of discriminatory treatment.",
+            "Contact the Alberta Human Rights Commission for information.",
+            "Consider a consultation with a lawyer specializing in human rights."
+          ]
+        }
+      }
+    ],
+    "order": 4,
+    "isActive": true,
+    "nodeId": "node_treatment_safety",
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "question": "What is your main family law issue right now?",
+    "type": "question",
+    "options": [
+      {
+        "text": "I am dealing with a separation or divorce.",
+        "nextNodeId": "q2"
+      },
+      {
+        "text": "I need help with parenting or support for a child.",
+        "nextNodeId": "q4"
+      },
+      {
+        "text": "I am concerned about family violence.",
+        "nextNodeId": "q5"
+      }
+    ],
+    "order": 1,
+    "isActive": true,
+    "nodeId": "node_1",
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "question": "Are you and your ex-partner legally married?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, we are married.",
+        "nextNodeId": "q3"
+      },
+      {
+        "text": "No, we lived together (common-law).",
+        "nextNodeId": "q3"
+      }
+    ],
+    "order": 2,
+    "isActive": true,
+    "nodeId": "node_2",
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  }
+]

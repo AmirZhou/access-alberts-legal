@@ -1,0 +1,211 @@
+[
+  {
+    "question": "Do you and your ex-partner agree on all major issues (parenting, support, property)?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, we agree on everything.",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "If you both agree, you may be able to complete the process with minimal legal help. For married couples, this is an 'uncontested divorce'. For common-law, you need a 'Separation Agreement'.",
+          "nextSteps": [
+            "Draft a detailed Separation Agreement listing everything you agreed to.",
+            "Each person MUST get independent legal advice from their own lawyer before signing.",
+            "If married, use the Alberta Courts Divorce Kit to file the paperwork."
+          ]
+        }
+      },
+      {
+        "text": "No, we disagree on one or more things.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Disagreements on important issues require legal advice to ensure your rights are protected and you reach a fair outcome. A lawyer can help you negotiate or represent you in court.",
+          "nextSteps": [
+            "Gather all your financial documents (tax returns, bank statements).",
+            "Make a list of the issues you disagree on.",
+            "Book an initial consultation with a family lawyer."
+          ]
+        }
+      }
+    ],
+    "order": 3,
+    "isActive": true,
+    "nodeId": "node_3",
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "question": "Are you trying to create a new parenting/support order, or change an existing one?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Create a new order.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Establishing legal rights and responsibilities for the first time is a critical step. Legal advice can ensure the order is fair, complete, and follows the law.",
+          "nextSteps": [
+            "Use the online Child Support Calculator to get an estimate.",
+            "Consider proposing mediation to the other parent to reach an agreement.",
+            "If you cannot agree, you will need to file an application in court."
+          ]
+        }
+      },
+      {
+        "text": "Change an existing order.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "To change a court order, you must prove there has been a 'material change in circumstances' since the order was made. A lawyer can tell you if your situation qualifies.",
+          "nextSteps": [
+            "Gather documents that prove the change (e.g., new job letter, pay stubs, proof of a move).",
+            "Book a consultation with a family lawyer to discuss your options."
+          ]
+        }
+      }
+    ],
+    "order": 4,
+    "isActive": true,
+    "nodeId": "node_4",
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "question": "Are you or your child in immediate physical danger?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I am afraid for our safety right now.",
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "Your safety is the number one priority. You may need an Emergency Protection Order (EPO), which a judge can grant quickly to provide immediate protection.",
+          "nextSteps": [
+            "If you are in danger now, call 911.",
+            "Go to the nearest courthouse and ask the clerk about applying for an EPO.",
+            "Contact a local women's shelter for support and resources.",
+            "Contact a family lawyer who has experience with EPOs."
+          ]
+        }
+      },
+      {
+        "text": "No, but there is a history of conflict or threats.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Even if the danger isn't immediate, you can take legal steps to ensure safety, such as getting a Restraining Order or an order for exclusive possession of the family home.",
+          "nextSteps": [
+            "Write down a detailed history of all incidents.",
+            "Keep any threatening texts, emails, or voicemails as evidence.",
+            "Speak with a family lawyer to plan your next steps safely."
+          ]
+        }
+      }
+    ],
+    "order": 5,
+    "isActive": true,
+    "nodeId": "node_5",
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "question": "What is your main housing issue about?",
+    "type": "question",
+    "options": [
+      {
+        "text": "I received an eviction notice",
+        "nextNodeId": "eviction_type"
+      },
+      {
+        "text": "My landlord won't return my security deposit",
+        "nextNodeId": "deposit_issue"
+      },
+      {
+        "text": "The rental unit needs repairs or is unsafe",
+        "nextNodeId": "repair_issue"
+      },
+      {
+        "text": "Something else (rent increase, privacy, breaking lease)",
+        "nextNodeId": "general_issue"
+      }
+    ],
+    "order": 1,
+    "isActive": true,
+    "nodeId": "node_1",
+    "legalAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk"
+  },
+  {
+    "question": "Why did the eviction notice say you are being evicted?",
+    "type": "question",
+    "options": [
+      {
+        "text": "For seriously damaging the property or threatening someone (24-hour notice)",
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "A 24-hour eviction is for the most serious situations and requires immediate action. You have very little time to respond.",
+          "nextSteps": [
+            "Contact a lawyer or Legal Aid Alberta immediately.",
+            "Do not leave the property until you get legal advice.",
+            "Prepare any evidence you have (witnesses, messages)."
+          ]
+        }
+      },
+      {
+        "text": "For not paying rent or another breach (14-day notice)",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "You have a short, strict deadline to either fix the problem (e.g., pay the rent) or move out. If you disagree, you must file a dispute with the RTDRS before the deadline.",
+          "nextSteps": [
+            "Check the notice for errors and make sure the dates are correct.",
+            "If possible, pay the full rent owed immediately.",
+            "If you want to dispute it, apply to the RTDRS right away.",
+            "Consider a consultation with a lawyer to understand your chances."
+          ]
+        }
+      },
+      {
+        "text": "My landlord just wants me to move out (end of periodic tenancy)",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "If you have a month-to-month lease, a landlord can end the tenancy without cause, but they must give you proper written notice (usually 3 months).",
+          "nextSteps": [
+            "Check the date on the notice. It must give you three full rental months of notice.",
+            "If the notice period is too short, it is invalid. You can inform your landlord in writing.",
+            "Start looking for a new place to live."
+          ]
+        }
+      }
+    ],
+    "order": 2,
+    "isActive": true,
+    "nodeId": "node_2",
+    "legalAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk"
+  },
+  {
+    "question": "Did you complete a move-out inspection and get a statement of deductions from your landlord within 10 days of moving out?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, but I disagree with what my landlord charged me for.",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "You can dispute the deductions at the RTDRS. Your move-in/move-out inspection reports are the most important evidence.",
+          "nextSteps": [
+            "Gather your evidence: copy of the lease, inspection reports, photos/videos.",
+            "Fill out the RTDRS application form and submit it with the $75 fee.",
+            "Serve the documents to your landlord as instructed by the RTDRS."
+          ]
+        }
+      },
+      {
+        "text": "No, my landlord didn't do an inspection with me or send a statement.",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "If the landlord fails to do a proper inspection or provide a statement of account within 10 days, they may lose their right to claim any of the deposit. You can apply to the RTDRS for a full refund.",
+          "nextSteps": [
+            "Fill out the RTDRS application form for the full return of your deposit.",
+            "Submit the application and the $75 fee.",
+            "Explain in your application that the landlord did not follow the proper procedures."
+          ]
+        }
+      }
+    ],
+    "order": 3,
+    "isActive": true,
+    "nodeId": "node_3",
+    "legalAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Cancelling a Door-to-Door Sales Contract",
+    "description": "A salesperson came to your home and you signed a contract for a furnace. The next day, you regret the decision. In Alberta, you have a 10-day 'cooling-off' period to cancel such contracts without a penalty. You must give the seller a written cancellation notice.",
+    "complexity": "simple",
+    "urgency": "high",
+    "selfHelpPossible": true,
+    "estimatedCost": "Free",
+    "timeframe": "Within 10 days of receiving contract",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "Faulty Product or Poor Service",
+    "description": "You bought a new laptop that stopped working after a month, or you hired a painter who did a terrible job. Your first step is to contact the business with your receipt and explain the problem. If they don't offer a fair solution (repair, replacement, or refund), you can file a consumer complaint or go to Small Claims Court.",
+    "complexity": "moderate",
+    "urgency": "medium",
+    "selfHelpPossible": true,
+    "estimatedCost": "Free - $150 (court filing fee)",
+    "timeframe": "1-4 months",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "Online Purchase Not Delivered or As Described",
+    "description": "You ordered a jacket online, but it never arrived, or the one that did was a completely different colour and material. Under the Internet Sales Contract Regulation, you have rights. Contact the seller first. If that fails, you may be able to request a chargeback from your credit card company.",
+    "complexity": "simple",
+    "urgency": "medium",
+    "selfHelpPossible": true,
+    "estimatedCost": "Free",
+    "timeframe": "2-8 weeks",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "Disputing a Gym Membership",
+    "description": "You signed a one-year gym contract but need to cancel due to moving. Gym contracts are covered by consumer protection laws. You can cancel within 10 days for any reason. After that, you can only cancel for specific reasons outlined in your contract or the law, such as a permanent move or medical disability.",
+    "complexity": "moderate",
+    "urgency": "medium",
+    "selfHelpPossible": true,
+    "estimatedCost": "Free - potential cancellation fee",
+    "timeframe": "1-2 months",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "Problems with a Used Car Purchase",
+    "description": "You bought a used car from a dealership, and they didn't tell you it had been in a major accident. In Alberta, dealerships must provide a mechanical fitness assessment and a vehicle history report. If they mislead you, you can file a complaint with the Alberta Motor Vehicle Industry Council (AMVIC).",
+    "complexity": "complex",
+    "urgency": "high",
+    "selfHelpPossible": false,
+    "estimatedCost": "$500 - $3000+",
+    "timeframe": "3-9 months",
+    "order": 5,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "Dealing with Deceptive Marketing",
+    "description": "A store advertises a TV for $500, but when you get there, they claim they are sold out and try to sell you a more expensive model. This 'bait and switch' tactic is an unfair practice. You can report the business to Consumer Protection Alberta.",
+    "complexity": "simple",
+    "urgency": "low",
+    "selfHelpPossible": true,
+    "estimatedCost": "Free",
+    "timeframe": "Weeks to months for investigation",
+    "order": 6,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "Charged with Impaired Driving (DUI)",
+    "description": "You were pulled over by police and failed a breathalyzer test. You've been charged with driving over the legal limit and your license has been suspended.",
+    "complexity": "complex",
+    "urgency": "high",
+    "selfHelpPossible": false,
+    "estimatedCost": "$5,000-$15,000+",
+    "timeframe": "6-18 months",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  },
+  {
+    "title": "Charged with Simple Assault",
+    "description": "You got into a fight or physical argument and are now charged with assault. The police may have put a 'no contact' order in place.",
+    "complexity": "moderate",
+    "urgency": "high",
+    "selfHelpPossible": false,
+    "estimatedCost": "$2,500-$10,000+",
+    "timeframe": "4-12 months",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  },
+  {
+    "title": "Charged with Shoplifting (Theft Under $5000)",
+    "description": "You were caught taking something from a store without paying. You were given a document with a court date and told not to return to the store.",
+    "complexity": "moderate",
+    "urgency": "medium",
+    "selfHelpPossible": false,
+    "estimatedCost": "$1,500-$5,000",
+    "timeframe": "3-9 months",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  },
+  {
+    "title": "Charged with Domestic Assault",
+    "description": "Police were called for a dispute with your partner or family member. You've been charged and ordered not to have contact or return home.",
+    "complexity": "complex",
+    "urgency": "emergency",
+    "selfHelpPossible": false,
+    "estimatedCost": "$4,000-$15,000+",
+    "timeframe": "6-18 months",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  }
+]

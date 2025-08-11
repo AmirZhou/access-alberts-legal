@@ -1,0 +1,192 @@
+[
+  {
+    "question": "What is your consumer issue about?",
+    "type": "question",
+    "options": [
+      {
+        "text": "A product or service is faulty or not as promised.",
+        "nextNodeId": "faulty_product_node"
+      },
+      {
+        "text": "I want to cancel a contract I recently signed.",
+        "nextNodeId": "cancel_contract_node"
+      },
+      {
+        "text": "I feel I was misled or unfairly pressured into a purchase.",
+        "nextNodeId": "misled_sale_node"
+      },
+      {
+        "text": "I was charged for something I didn't agree to.",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "In Alberta, you generally don't have to pay for goods or services you didn't ask for (negative option billing). You should formally notify the business in writing that you are rejecting the offer.",
+          "nextSteps": [
+            "Do not use the product or service.",
+            "Write a letter or email to the business stating you did not agree to the purchase and are not paying.",
+            "If they continue to demand payment, consider filing a consumer complaint."
+          ]
+        }
+      }
+    ],
+    "order": 1,
+    "isActive": true,
+    "nodeId": "start_node",
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "question": "Have you already contacted the business to try and resolve the problem?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, and they refused to help or offered an unfair solution.",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "Since direct contact failed, your next step is to make a formal complaint. This creates an official record and may lead to mediation or investigation by the government.",
+          "nextSteps": [
+            "Gather all your documents: receipts, contracts, photos, and emails.",
+            "Use the 'File a Consumer Complaint Form' in our Self-Help Resources.",
+            "If your claim is for money under $50,000, you can also consider suing in Small Claims Court."
+          ]
+        }
+      },
+      {
+        "text": "No, I haven't contacted them yet.",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "The first step is always to contact the business directly. Most issues can be resolved this way without needing legal action. Give them a chance to make it right.",
+          "nextSteps": [
+            "Call or visit the business. Explain the problem calmly and clearly.",
+            "State what you want (a refund, repair, or replacement).",
+            "If they don't help, send a formal complaint letter or email to create a paper trail before taking further action."
+          ]
+        }
+      }
+    ],
+    "order": 2,
+    "isActive": true,
+    "nodeId": "faulty_product_node",
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "question": "Was the contract for a gym membership, a payday loan, or something you bought from a door-to-door salesperson, AND did you sign it less than 10 days ago?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, one of those applies.",
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "You likely have a legal right to cancel the contract under the 10-day 'cooling-off' period. You must act immediately as the deadline is strict.",
+          "nextSteps": [
+            "You must provide a written cancellation notice. An email or registered letter is best.",
+            "Check our Key Considerations for more on the 'Cooling-Off Period'.",
+            "The notice just needs to state you are cancelling the contract, your name, and the date.",
+            "No reason is needed."
+          ]
+        }
+      },
+      {
+        "text": "No, none of those apply.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Cancelling a standard contract is difficult unless the business agrees or they have breached the contract terms. You need to review the contract's cancellation clause and may need legal advice.",
+          "nextSteps": [
+            "Read your contract carefully, looking for any clauses about cancellation or termination.",
+            "If the business misled you or didn't deliver, you may have grounds to cancel.",
+            "Consult with a lawyer to understand your options, as improperly breaking a contract can have financial consequences."
+          ]
+        }
+      }
+    ],
+    "order": 3,
+    "isActive": true,
+    "nodeId": "cancel_contract_node",
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "question": "Do you believe the business made a false or misleading claim about the product, service, or price?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I believe they were dishonest.",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "Making false or misleading claims is an 'Unfair Practice' under the Consumer Protection Act. You have strong rights in this situation, which can include cancelling the contract and getting your money back.",
+          "nextSteps": [
+            "Document exactly what the false claim was and how it influenced your decision.",
+            "Contact the business, state that you believe an unfair practice occurred, and request a resolution.",
+            "If they don't cooperate, file a formal complaint with Consumer Protection Alberta immediately."
+          ]
+        }
+      },
+      {
+        "text": "No, they just used high-pressure tactics.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Putting a consumer under 'undue pressure' to enter a transaction is also an Unfair Practice. However, proving this can be more difficult than proving a false claim.",
+          "nextSteps": [
+            "Write down the details of the interaction while they are fresh in your mind.",
+            "If you have the right to cancel (e.g., within a 10-day cooling-off period), use it.",
+            "If not, filing a consumer complaint is a good step. A lawyer can advise on the strength of your claim."
+          ]
+        }
+      }
+    ],
+    "order": 4,
+    "isActive": true,
+    "nodeId": "misled_sale_node",
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "question": "Have you been charged with a crime, or are you currently under investigation by police?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I have been charged or am being investigated.",
+        "nextNodeId": "2"
+      },
+      {
+        "text": "No, I am a victim or witness to a crime.",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "This section is for people accused of crimes. As a victim or witness, your role is different. You may want to contact police or a support service.",
+          "nextSteps": [
+            "Contact your local police service to report the crime if you haven't already.",
+            "Search online for 'Alberta Victim Services' to find support and information.",
+            "The Crown prosecutor's office may contact you if you are needed as a witness."
+          ]
+        }
+      }
+    ],
+    "order": 1,
+    "isActive": true,
+    "nodeId": "node_1",
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  },
+  {
+    "question": "Are you currently under arrest or in police custody?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes",
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "This is an emergency. You need to exercise your rights immediately and get legal advice before you say or do anything else.",
+          "nextSteps": [
+            "Clearly state: 'I wish to remain silent.'",
+            "Clearly state: 'I want to speak with my lawyer.'",
+            "Do not answer questions or talk about the case with anyone until you speak to a lawyer.",
+            "If you don't have a lawyer, ask to call the free 24/7 duty counsel service from Legal Aid."
+          ]
+        }
+      },
+      {
+        "text": "No",
+        "nextNodeId": "3"
+      }
+    ],
+    "order": 2,
+    "isActive": true,
+    "nodeId": "node_2",
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  }
+]

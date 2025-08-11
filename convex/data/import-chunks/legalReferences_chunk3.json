@@ -1,0 +1,96 @@
+[
+  {
+    "title": "Employment Standards Regulation",
+    "type": "regulation",
+    "jurisdiction": "alberta",
+    "url": "https://www.qp.alberta.ca/documents/Regs/1997_014.pdf",
+    "summary": "This document provides specific details and rules that support the Employment Standards Code, including exemptions for certain jobs and industries.",
+    "relevantSections": [
+      "Part 1 (Exemptions)",
+      "Part 2 (Hours of Work and Pay)"
+    ],
+    "lastVerified": "2025-08-10",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "title": "Occupational Health and Safety Act (OHS)",
+    "type": "provincial_act",
+    "jurisdiction": "alberta",
+    "url": "https://www.qp.alberta.ca/documents/Acts/O02P2.pdf",
+    "summary": "This law outlines the responsibilities of employers and employees to ensure a healthy and safe workplace, including the right to refuse unsafe work and rules to prevent harassment.",
+    "relevantSections": [
+      "Part 1 (Obligations)",
+      "Part 2 (Dangerous Work)",
+      "Section 390 of OHS Code (Harassment)"
+    ],
+    "lastVerified": "2025-08-10",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "title": "Alberta Human Rights Act",
+    "type": "provincial_act",
+    "jurisdiction": "alberta",
+    "url": "https://www.qp.alberta.ca/documents/Acts/A25P5.pdf",
+    "summary": "This act protects Albertans from discrimination in areas like employment based on grounds such as race, religion, gender, age, and disability.",
+    "relevantSections": [
+      "Section 7 (Discrimination regarding employment practices)"
+    ],
+    "lastVerified": "2025-08-10",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "title": "Divorce Act",
+    "type": "federal_act",
+    "jurisdiction": "federal",
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/d-3.4/",
+    "summary": "This federal law applies to all married couples in Canada who are getting a divorce. It sets the rules for the divorce itself, as well as parenting, child support, and spousal support for divorcing couples.",
+    "relevantSections": [
+      "8 (Divorce)",
+      "15.1 (Child support)",
+      "15.2 (Spousal support)",
+      "16 (Parenting orders)"
+    ],
+    "lastVerified": "2025-08-10T00:00:00Z",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "title": "Family Law Act",
+    "type": "provincial_act",
+    "jurisdiction": "alberta",
+    "url": "https://www.alberta.ca/family-law-act-overview",
+    "summary": "This is Alberta's main law for family issues. It covers parenting, guardianship, and support for unmarried couples, and also applies to married couples who are separated but not yet divorced.",
+    "relevantSections": [
+      "Part 1 (Parentage)",
+      "Part 2 (Guardianship)",
+      "Part 3 (Parenting and Contact Orders)",
+      "Part 4 (Family Support)"
+    ],
+    "lastVerified": "2025-08-10T00:00:00Z",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "title": "Family Property Act",
+    "type": "provincial_act",
+    "jurisdiction": "alberta",
+    "url": "https://www.alberta.ca/family-property-act-overview",
+    "summary": "This Alberta law sets the rules for how property and debts are divided for both married couples and adult interdependent partners (common-law) when they separate.",
+    "relevantSections": [
+      "Part 1 (Matrimonial Property)",
+      "Part 2 (Property of Adult Interdependent Partners)"
+    ],
+    "lastVerified": "2025-08-10T00:00:00Z",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  }
+]

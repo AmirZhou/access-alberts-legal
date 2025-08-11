@@ -1,0 +1,93 @@
+[
+  {
+    "title": "Immigration and Refugee Protection Regulations (IRPR)",
+    "type": "regulation",
+    "jurisdiction": "federal",
+    "url": "https://laws-lois.justice.gc.ca/eng/regulations/sor-2002-227/",
+    "summary": "These are the detailed rules that support the IRPA. They explain the specific requirements for different types of applications.",
+    "relevantSections": [
+      "Part 5 (Work Permits)",
+      "Part 7 (Permanent Resident Card)",
+      "Part 9 (Express Entry)"
+    ],
+    "lastVerified": "2025-08-10",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd7e8p6cbf8039jn1n8nezkysx7nekh0"
+  },
+  {
+    "title": "Alberta Advantage Immigration Program Act",
+    "type": "provincial_act",
+    "jurisdiction": "alberta",
+    "url": "https://www.kings-printer.alberta.ca/1266.cfm?page=A24P5.cfm&leg_type=Acts&isbncln=9780779844079",
+    "summary": "This Alberta law creates the program that allows the province to nominate immigrants for permanent residence.",
+    "relevantSections": [
+      "Section 2 (Program Establishment)",
+      "Section 4 (Ministerial Authority)"
+    ],
+    "lastVerified": "2025-08-10",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd7e8p6cbf8039jn1n8nezkysx7nekh0"
+  },
+  {
+    "title": "Citizenship Act",
+    "type": "federal_act",
+    "jurisdiction": "federal",
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/c-29/",
+    "summary": "For permanent residents who want to become Canadian citizens, this law outlines the requirements, like residency and language skills.",
+    "relevantSections": [
+      "Section 5 (Grant of Citizenship)",
+      "Section 22 (Prohibitions)"
+    ],
+    "lastVerified": "2025-08-10",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd7e8p6cbf8039jn1n8nezkysx7nekh0"
+  },
+  {
+    "title": "Provincial Court Civil Procedure Regulation",
+    "type": "regulation",
+    "jurisdiction": "alberta",
+    "url": "https://www.canlii.org/en/ab/laws/regu/alta-reg-176-2018/latest/alta-reg-176-2018.html",
+    "summary": "This regulation contains the specific step-by-step rules you must follow when you sue someone in Small Claims Court, from filing your claim to trial.",
+    "relevantSections": [
+      "Part 1 - Commencement of Action",
+      "Part 4 - Pre-Trial Procedures",
+      "Part 5 - Trial and Judgment"
+    ],
+    "lastVerified": "2025-08-10",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd"
+  },
+  {
+    "title": "Court of Justice Act",
+    "type": "provincial_act",
+    "jurisdiction": "alberta",
+    "url": "https://www.canlii.org/en/ab/laws/stat/rsa-2000-c-c-29.5/latest/",
+    "summary": "This is the main law that creates the Alberta Court of Justice (which includes Small Claims Court) and gives it the power to hear civil cases up to $100,000.",
+    "relevantSections": [
+      "Part 4 - Civil Claims",
+      "Section 48 - Jurisdiction"
+    ],
+    "lastVerified": "2025-08-10",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd"
+  },
+  {
+    "title": "Limitations Act",
+    "type": "provincial_act",
+    "jurisdiction": "alberta",
+    "url": "https://www.canlii.org/en/ab/laws/stat/rsa-2000-c-l-12/latest/",
+    "summary": "This law sets the deadlines for filing a lawsuit. In most small claims cases, you have two years from when you knew (or should have known) you had a claim.",
+    "relevantSections": [
+      "Section 3"
+    ],
+    "lastVerified": "2025-08-10",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd"
+  }
+]

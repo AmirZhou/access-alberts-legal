@@ -1,0 +1,112 @@
+[
+  {
+    "title": "Termination of Employment & Pay Rules",
+    "type": "guide",
+    "description": "An official government page explaining the minimum notice and pay requirements when an employment relationship ends in Alberta.",
+    "externalUrl": "https://www.alberta.ca/termination-pay",
+    "prerequisites": [],
+    "difficulty": "intermediate",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "title": "OHS - Report an Unsafe Work Concern",
+    "type": "form",
+    "description": "Use this to contact Occupational Health and Safety (OHS) if you have a concern about workplace safety or harassment that your employer has not addressed.",
+    "downloadUrl": "https://www.alberta.ca/report-unsafe-work.aspx",
+    "prerequisites": [
+      "You should usually report the concern to your supervisor or employer first."
+    ],
+    "difficulty": "beginner",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "title": "Alberta Human Rights Commission Complaint Guide",
+    "type": "guide",
+    "description": "Information on how to make a human rights complaint if you believe you have been discriminated against at work.",
+    "externalUrl": "https://www.albertahumanrights.ab.ca/complaints/Pages/complaints.aspx",
+    "prerequisites": [
+      "Your complaint must be about discrimination based on a protected ground (e.g., race, gender, disability)."
+    ],
+    "difficulty": "intermediate",
+    "order": 5,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "title": "Alberta Courts Divorce Kit",
+    "type": "guide",
+    "description": "Official step-by-step instructions and forms for filing for an uncontested divorce in Alberta.",
+    "downloadUrl": "https://www.albertacourts.ca/qb/areas-of-law/family/divorce-procedures/divorce-forms-and-instructions",
+    "externalUrl": "",
+    "prerequisites": [
+      "Separated for at least one year",
+      "Both parties agree on all issues (if filing jointly)"
+    ],
+    "difficulty": "intermediate",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "title": "Federal Child Support Calculator",
+    "type": "calculator",
+    "description": "An online tool from the Government of Canada to estimate the base amount of monthly child support payments.",
+    "downloadUrl": "",
+    "externalUrl": "https://www.justice.gc.ca/eng/fl-df/child-enfant/2017/look-rech.aspx",
+    "prerequisites": [
+      "Know the other parent's gross annual income",
+      "Know the number of children",
+      "Know the province where the paying parent lives"
+    ],
+    "difficulty": "beginner",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "title": "Family Docket Court Forms (Calgary/Edmonton)",
+    "type": "form",
+    "description": "This is the collection of standard forms used to start a family law case or respond to one in Calgary and Edmonton.",
+    "downloadUrl": "https://www.albertacourts.ca/qb/areas-of-law/family/family-law-forms/family-docket-forms",
+    "externalUrl": "",
+    "prerequisites": [
+      "You have a family law issue that requires a court application"
+    ],
+    "difficulty": "advanced",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "title": "Request for Financial Information (Form FL-17)",
+    "type": "form",
+    "description": "The official court form used to formally request financial documents from the other person in your case.",
+    "downloadUrl": "https://www.albertacourts.ca/docs/default-source/qb/fl-17.pdf?sfvrsn=7532b281_16",
+    "externalUrl": "",
+    "prerequisites": [
+      "You have an active court file for support or property division."
+    ],
+    "difficulty": "intermediate",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "title": "Parenting After Separation Course",
+    "type": "guide",
+    "description": "A mandatory free online course for parents with children under 16 who are in a legal dispute over parenting issues.",
+    "downloadUrl": "",
+    "externalUrl": "https://www.alberta.ca/parenting-after-separation-course",
+    "prerequisites": [
+      "You have started a court action involving parenting."
+    ],
+    "difficulty": "beginner",
+    "order": 5,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  }
+]

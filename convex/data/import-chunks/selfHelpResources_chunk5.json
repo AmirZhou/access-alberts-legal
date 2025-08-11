@@ -1,0 +1,119 @@
+[
+  {
+    "title": "Filing a Civil Claim Guide",
+    "type": "guide",
+    "description": "An official step-by-step guide from the Alberta Courts on how to start and manage a small claims action from beginning to end.",
+    "downloadUrl": "https://albertacourts.ca/docs/default-source/cj/filing-a-civil-claim.pdf?sfvrsn=d2112e86_12",
+    "externalUrl": "https://albertacourts.ca/cj/civil",
+    "prerequisites": [],
+    "difficulty": "beginner",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd"
+  },
+  {
+    "title": "Civil Claim (Form 1)",
+    "type": "form",
+    "description": "This is the main form you fill out to start your lawsuit in Small Claims Court. It outlines who you are suing and why.",
+    "downloadUrl": "https://albertacourts.ca/docs/default-source/cj/form-1---civil-claim.pdf?sfvrsn=71708885_14",
+    "externalUrl": "https://albertacourts.ca/cj/civil/forms",
+    "prerequisites": [
+      "Know the full legal name and address of the person or company you are suing.",
+      "Have a clear, concise summary of your claim and the amount you are seeking."
+    ],
+    "difficulty": "beginner",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd"
+  },
+  {
+    "title": "Dispute Note (Form 2)",
+    "type": "form",
+    "description": "If you are being sued, this is the form you must file to state your defence and explain why you disagree with the claim.",
+    "downloadUrl": "https://albertacourts.ca/docs/default-source/cj/form-2---dispute-note.pdf?sfvrsn=c9718885_12",
+    "externalUrl": "https://albertacourts.ca/cj/civil/forms",
+    "prerequisites": [
+      "You must have been legally served with a Civil Claim form.",
+      "Prepare your reasons for disagreeing with all or part of the claim."
+    ],
+    "difficulty": "beginner",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd"
+  },
+  {
+    "title": "Serving Documents Guide",
+    "type": "guide",
+    "description": "Explains the strict rules for how you must legally deliver your court documents to the other party (known as 'service').",
+    "downloadUrl": "https://albertacourts.ca/docs/default-source/cj/serving-documents.pdf?sfvrsn=22032e86_10",
+    "externalUrl": "https://albertacourts.ca/cj/civil",
+    "prerequisites": [
+      "Have your court documents filed and stamped by the court clerk."
+    ],
+    "difficulty": "intermediate",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd"
+  },
+  {
+    "title": "Personal Directive Form",
+    "type": "form",
+    "description": "An official Government of Alberta form to appoint an agent to make personal and healthcare decisions for you.",
+    "downloadUrl": "https://open.alberta.ca/dataset/14995914-5231-482e-8395-634a412690f4/resource/7822c954-7227-4c72-b67f-27367c05b82a/download/opa-personal-directive-form-2023-11.pdf",
+    "externalUrl": "https://www.alberta.ca/personal-directive.aspx",
+    "prerequisites": [
+      "You must be at least 18 years old.",
+      "You must have chosen an agent you trust.",
+      "You will need a witness who is not your agent or the spouse/partner of you or your agent."
+    ],
+    "difficulty": "beginner",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  },
+  {
+    "title": "Enduring Power of Attorney Form",
+    "type": "form",
+    "description": "An official Government of Alberta form to appoint someone to make financial decisions for you.",
+    "downloadUrl": "https://open.alberta.ca/dataset/f17a6593-4c91-49e0-b6f1-a182f7c041a9/resource/96324037-d2e8-423c-a9df-64d84b256846/download/opa-enduring-power-of-attorney-form-2023-11.pdf",
+    "externalUrl": "https://www.alberta.ca/enduring-power-of-attorney.aspx",
+    "prerequisites": [
+      "You must be at least 18 years old.",
+      "You must choose an attorney you trust with your finances.",
+      "Must be signed in front of a witness."
+    ],
+    "difficulty": "beginner",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  },
+  {
+    "title": "Checklist for Personal Representative",
+    "type": "checklist",
+    "description": "A checklist from the Alberta Courts outlining the common duties and steps for a Personal Representative.",
+    "downloadUrl": "https://albertacourts.ca/docs/default-source/surrogate-forms-and-publications/w1-checklist-for-personal-representative.pdf?sfvrsn=a118e980_16",
+    "externalUrl": "https://albertacourts.ca/surrogate/forms-and-publications/wills-and-estates-publications",
+    "prerequisites": [
+      "You must have the original will.",
+      "You must have an original death certificate."
+    ],
+    "difficulty": "intermediate",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  },
+  {
+    "title": "Making a Will (CPLEA Guide)",
+    "type": "guide",
+    "description": "A detailed, plain-language booklet about making a will in Alberta, from the Centre for Public Legal Education Alberta.",
+    "downloadUrl": "https://www.cplea.ca/wp-content/uploads/MakingAWill.pdf",
+    "externalUrl": "https://www.cplea.ca/publications/making-a-will/",
+    "prerequisites": [
+      "Time to read and consider your options."
+    ],
+    "difficulty": "beginner",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  }
+]

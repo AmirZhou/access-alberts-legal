@@ -1,0 +1,97 @@
+[
+  {
+    "title": "Consumer Protection Act",
+    "type": "provincial_act",
+    "jurisdiction": "alberta",
+    "url": "https://kings-printer.alberta.ca/documents/acts/c26p3.pdf",
+    "summary": "This is the main law in Alberta that sets out the rights and responsibilities of consumers and businesses. It covers unfair practices, direct sales contracts, and more.",
+    "relevantSections": [
+      "Part 1: Unfair Practices",
+      "Part 2: Direct Sales Contracts",
+      "Part 3: Cost of Credit Disclosure"
+    ],
+    "lastVerified": "2025-08-10",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "Internet Sales Contract Regulation",
+    "type": "regulation",
+    "jurisdiction": "alberta",
+    "url": "https://kings-printer.alberta.ca/documents/Regs/2017_181.pdf",
+    "summary": "This regulation outlines specific rules for businesses that sell goods or services online. It includes what information sellers must provide before a purchase.",
+    "relevantSections": [
+      "Section 3: Information to be provided",
+      "Section 5: Cancellation"
+    ],
+    "lastVerified": "2025-08-10",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "Gift Card Regulation",
+    "type": "regulation",
+    "jurisdiction": "alberta",
+    "url": "https://kings-printer.alberta.ca/documents/Regs/2016_015.pdf",
+    "summary": "This rule bans most expiry dates and fees on gift cards sold in Alberta. It helps ensure you get the full value of the card.",
+    "relevantSections": [
+      "Section 2: Expiry dates",
+      "Section 3: Fees prohibited"
+    ],
+    "lastVerified": "2025-08-10",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "Cost of Credit Disclosure Regulation",
+    "type": "regulation",
+    "jurisdiction": "alberta",
+    "url": "https://kings-printer.alberta.ca/documents/Regs/2017_122.pdf",
+    "summary": "This regulation requires lenders to give you clear information about the total cost of borrowing money, including interest rates and fees.",
+    "relevantSections": [
+      "Part 2: Credit Agreements",
+      "Part 3: Leases"
+    ],
+    "lastVerified": "2025-08-10",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "Criminal Code of Canada",
+    "type": "federal_act",
+    "jurisdiction": "federal",
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/",
+    "summary": "This is the main law that lists all criminal offences and their punishments in Canada, from theft and assault to murder.",
+    "relevantSections": [
+      "Part I (General)",
+      "Part VIII (Offences Against the Person)",
+      "Part IX (Offences Against Property)"
+    ],
+    "lastVerified": "2025-08-01T00:00:00Z",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  },
+  {
+    "title": "Canadian Charter of Rights and Freedoms",
+    "type": "federal_act",
+    "jurisdiction": "federal",
+    "url": "https://laws-lois.justice.gc.ca/eng/const/page-12.html",
+    "summary": "This part of the Constitution protects your fundamental rights during a criminal investigation, such as the right to a lawyer and the right to a fair trial.",
+    "relevantSections": [
+      "7 (Life, Liberty, Security)",
+      "8 (Search and Seizure)",
+      "9 (Detention)",
+      "10 (Arrest)",
+      "11 (Legal Proceedings)"
+    ],
+    "lastVerified": "2025-08-01T00:00:00Z",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  }
+]

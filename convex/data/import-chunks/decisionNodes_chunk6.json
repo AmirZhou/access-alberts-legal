@@ -1,0 +1,175 @@
+[
+  {
+    "question": "Is the total value of your claim $100,000 or less?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, it is $100,000 or less.",
+        "nextNodeId": "3"
+      },
+      {
+        "text": "No, it is for more than $100,000.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Claims over $100,000 must be filed in the Court of King's Bench, which has more complex rules. You can abandon the amount over $100,000 to stay in Small Claims, but you should get legal advice before doing so.",
+          "nextSteps": [
+            "Consult with a lawyer about suing in the Court of King's Bench.",
+            "Discuss the risks of giving up part of your claim to stay in Small Claims Court."
+          ]
+        }
+      }
+    ],
+    "order": 2,
+    "isActive": true,
+    "nodeId": "node_2",
+    "legalAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd"
+  },
+  {
+    "question": "Did the main problem happen within the last two years?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, it was within the last two years.",
+        "nextNodeId": "4"
+      },
+      {
+        "text": "No, it was more than two years ago.",
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "Alberta has a strict two-year time limit (limitation period) to file most claims. If you have missed this deadline, you may have lost your right to sue. A lawyer can tell you if any rare exceptions apply.",
+          "nextSteps": [
+            "Immediately gather all documents, emails, and notes with dates.",
+            "Contact a lawyer urgently to discuss if you can still file a claim."
+          ]
+        }
+      },
+      {
+        "text": "I'm not sure when the 'clock' started.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "The two-year time limit starts from when you knew, or should have known, that you had a claim. This 'discoverability' rule can be complex. A lawyer can help you determine your exact deadline.",
+          "nextSteps": [
+            "Create a detailed timeline of all events and communications.",
+            "Book a consultation with a lawyer to review your timeline and advise on your limitation date."
+          ]
+        }
+      }
+    ],
+    "order": 3,
+    "isActive": true,
+    "nodeId": "node_3",
+    "legalAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd"
+  },
+  {
+    "question": "Have you tried to resolve this directly with the other person or company?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I sent a demand letter but they won't pay.",
+        "nextNodeId": "5"
+      },
+      {
+        "text": "No, I haven't contacted them in writing yet.",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "Before suing, you should always try to resolve the issue directly. A formal 'demand letter' shows the court you made a reasonable effort to settle and can sometimes solve the problem without needing to go to court.",
+          "nextSteps": [
+            "Write a professional demand letter that clearly states the problem, what you want, and a deadline to respond.",
+            "Send the letter in a way that gives you proof of delivery (e.g., registered mail or email with a read receipt).",
+            "Keep a copy of the letter for your records."
+          ]
+        }
+      }
+    ],
+    "order": 4,
+    "isActive": true,
+    "nodeId": "node_4",
+    "legalAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd"
+  },
+  {
+    "question": "Do you have clear evidence to support your claim (e.g., contracts, invoices, emails, photos)?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I have good written evidence.",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "With a strong case under $100,000 and clear evidence, you are in a good position to represent yourself in Small Claims Court. Carefully follow the court procedures and use the official forms.",
+          "nextSteps": [
+            "Organize all your evidence in chronological order.",
+            "Go to the 'Self-Help Resources' section to download the 'Civil Claim' form and the 'Filing a Civil Claim' guide.",
+            "Consider a one-time meeting with a lawyer to review your claim before you file it."
+          ]
+        }
+      },
+      {
+        "text": "No, my evidence is mostly verbal or is complicated.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Cases that rely on 'he said, she said' arguments or complex evidence can be hard to win on your own. Getting legal advice can help you structure your case and present your evidence effectively.",
+          "nextSteps": [
+            "Write down your memory of all verbal conversations, including dates and who was present.",
+            "Check if you are eligible for assistance from Legal Aid Alberta or a local community legal clinic.",
+            "Consider hiring a lawyer for 'unbundled services' (help with specific tasks like drafting documents or coaching)."
+          ]
+        }
+      }
+    ],
+    "order": 5,
+    "isActive": true,
+    "nodeId": "node_5",
+    "legalAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd"
+  },
+  {
+    "question": "What is your main goal regarding wills and estates?",
+    "type": "question",
+    "options": [
+      {
+        "text": "I want to plan for my own future (e.g., make a will).",
+        "nextNodeId": "plan_future"
+      },
+      {
+        "text": "Someone has passed away and I need to handle their estate.",
+        "nextNodeId": "handle_estate"
+      }
+    ],
+    "order": 1,
+    "isActive": true,
+    "nodeId": "node_1",
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  },
+  {
+    "question": "How complex are your family and financial situations?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Fairly simple (e.g., married or single, clear beneficiaries, no business).",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "For simple situations, you can use government forms for Personal Directives and Powers of Attorney. You can also use a holograph (handwritten) will or a will kit, but a lawyer-drafted will is always safest to avoid errors.",
+          "nextSteps": [
+            "Review the Self-Help Resources for Personal Directives and Powers of Attorney.",
+            "Consider a will kit or an online will service for a very simple will.",
+            "Book a consultation with a lawyer for a professionally drafted will to ensure it's valid."
+          ]
+        }
+      },
+      {
+        "text": "Complex (e.g., blended family, business owner, want to exclude a relative).",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Complex situations require careful planning to ensure your wishes are legally enforceable and to minimize potential challenges to your will. A lawyer is essential to navigate these issues.",
+          "nextSteps": [
+            "Gather documents about your assets, debts, and family structure.",
+            "Make a list of your wishes for your beneficiaries.",
+            "Contact a lawyer specializing in wills and estates."
+          ]
+        }
+      }
+    ],
+    "order": 2,
+    "isActive": true,
+    "nodeId": "plan_future",
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  }
+]

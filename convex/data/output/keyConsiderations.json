@@ -1,0 +1,482 @@
+[
+  {
+    "title": "10-Day 'Cooling-Off' Period",
+    "description": "For certain contracts signed away from a business's normal location (like door-to-door sales), you have 10 days to cancel for any reason.",
+    "importance": "critical",
+    "icon": "calendar-outline",
+    "expandedContent": "This right applies to direct sales contracts, gym memberships, payday loans, and some energy contracts. The business must provide you with a written contract that includes your cancellation rights. You don't need to give a reason for cancelling, but you must provide the cancellation notice in writing.",
+    "order": 1,
+    "isActive": true,
+    "legalAreaSlug": "consumer-protection"
+  },
+  {
+    "title": "Unfair Practices",
+    "description": "It's illegal for businesses to mislead you or use unfair tactics to convince you to buy something. This includes false advertising or high-pressure sales.",
+    "importance": "critical",
+    "icon": "alert-circle-outline",
+    "expandedContent": "Unfair practices can include a seller lying about a product's features, taking advantage of a disability, or charging a price that is much higher than the estimate they gave you without your agreement. If you've been a victim of an unfair practice, you may have the right to cancel the contract or take the business to court.",
+    "order": 2,
+    "isActive": true,
+    "legalAreaSlug": "consumer-protection"
+  },
+  {
+    "title": "Get It in Writing",
+    "description": "Always ask for a written contract for services, especially for anything costing over $100. This document is your proof of the agreement.",
+    "importance": "important",
+    "icon": "document-text-outline",
+    "expandedContent": "A written contract should clearly state the work to be done, the total cost, payment schedule, and start and end dates. Read the entire contract, including the fine print, before you sign. If you don't understand something, ask for an explanation or get advice before signing.",
+    "order": 3,
+    "isActive": true,
+    "legalAreaSlug": "consumer-protection"
+  },
+  {
+    "title": "Warranties and Guarantees",
+    "description": "Products you buy must be of acceptable quality and fit for their purpose. These are 'implied warranties' that exist even if not written down.",
+    "importance": "important",
+    "icon": "shield-checkmark-outline",
+    "expandedContent": "Besides implied warranties, businesses may offer 'express warranties' that promise a certain level of quality or performance for a specific time. Keep records of all warranties. If a product fails to meet these standards, you have a right to a repair, replacement, or refund.",
+    "order": 4,
+    "isActive": true,
+    "legalAreaSlug": "consumer-protection"
+  },
+  {
+    "title": "Negative Option Billing",
+    "description": "You do not have to pay for goods or services you did not ask for. This is called negative option billing and it is restricted in Alberta.",
+    "importance": "critical",
+    "icon": "card-outline",
+    "expandedContent": "If a business sends you something you didn't order and then demands payment, you are not legally obligated to pay for it. You can write to the business to state that you reject the offer and are not responsible for any loss or damage to the goods.",
+    "order": 5,
+    "isActive": true,
+    "legalAreaSlug": "consumer-protection"
+  },
+  {
+    "title": "Your Right to Remain Silent",
+    "description": "You do not have to answer police questions or give a statement. It is often best to politely say you wish to remain silent until you speak with a lawyer.",
+    "importance": "critical",
+    "icon": "hand-left-outline",
+    "expandedContent": "When you are arrested or detained, police must tell you that you have the right to remain silent. Anything you say can be used against you in court. This right is protected by the Canadian Charter of Rights and Freedoms. Politely state, 'I am exercising my right to remain silent.' and do not feel pressured to explain anything.",
+    "order": 1,
+    "isActive": true,
+    "legalAreaSlug": "criminal-law"
+  },
+  {
+    "title": "Your Right to a Lawyer",
+    "description": "You have the right to speak with a lawyer without delay. Police must stop questioning you until you have had a chance to do so.",
+    "importance": "critical",
+    "icon": "call-outline",
+    "expandedContent": "Upon arrest, tell the police: 'I want to speak to a lawyer.' They must provide you with privacy and a phone to call one. If you cannot afford a lawyer, you can call Legal Aid for free advice (Duty Counsel). Do not discuss your case with police until you have received legal advice.",
+    "order": 2,
+    "isActive": true,
+    "legalAreaSlug": "criminal-law"
+  },
+  {
+    "title": "Understanding Bail (Judicial Interim Release)",
+    "description": "Bail is when a court releases you from custody while your case is ongoing, usually with conditions you must follow.",
+    "importance": "critical",
+    "icon": "lock-open-outline",
+    "expandedContent": "The police or a judge will decide if you can be released. The Crown prosecutor may argue you should be kept in custody. Common bail conditions include not contacting certain people, living at a specific address, or not possessing weapons. Breaking any bail condition is a new criminal offence.",
+    "order": 3,
+    "isActive": true,
+    "legalAreaSlug": "criminal-law"
+  },
+  {
+    "title": "Getting Disclosure",
+    "description": "You have the right to see all the evidence the Crown prosecutor plans to use against you. This is called 'disclosure'.",
+    "importance": "important",
+    "icon": "folder-open-outline",
+    "expandedContent": "Disclosure includes police reports, witness statements, videos, and photos. Your lawyer will review this information carefully to understand the strength of the Crown's case and build your defence. You cannot properly defend yourself without it.",
+    "order": 4,
+    "isActive": true,
+    "legalAreaSlug": "criminal-law"
+  },
+  {
+    "title": "Do Not Miss Court Dates",
+    "description": "Missing a court date is a serious criminal offence called 'Failure to Appear'. A warrant may be issued for your arrest.",
+    "importance": "critical",
+    "icon": "calendar-outline",
+    "expandedContent": "Always know your next court date and location. If you are sick or have an emergency, you or your lawyer must inform the court. If you hire a lawyer, they can often attend many court dates for you.",
+    "order": 5,
+    "isActive": true,
+    "legalAreaSlug": "criminal-law"
+  },
+  {
+    "title": "There Are Alternatives to Bankruptcy",
+    "description": "Bankruptcy is a last resort. A consumer proposal or debt management plan can often resolve debt while letting you keep more assets.",
+    "importance": "critical",
+    "icon": "options-outline",
+    "expandedContent": "Before considering bankruptcy, explore all other options. A Licensed Insolvency Trustee (LIT) is legally required to explain all available solutions, including non-bankruptcy options like a consumer proposal, debt consolidation, or simply creating a better budget. A proposal is often a better choice if you have a steady income and want to keep assets that might be lost in bankruptcy.",
+    "order": 1,
+    "isActive": true,
+    "legalAreaSlug": "debt-and-bankruptcy-alberta"
+  },
+  {
+    "title": "It Seriously Impacts Your Credit",
+    "description": "Both bankruptcy and consumer proposals will significantly lower your credit score for several years, making it hard to get new loans.",
+    "importance": "critical",
+    "icon": "stats-chart-outline",
+    "expandedContent": "A first-time bankruptcy stays on your credit report for 6-7 years after you are discharged. A consumer proposal stays for 3 years after you complete all payments. During this time, getting credit for things like a mortgage, car loan, or even some rental applications will be very difficult.",
+    "order": 2,
+    "isActive": true,
+    "legalAreaSlug": "debt-and-bankruptcy-alberta"
+  },
+  {
+    "title": "Not All Debts Are Covered",
+    "description": "Certain debts, like child support, alimony, court fines, and most student loans, are not erased by bankruptcy.",
+    "importance": "critical",
+    "icon": "close-circle-outline",
+    "expandedContent": "Debts that survive bankruptcy include: secured debts (unless you give up the asset), child or spousal support payments, court fines or penalties, debts from fraud, and student loans if you left school less than 7 years ago. You will still be responsible for paying these.",
+    "order": 3,
+    "isActive": true,
+    "legalAreaSlug": "debt-and-bankruptcy-alberta"
+  },
+  {
+    "title": "You Must Use a Licensed Insolvency Trustee (LIT)",
+    "description": "Only a federally licensed trustee can administer a consumer proposal or bankruptcy. Their first consultation is usually free.",
+    "importance": "critical",
+    "icon": "person-circle-outline",
+    "expandedContent": "Beware of unregulated debt consultants who charge high fees to simply refer you to a trustee. You should deal directly with an LIT. They are officers of the court and have a duty to act honestly and ethically with both you and your creditors.",
+    "order": 4,
+    "isActive": true,
+    "legalAreaSlug": "debt-and-bankruptcy-alberta"
+  },
+  {
+    "title": "You May Lose Some Assets",
+    "description": "In a bankruptcy, you must surrender non-exempt assets to the trustee to be sold for your creditors. Alberta has laws to protect some essential property.",
+    "importance": "important",
+    "icon": "home-outline",
+    "expandedContent": "Alberta's laws exempt certain assets from seizure. This includes a certain amount of equity in your home, one vehicle (up to a certain value), clothing, household furnishings, and tools of your trade. An LIT can tell you exactly which of your assets are protected.",
+    "order": 5,
+    "isActive": true,
+    "legalAreaSlug": "debt-and-bankruptcy-alberta"
+  },
+  {
+    "title": "There Are Costs to Filing",
+    "description": "While you don't need cash up front, the cost of the process is paid from your contributions or the sale of your assets.",
+    "importance": "important",
+    "icon": "cash-outline",
+    "expandedContent": "The government sets the fees for the LIT. In bankruptcy, these fees, plus payments to your creditors, come from any non-exempt assets you have and/or required monthly 'surplus income' payments. In a consumer proposal, the trustee's fees are simply part of your single monthly payment.",
+    "order": 6,
+    "isActive": true,
+    "legalAreaSlug": "debt-and-bankruptcy-alberta"
+  },
+  {
+    "title": "Contracts Can Be Verbal or Written",
+    "description": "An employment agreement sets out your job's terms. It can be a formal written document or a verbal agreement, but it can't provide less than Alberta's minimum legal standards.",
+    "importance": "critical",
+    "icon": "document-text-outline",
+    "expandedContent": "Even if you never signed anything, you have an employment contract. The terms might have been discussed verbally, written in an offer letter, or implied by how you've been working. A key rule is that no contract can take away your basic rights under the Employment Standards Code.",
+    "order": 1,
+    "isActive": true,
+    "legalAreaSlug": "employment-law-ab"
+  },
+  {
+    "title": "Minimum Standards Are Law",
+    "description": "Alberta has laws for minimum wage, hours of work, overtime pay, vacation time and pay, and general holidays. Your employer must follow these rules.",
+    "importance": "critical",
+    "icon": "cash-outline",
+    "expandedContent": "As of 2025, the general minimum wage in Alberta is $15.00 per hour. Overtime is generally owed for hours worked over 8 in a day or 44 in a week. Most employees are entitled to at least 2 weeks of vacation after their first year and 3 weeks after five years.",
+    "order": 2,
+    "isActive": true,
+    "legalAreaSlug": "employment-law-ab"
+  },
+  {
+    "title": "Termination Has Rules",
+    "description": "If you're fired without cause, your employer must give you written notice or pay instead of notice. You may be entitled to more than the minimum under 'common law'.",
+    "importance": "critical",
+    "icon": "walk-outline",
+    "expandedContent": "The Employment Standards Code sets the *minimum* notice period. However, courts often award a longer 'common law' notice period based on factors like your age, length of service, and type of job. Being fired 'for cause' (for serious misconduct) means you might not get notice, but it is very difficult for an employer to prove.",
+    "order": 3,
+    "isActive": true,
+    "legalAreaSlug": "employment-law-ab"
+  },
+  {
+    "title": "Deadlines to Take Action Are Strict",
+    "description": "There are strict time limits, called limitation periods, to make a complaint or file a lawsuit. Missing a deadline can mean losing your rights forever.",
+    "importance": "critical",
+    "icon": "alarm-outline",
+    "expandedContent": "For example, an Employment Standards complaint usually must be filed within six months. A lawsuit for wrongful dismissal generally must be filed within two years of your termination date. Do not delay in seeking advice.",
+    "order": 4,
+    "isActive": true,
+    "legalAreaSlug": "employment-law-ab"
+  },
+  {
+    "title": "You Have a Right to a Safe Workplace",
+    "description": "Under Occupational Health and Safety (OHS) law, your employer must protect you from hazards, including bullying and harassment. You have the right to refuse unsafe work.",
+    "importance": "important",
+    "icon": "shield-checkmark-outline",
+    "expandedContent": "If you believe work is unsafe, you can refuse to do it. You must report it to your supervisor, who must then investigate. Employers are also required to have policies and procedures to prevent workplace harassment and violence.",
+    "order": 5,
+    "isActive": true,
+    "legalAreaSlug": "employment-law-ab"
+  },
+  {
+    "title": "Protection from Discrimination",
+    "description": "The Alberta Human Rights Act protects you from being treated unfairly in your job based on your race, gender, age, disability, religion, or other protected grounds.",
+    "importance": "critical",
+    "icon": "people-outline",
+    "expandedContent": "Discrimination can happen in hiring, promotions, pay, or termination. If you believe you've been discriminated against, you can file a complaint with the Alberta Human Rights Commission.",
+    "order": 6,
+    "isActive": true,
+    "legalAreaSlug": "employment-law-ab"
+  },
+  {
+    "title": "Best Interests of the Child",
+    "description": "Every decision about parenting and guardianship must prioritize the child's safety, well-being, and development above all else.",
+    "importance": "critical",
+    "icon": "body-outline",
+    "expandedContent": "When judges make decisions about where a child will live or who makes decisions for them, they only look at what is best for that child. They consider things like the child's relationship with each parent, the child's needs, and any history of family violence. Parents are expected to focus on this principle when making their own parenting plans.",
+    "order": 1,
+    "isActive": true,
+    "legalAreaSlug": "family-law"
+  },
+  {
+    "title": "Full Financial Disclosure",
+    "description": "You and your ex-partner are legally required to share complete and honest information about your finances.",
+    "importance": "critical",
+    "icon": "document-text-outline",
+    "expandedContent": "To divide property or calculate support, both people must provide documents like tax returns, pay stubs, and bank statements. Hiding assets or income is illegal and has serious consequences in court. This process ensures a fair outcome based on the true financial picture.",
+    "order": 2,
+    "isActive": true,
+    "legalAreaSlug": "family-law"
+  },
+  {
+    "title": "Separation Period for Divorce",
+    "description": "To get a divorce in Canada, you must prove your marriage has broken down, usually by living separate and apart for at least one year.",
+    "importance": "important",
+    "icon": "time-outline",
+    "expandedContent": "You can start the divorce paperwork before the one-year mark, but the judge will not grant the final divorce order until you have been separated for a full year. Separation means you are living as if you are no longer a couple, even if you are still in the same home.",
+    "order": 3,
+    "isActive": true,
+    "legalAreaSlug": "family-law"
+  },
+  {
+    "title": "Common-Law vs. Married Rights",
+    "description": "In Alberta, unmarried partners have similar property and support rights as married couples, but the rules are different.",
+    "importance": "important",
+    "icon": "people-outline",
+    "expandedContent": "Unmarried partners who qualify as 'Adult Interdependent Partners' can claim support and a share of property acquired during the relationship. However, the specific laws, like the Family Property Act, have different rules for how property is divided compared to married couples. It's important to understand which laws apply to your situation.",
+    "order": 4,
+    "isActive": true,
+    "legalAreaSlug": "family-law"
+  },
+  {
+    "title": "Out-of-Court Solutions",
+    "description": "Mediation, arbitration, and collaborative family law are often faster, cheaper, and less stressful than going to court.",
+    "importance": "helpful",
+    "icon": "chatbubbles-outline",
+    "expandedContent": "These methods allow you and your ex-partner to make your own decisions with the help of a neutral professional. This can help preserve a better co-parenting relationship and gives you more control over the outcome. Courts often encourage people to try these options before starting a legal battle.",
+    "order": 5,
+    "isActive": true,
+    "legalAreaSlug": "family-law"
+  },
+  {
+    "title": "The Lease Agreement is Crucial",
+    "description": "Always get a written lease. It's a legal contract that outlines all the rules, rent amount, and length of your tenancy, protecting both you and your landlord.",
+    "importance": "critical",
+    "icon": "document-text-outline",
+    "expandedContent": "A written lease, also called a residential tenancy agreement, is your most important document. It should include the names of the landlord and tenant, the address of the rental property, the amount of rent and when it's due, and what is included (like utilities or parking). It also states whether it's a fixed-term lease (with a specific end date) or a periodic lease (month-to-month). Without a written lease, it's much harder to prove what you agreed to.",
+    "order": 1,
+    "isActive": true,
+    "legalAreaSlug": "housing-tenancy-law"
+  },
+  {
+    "title": "Security Deposit Rules",
+    "description": "A landlord cannot ask for more than one month's rent as a security deposit and must pay you interest on it each year.",
+    "importance": "critical",
+    "icon": "shield-checkmark-outline",
+    "expandedContent": "The security deposit (also called a damage deposit) can't be more than one month's rent at the time you move in. The landlord must keep this money in a separate trust account and must pay you interest on it annually at the rate set by the government. Completing a signed move-in and move-out inspection report with your landlord is the best way to protect your deposit.",
+    "order": 2,
+    "isActive": true,
+    "legalAreaSlug": "housing-tenancy-law"
+  },
+  {
+    "title": "Repairs and Maintenance",
+    "description": "Your landlord must ensure the property is habitable and meets health and safety standards. Tenants must keep the property reasonably clean.",
+    "importance": "important",
+    "icon": "build-outline",
+    "expandedContent": "Landlords are responsible for major repairs to things like the furnace, plumbing, and electrical systems. They must also deal with things that make the home unsafe, like a leaky roof or a pest infestation. If something needs fixing, you must notify your landlord in writing. As a tenant, you are responsible for routine cleanliness and repairing any damage you or your guests cause.",
+    "order": 3,
+    "isActive": true,
+    "legalAreaSlug": "housing-tenancy-law"
+  },
+  {
+    "title": "Ending a Tenancy (Notice Periods)",
+    "description": "Both landlords and tenants must give proper written notice to end a tenancy. The amount of notice depends on the type of lease and the reason.",
+    "importance": "critical",
+    "icon": "exit-outline",
+    "expandedContent": "For a month-to-month tenancy, a tenant must give one full month's notice before the first day of the next rental period. A landlord must give three full months' notice. For serious problems, like not paying rent, a landlord can give a 14-day eviction notice. For extreme cases, like causing significant damage, a 24-hour notice is possible. Notice must always be in writing.",
+    "order": 4,
+    "isActive": true,
+    "legalAreaSlug": "housing-tenancy-law"
+  },
+  {
+    "title": "Dispute Resolution (RTDRS)",
+    "description": "Most landlord-tenant disputes in Alberta are handled by the Residential Tenancy Dispute Resolution Service (RTDRS), not the courts.",
+    "importance": "important",
+    "icon": "hammer-outline",
+    "expandedContent": "The RTDRS is designed to be a quicker, less expensive, and less formal way to resolve conflicts. You can apply to the RTDRS for issues like unpaid rent, return of a security deposit, or getting an order for the other party to comply with the law. Their decisions are legally binding.",
+    "order": 5,
+    "isActive": true,
+    "legalAreaSlug": "housing-tenancy-law"
+  },
+  {
+    "title": "Federal vs. Provincial Programs",
+    "description": "Most immigration is federal, but Alberta has its own program (AAIP) to nominate people with skills the province needs.",
+    "importance": "critical",
+    "icon": "business-outline",
+    "expandedContent": "Canada's federal government makes the final decision on who becomes a permanent resident. However, provinces can 'nominate' people they want to live there through a Provincial Nominee Program (PNP). Alberta's program is the AAIP. Getting a provincial nomination gives you a very strong advantage when applying for permanent residence with the federal government.",
+    "order": 1,
+    "isActive": true,
+    "legalAreaSlug": "immigration-law"
+  },
+  {
+    "title": "Deadlines are Strict",
+    "description": "Missing a deadline to apply, submit documents, or respond to a request can end your application.",
+    "importance": "critical",
+    "icon": "calendar-outline",
+    "expandedContent": "Immigration applications have many strict deadlines. This could be the date your current status expires, the deadline to accept an Invitation to Apply (ITA), or a date given by an officer to provide more information. Missing these dates usually means your application is refused with no exceptions. Always track your dates carefully.",
+    "order": 2,
+    "isActive": true,
+    "legalAreaSlug": "immigration-law"
+  },
+  {
+    "title": "Honesty is Crucial",
+    "description": "Providing false information (misrepresentation), even by accident, can get you banned from Canada for 5 years.",
+    "importance": "critical",
+    "icon": "shield-checkmark-outline",
+    "expandedContent": "You must be truthful in all your answers and documents. Hiding information or providing false documents is called misrepresentation. The penalty is severe: your application will be refused, and you could be banned from applying to come to Canada for five years. If you're unsure how to answer a question, it's better to explain your situation than to guess or hide information.",
+    "order": 3,
+    "isActive": true,
+    "legalAreaSlug": "immigration-law"
+  },
+  {
+    "title": "Know Your Status",
+    "description": "Understand if you are a temporary resident (visitor, student, worker) or a permanent resident, and the rules for each.",
+    "importance": "important",
+    "icon": "document-text-outline",
+    "expandedContent": "Temporary residents have a status that expires. You must either leave Canada or apply to extend your stay before it expires. This is called 'maintaining status'. Permanent residents can live and work anywhere in Canada and have most of the rights of citizens, but they must live in Canada for a certain amount of time to keep their PR status and cannot vote.",
+    "order": 4,
+    "isActive": true,
+    "legalAreaSlug": "immigration-law"
+  },
+  {
+    "title": "Keep Copies of Everything",
+    "description": "Always save digital and paper copies of every form you submit and every letter you receive.",
+    "importance": "helpful",
+    "icon": "copy-outline",
+    "expandedContent": "Having a complete record of your immigration file is very important. This includes application forms, supporting documents, emails or letters from the government, and proof of payment. If there are any issues or you need to refer back to something, you will have the proof you need.",
+    "order": 5,
+    "isActive": true,
+    "legalAreaSlug": "immigration-law"
+  },
+  {
+    "title": "Monetary Limit is $100,000",
+    "description": "You can only sue for up to $100,000. If your claim is for more, you must either reduce it to $100,000 or go to the more complex Court of King's Bench.",
+    "importance": "critical",
+    "icon": "cash-outline",
+    "expandedContent": "If your claim is for $110,000, you cannot sue for that amount in Small Claims Court. You have two choices: 1) Give up the extra $10,000 and sue for the maximum of $100,000. 2) Sue for the full amount in the Court of King's Bench, which is a much more expensive and complicated process where you will almost certainly need a lawyer.",
+    "order": 1,
+    "isActive": true,
+    "legalAreaSlug": "small-claims-court"
+  },
+  {
+    "title": "Two-Year Time Limit",
+    "description": "You generally have two years to file a claim from the date you discovered the problem. Missing this deadline usually means you lose your right to sue forever.",
+    "importance": "critical",
+    "icon": "calendar-outline",
+    "expandedContent": "This is called a 'limitation period'. The two-year clock starts running from the day you knew, or reasonably should have known, that you had a legal claim. There are very few exceptions to this rule, so it is critical to act promptly.",
+    "order": 2,
+    "isActive": true,
+    "legalAreaSlug": "small-claims-court"
+  },
+  {
+    "title": "Winning Isn't The End",
+    "description": "Winning your case doesn't guarantee you'll get paid. The court does not collect the money for you; you must take separate steps to enforce the judgment.",
+    "importance": "critical",
+    "icon": "shield-checkmark-outline",
+    "expandedContent": "If you win and the other party (the 'Debtor') refuses to pay, you must start a new process called enforcement. This can involve garnishing wages, seizing bank accounts, or registering a writ against their property. This process has its own set of forms, fees, and procedures.",
+    "order": 3,
+    "isActive": true,
+    "legalAreaSlug": "small-claims-court"
+  },
+  {
+    "title": "Self-Representation is Common",
+    "description": "The court is designed for people to represent themselves. However, legal advice can be very helpful, especially if your case is complicated.",
+    "importance": "important",
+    "icon": "people-outline",
+    "expandedContent": "You are not required to have a lawyer. The forms and procedures are simplified for public use. However, a lawyer can provide valuable help, such as reviewing your claim, preparing you for trial, or helping you negotiate a settlement.",
+    "order": 4,
+    "isActive": true,
+    "legalAreaSlug": "small-claims-court"
+  },
+  {
+    "title": "Mediation is Likely",
+    "description": "Before a trial, you may have to attend mediation or another dispute resolution meeting to try and settle the case. Many cases are resolved this way.",
+    "importance": "important",
+    "icon": "chatbubbles-outline",
+    "expandedContent": "The court system encourages settlement. You may be scheduled for a pre-trial conference or mediation where a judge or mediator will help you and the other party discuss the issues and try to reach an agreement. This is a mandatory step in many cases.",
+    "order": 5,
+    "isActive": true,
+    "legalAreaSlug": "small-claims-court"
+  },
+  {
+    "title": "Costs and Fees",
+    "description": "There are fees to file your claim and other documents. If you win, you may be able to recover some of your costs from the other party, but not always the full amount.",
+    "importance": "helpful",
+    "icon": "receipt-outline",
+    "expandedContent": "You must pay a fee to the court clerk to file your claim. There are other fees for filing additional documents or for serving them on the other party. While you can ask the judge to order the losing party to pay your costs, the amount awarded is based on a set tariff and may not cover all your expenses.",
+    "order": 6,
+    "isActive": true,
+    "legalAreaSlug": "small-claims-court"
+  },
+  {
+    "title": "Everyone Should Have a Will",
+    "description": "A will ensures your wishes are followed and makes things much easier for your family after you pass away.",
+    "importance": "critical",
+    "icon": "document-text-outline",
+    "expandedContent": "Without a will, Alberta's laws (the Wills and Succession Act) dictate who inherits your estate. This might not be what you wanted. A will allows you to choose your beneficiaries, name a guardian for your minor children, and select a Personal Representative you trust.",
+    "order": 1,
+    "isActive": true,
+    "legalAreaSlug": "wills-and-estates"
+  },
+  {
+    "title": "Plan for Incapacity",
+    "description": "A Personal Directive (for health) and an Enduring Power of Attorney (for finances) are crucial for when you can't make your own decisions.",
+    "importance": "critical",
+    "icon": "heart-outline",
+    "expandedContent": "An accident or illness can leave you unable to communicate your wishes. A Personal Directive lets you name an agent to make health and personal decisions. An Enduring Power of Attorney allows your chosen attorney to manage your finances. Without these, your family may need to go to court to get the authority to help you.",
+    "order": 2,
+    "isActive": true,
+    "legalAreaSlug": "wills-and-estates"
+  },
+  {
+    "title": "Choosing Your Personal Representative",
+    "description": "This person manages your entire estate. Choose someone who is trustworthy, organized, and willing to do the job.",
+    "importance": "important",
+    "icon": "person-circle-outline",
+    "expandedContent": "The Personal Representative (also called an Executor) is responsible for finding all your assets, paying your debts and taxes, and distributing the remaining property according to your will. It can be a big job, so it's important to ask the person first before naming them in your will.",
+    "order": 3,
+    "isActive": true,
+    "legalAreaSlug": "wills-and-estates"
+  },
+  {
+    "title": "Understanding Probate",
+    "description": "Probate is the court process that confirms your will is valid and gives your Personal Representative the authority to act.",
+    "importance": "important",
+    "icon": "hammer-outline",
+    "expandedContent": "Not all estates need to go through probate. However, if you own real estate in your name alone or have significant investments, financial institutions will likely require a 'Grant of Probate' from the court before they will release the assets to the Personal Representative.",
+    "order": 4,
+    "isActive": true,
+    "legalAreaSlug": "wills-and-estates"
+  },
+  {
+    "title": "Dying Without a Will (Intestacy)",
+    "description": "If you die without a will, the law decides who gets your property, which can lead to unintended consequences and family disputes.",
+    "importance": "critical",
+    "icon": "help-circle-outline",
+    "expandedContent": "The Wills and Succession Act has specific rules for how to divide an estate when there is no will. The rules depend on whether you have a spouse, children, or other living relatives. This process is often more expensive and time-consuming than administering an estate with a clear will.",
+    "order": 5,
+    "isActive": true,
+    "legalAreaSlug": "wills-and-estates"
+  }
+]

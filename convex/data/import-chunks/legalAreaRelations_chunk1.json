@@ -1,0 +1,32 @@
+[
+  {
+    "fromAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3",
+    "toAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd",
+    "relationType": "related"
+  },
+  {
+    "fromAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv",
+    "toAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1",
+    "relationType": "related"
+  },
+  {
+    "fromAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk",
+    "toAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd",
+    "relationType": "related"
+  },
+  {
+    "fromAreaId": "nd7e8p6cbf8039jn1n8nezkysx7nekh0",
+    "toAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv",
+    "relationType": "related"
+  },
+  {
+    "fromAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd",
+    "toAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3",
+    "relationType": "related"
+  },
+  {
+    "fromAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1",
+    "toAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv",
+    "relationType": "related"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Getting Disclosure",
+    "description": "You have the right to see all the evidence the Crown prosecutor plans to use against you. This is called 'disclosure'.",
+    "importance": "important",
+    "icon": "folder-open-outline",
+    "expandedContent": "Disclosure includes police reports, witness statements, videos, and photos. Your lawyer will review this information carefully to understand the strength of the Crown's case and build your defence. You cannot properly defend yourself without it.",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  },
+  {
+    "title": "Do Not Miss Court Dates",
+    "description": "Missing a court date is a serious criminal offence called 'Failure to Appear'. A warrant may be issued for your arrest.",
+    "importance": "critical",
+    "icon": "calendar-outline",
+    "expandedContent": "Always know your next court date and location. If you are sick or have an emergency, you or your lawyer must inform the court. If you hire a lawyer, they can often attend many court dates for you.",
+    "order": 5,
+    "isActive": true,
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  },
+  {
+    "title": "There Are Alternatives to Bankruptcy",
+    "description": "Bankruptcy is a last resort. A consumer proposal or debt management plan can often resolve debt while letting you keep more assets.",
+    "importance": "critical",
+    "icon": "options-outline",
+    "expandedContent": "Before considering bankruptcy, explore all other options. A Licensed Insolvency Trustee (LIT) is legally required to explain all available solutions, including non-bankruptcy options like a consumer proposal, debt consolidation, or simply creating a better budget. A proposal is often a better choice if you have a steady income and want to keep assets that might be lost in bankruptcy.",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd75kp4vq9jg4tzdddvfyrxby17nfgms"
+  },
+  {
+    "title": "It Seriously Impacts Your Credit",
+    "description": "Both bankruptcy and consumer proposals will significantly lower your credit score for several years, making it hard to get new loans.",
+    "importance": "critical",
+    "icon": "stats-chart-outline",
+    "expandedContent": "A first-time bankruptcy stays on your credit report for 6-7 years after you are discharged. A consumer proposal stays for 3 years after you complete all payments. During this time, getting credit for things like a mortgage, car loan, or even some rental applications will be very difficult.",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd75kp4vq9jg4tzdddvfyrxby17nfgms"
+  },
+  {
+    "title": "Not All Debts Are Covered",
+    "description": "Certain debts, like child support, alimony, court fines, and most student loans, are not erased by bankruptcy.",
+    "importance": "critical",
+    "icon": "close-circle-outline",
+    "expandedContent": "Debts that survive bankruptcy include: secured debts (unless you give up the asset), child or spousal support payments, court fines or penalties, debts from fraud, and student loans if you left school less than 7 years ago. You will still be responsible for paying these.",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd75kp4vq9jg4tzdddvfyrxby17nfgms"
+  },
+  {
+    "title": "You Must Use a Licensed Insolvency Trustee (LIT)",
+    "description": "Only a federally licensed trustee can administer a consumer proposal or bankruptcy. Their first consultation is usually free.",
+    "importance": "critical",
+    "icon": "person-circle-outline",
+    "expandedContent": "Beware of unregulated debt consultants who charge high fees to simply refer you to a trustee. You should deal directly with an LIT. They are officers of the court and have a duty to act honestly and ethically with both you and your creditors.",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd75kp4vq9jg4tzdddvfyrxby17nfgms"
+  },
+  {
+    "title": "You May Lose Some Assets",
+    "description": "In a bankruptcy, you must surrender non-exempt assets to the trustee to be sold for your creditors. Alberta has laws to protect some essential property.",
+    "importance": "important",
+    "icon": "home-outline",
+    "expandedContent": "Alberta's laws exempt certain assets from seizure. This includes a certain amount of equity in your home, one vehicle (up to a certain value), clothing, household furnishings, and tools of your trade. An LIT can tell you exactly which of your assets are protected.",
+    "order": 5,
+    "isActive": true,
+    "legalAreaId": "nd75kp4vq9jg4tzdddvfyrxby17nfgms"
+  },
+  {
+    "title": "There Are Costs to Filing",
+    "description": "While you don't need cash up front, the cost of the process is paid from your contributions or the sale of your assets.",
+    "importance": "important",
+    "icon": "cash-outline",
+    "expandedContent": "The government sets the fees for the LIT. In bankruptcy, these fees, plus payments to your creditors, come from any non-exempt assets you have and/or required monthly 'surplus income' payments. In a consumer proposal, the trustee's fees are simply part of your single monthly payment.",
+    "order": 6,
+    "isActive": true,
+    "legalAreaId": "nd75kp4vq9jg4tzdddvfyrxby17nfgms"
+  }
+]

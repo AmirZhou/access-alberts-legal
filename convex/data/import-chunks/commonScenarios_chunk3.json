@@ -1,0 +1,122 @@
+[
+  {
+    "title": "I'm not being paid for overtime.",
+    "description": "In Alberta, most employees must be paid 1.5 times their regular wage for any hours worked over 8 hours in a day or 44 hours in a week, whichever is greater. If your employer isn't paying this, you can file a complaint with Alberta Employment Standards.",
+    "complexity": "simple",
+    "urgency": "medium",
+    "selfHelpPossible": true,
+    "estimatedCost": "Free (if using ES complaint process)",
+    "timeframe": "2 - 6 months",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "title": "I'm being bullied at work.",
+    "description": "Workplace bullying and harassment are considered workplace hazards under Alberta's OHS laws. Your employer has a legal duty to investigate and address harassment. You should report the issue according to your company's policy. If the company does not act, you can contact OHS.",
+    "complexity": "moderate",
+    "urgency": "high",
+    "selfHelpPossible": true,
+    "estimatedCost": "Free (OHS) to $2,000+ (Lawyer)",
+    "timeframe": "Varies widely",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "title": "I'm pregnant and need to take leave.",
+    "description": "Eligible employees in Alberta are entitled to 16 weeks of unpaid maternity leave for birth mothers and 62 weeks of unpaid parental leave for birth or adoptive parents. Your job is protected, meaning you must be given your same or an equivalent job back when you return.",
+    "complexity": "simple",
+    "urgency": "low",
+    "selfHelpPossible": true,
+    "estimatedCost": "Free",
+    "timeframe": "N/A",
+    "order": 5,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "title": "I'm an 'independent contractor', but I feel like an employee.",
+    "description": "Sometimes employers misclassify employees as contractors to avoid paying benefits, vacation pay, and termination pay. The law looks at the reality of the relationship (like who controls the work and who owns the tools), not just the label. If you are found to be an employee, you could be owed significant back pay and other entitlements.",
+    "complexity": "complex",
+    "urgency": "medium",
+    "selfHelpPossible": false,
+    "estimatedCost": "$3,000 - $10,000+",
+    "timeframe": "6 - 18 months",
+    "order": 6,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "title": "My employer put me on a temporary layoff.",
+    "description": "In Alberta, a temporary layoff can last up to 90 days in a 120-day period. If it lasts longer without your written agreement, it may be considered a permanent termination, and you would be owed termination pay.",
+    "complexity": "moderate",
+    "urgency": "medium",
+    "selfHelpPossible": false,
+    "estimatedCost": "$1,000 - $5,000",
+    "timeframe": "2 - 9 months",
+    "order": 7,
+    "isActive": true,
+    "legalAreaId": "nd70vp5tbzc0hpd5z4gwbmr1457nfksj"
+  },
+  {
+    "title": "Uncontested Divorce (No Kids)",
+    "description": "You and your spouse have been separated for a year and agree on how to divide property. You have no children together. You just need to file the official paperwork to be legally divorced.",
+    "complexity": "simple",
+    "urgency": "low",
+    "selfHelpPossible": true,
+    "estimatedCost": "$500 - $1,500",
+    "timeframe": "3-6 months",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "title": "Separation with a Parenting Dispute",
+    "description": "You and the other parent cannot agree on where the children should live or how to make major decisions for them (like schooling or healthcare). This is a 'contested' issue.",
+    "complexity": "complex",
+    "urgency": "high",
+    "selfHelpPossible": false,
+    "estimatedCost": "$5,000 - $25,000+",
+    "timeframe": "6-18 months",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "title": "Establishing Child Support",
+    "description": "You are the primary parent of your child and need to get regular child support payments from the other parent. You know their income and where they work.",
+    "complexity": "moderate",
+    "urgency": "medium",
+    "selfHelpPossible": true,
+    "estimatedCost": "$0 - $3,000",
+    "timeframe": "2-6 months",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "title": "Common-Law Separation with Property",
+    "description": "You lived with your partner for several years but were not married. You have separated and need to divide shared assets like a house, vehicles, and savings.",
+    "complexity": "complex",
+    "urgency": "medium",
+    "selfHelpPossible": false,
+    "estimatedCost": "$4,000 - $20,000+",
+    "timeframe": "4-12 months",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "title": "Creating a Separation Agreement",
+    "description": "You and your ex-partner have mostly agreed on how to handle parenting, support, and property. You want to create a legally binding document to finalize everything without going to court.",
+    "complexity": "moderate",
+    "urgency": "medium",
+    "selfHelpPossible": false,
+    "estimatedCost": "$1,500 - $5,000 per person",
+    "timeframe": "1-3 months",
+    "order": 5,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  }
+]

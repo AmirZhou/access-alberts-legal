@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Federal vs. Provincial Programs",
+    "description": "Most immigration is federal, but Alberta has its own program (AAIP) to nominate people with skills the province needs.",
+    "importance": "critical",
+    "icon": "business-outline",
+    "expandedContent": "Canada's federal government makes the final decision on who becomes a permanent resident. However, provinces can 'nominate' people they want to live there through a Provincial Nominee Program (PNP). Alberta's program is the AAIP. Getting a provincial nomination gives you a very strong advantage when applying for permanent residence with the federal government.",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd7e8p6cbf8039jn1n8nezkysx7nekh0"
+  },
+  {
+    "title": "Deadlines are Strict",
+    "description": "Missing a deadline to apply, submit documents, or respond to a request can end your application.",
+    "importance": "critical",
+    "icon": "calendar-outline",
+    "expandedContent": "Immigration applications have many strict deadlines. This could be the date your current status expires, the deadline to accept an Invitation to Apply (ITA), or a date given by an officer to provide more information. Missing these dates usually means your application is refused with no exceptions. Always track your dates carefully.",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd7e8p6cbf8039jn1n8nezkysx7nekh0"
+  },
+  {
+    "title": "Honesty is Crucial",
+    "description": "Providing false information (misrepresentation), even by accident, can get you banned from Canada for 5 years.",
+    "importance": "critical",
+    "icon": "shield-checkmark-outline",
+    "expandedContent": "You must be truthful in all your answers and documents. Hiding information or providing false documents is called misrepresentation. The penalty is severe: your application will be refused, and you could be banned from applying to come to Canada for five years. If you're unsure how to answer a question, it's better to explain your situation than to guess or hide information.",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd7e8p6cbf8039jn1n8nezkysx7nekh0"
+  },
+  {
+    "title": "Know Your Status",
+    "description": "Understand if you are a temporary resident (visitor, student, worker) or a permanent resident, and the rules for each.",
+    "importance": "important",
+    "icon": "document-text-outline",
+    "expandedContent": "Temporary residents have a status that expires. You must either leave Canada or apply to extend your stay before it expires. This is called 'maintaining status'. Permanent residents can live and work anywhere in Canada and have most of the rights of citizens, but they must live in Canada for a certain amount of time to keep their PR status and cannot vote.",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd7e8p6cbf8039jn1n8nezkysx7nekh0"
+  },
+  {
+    "title": "Keep Copies of Everything",
+    "description": "Always save digital and paper copies of every form you submit and every letter you receive.",
+    "importance": "helpful",
+    "icon": "copy-outline",
+    "expandedContent": "Having a complete record of your immigration file is very important. This includes application forms, supporting documents, emails or letters from the government, and proof of payment. If there are any issues or you need to refer back to something, you will have the proof you need.",
+    "order": 5,
+    "isActive": true,
+    "legalAreaId": "nd7e8p6cbf8039jn1n8nezkysx7nekh0"
+  },
+  {
+    "title": "Monetary Limit is $100,000",
+    "description": "You can only sue for up to $100,000. If your claim is for more, you must either reduce it to $100,000 or go to the more complex Court of King's Bench.",
+    "importance": "critical",
+    "icon": "cash-outline",
+    "expandedContent": "If your claim is for $110,000, you cannot sue for that amount in Small Claims Court. You have two choices: 1) Give up the extra $10,000 and sue for the maximum of $100,000. 2) Sue for the full amount in the Court of King's Bench, which is a much more expensive and complicated process where you will almost certainly need a lawyer.",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd"
+  },
+  {
+    "title": "Two-Year Time Limit",
+    "description": "You generally have two years to file a claim from the date you discovered the problem. Missing this deadline usually means you lose your right to sue forever.",
+    "importance": "critical",
+    "icon": "calendar-outline",
+    "expandedContent": "This is called a 'limitation period'. The two-year clock starts running from the day you knew, or reasonably should have known, that you had a legal claim. There are very few exceptions to this rule, so it is critical to act promptly.",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd"
+  },
+  {
+    "title": "Winning Isn't The End",
+    "description": "Winning your case doesn't guarantee you'll get paid. The court does not collect the money for you; you must take separate steps to enforce the judgment.",
+    "importance": "critical",
+    "icon": "shield-checkmark-outline",
+    "expandedContent": "If you win and the other party (the 'Debtor') refuses to pay, you must start a new process called enforcement. This can involve garnishing wages, seizing bank accounts, or registering a writ against their property. This process has its own set of forms, fees, and procedures.",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd"
+  }
+]

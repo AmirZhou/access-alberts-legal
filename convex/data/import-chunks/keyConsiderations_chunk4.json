@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Separation Period for Divorce",
+    "description": "To get a divorce in Canada, you must prove your marriage has broken down, usually by living separate and apart for at least one year.",
+    "importance": "important",
+    "icon": "time-outline",
+    "expandedContent": "You can start the divorce paperwork before the one-year mark, but the judge will not grant the final divorce order until you have been separated for a full year. Separation means you are living as if you are no longer a couple, even if you are still in the same home.",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "title": "Common-Law vs. Married Rights",
+    "description": "In Alberta, unmarried partners have similar property and support rights as married couples, but the rules are different.",
+    "importance": "important",
+    "icon": "people-outline",
+    "expandedContent": "Unmarried partners who qualify as 'Adult Interdependent Partners' can claim support and a share of property acquired during the relationship. However, the specific laws, like the Family Property Act, have different rules for how property is divided compared to married couples. It's important to understand which laws apply to your situation.",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "title": "Out-of-Court Solutions",
+    "description": "Mediation, arbitration, and collaborative family law are often faster, cheaper, and less stressful than going to court.",
+    "importance": "helpful",
+    "icon": "chatbubbles-outline",
+    "expandedContent": "These methods allow you and your ex-partner to make your own decisions with the help of a neutral professional. This can help preserve a better co-parenting relationship and gives you more control over the outcome. Courts often encourage people to try these options before starting a legal battle.",
+    "order": 5,
+    "isActive": true,
+    "legalAreaId": "nd7frdb72x80t30nmwjcde8pyd7ne7zv"
+  },
+  {
+    "title": "The Lease Agreement is Crucial",
+    "description": "Always get a written lease. It's a legal contract that outlines all the rules, rent amount, and length of your tenancy, protecting both you and your landlord.",
+    "importance": "critical",
+    "icon": "document-text-outline",
+    "expandedContent": "A written lease, also called a residential tenancy agreement, is your most important document. It should include the names of the landlord and tenant, the address of the rental property, the amount of rent and when it's due, and what is included (like utilities or parking). It also states whether it's a fixed-term lease (with a specific end date) or a periodic lease (month-to-month). Without a written lease, it's much harder to prove what you agreed to.",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk"
+  },
+  {
+    "title": "Security Deposit Rules",
+    "description": "A landlord cannot ask for more than one month's rent as a security deposit and must pay you interest on it each year.",
+    "importance": "critical",
+    "icon": "shield-checkmark-outline",
+    "expandedContent": "The security deposit (also called a damage deposit) can't be more than one month's rent at the time you move in. The landlord must keep this money in a separate trust account and must pay you interest on it annually at the rate set by the government. Completing a signed move-in and move-out inspection report with your landlord is the best way to protect your deposit.",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk"
+  },
+  {
+    "title": "Repairs and Maintenance",
+    "description": "Your landlord must ensure the property is habitable and meets health and safety standards. Tenants must keep the property reasonably clean.",
+    "importance": "important",
+    "icon": "build-outline",
+    "expandedContent": "Landlords are responsible for major repairs to things like the furnace, plumbing, and electrical systems. They must also deal with things that make the home unsafe, like a leaky roof or a pest infestation. If something needs fixing, you must notify your landlord in writing. As a tenant, you are responsible for routine cleanliness and repairing any damage you or your guests cause.",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk"
+  },
+  {
+    "title": "Ending a Tenancy (Notice Periods)",
+    "description": "Both landlords and tenants must give proper written notice to end a tenancy. The amount of notice depends on the type of lease and the reason.",
+    "importance": "critical",
+    "icon": "exit-outline",
+    "expandedContent": "For a month-to-month tenancy, a tenant must give one full month's notice before the first day of the next rental period. A landlord must give three full months' notice. For serious problems, like not paying rent, a landlord can give a 14-day eviction notice. For extreme cases, like causing significant damage, a 24-hour notice is possible. Notice must always be in writing.",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk"
+  },
+  {
+    "title": "Dispute Resolution (RTDRS)",
+    "description": "Most landlord-tenant disputes in Alberta are handled by the Residential Tenancy Dispute Resolution Service (RTDRS), not the courts.",
+    "importance": "important",
+    "icon": "hammer-outline",
+    "expandedContent": "The RTDRS is designed to be a quicker, less expensive, and less formal way to resolve conflicts. You can apply to the RTDRS for issues like unpaid rent, return of a security deposit, or getting an order for the other party to comply with the law. Their decisions are legally binding.",
+    "order": 5,
+    "isActive": true,
+    "legalAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Self-Representation is Common",
+    "description": "The court is designed for people to represent themselves. However, legal advice can be very helpful, especially if your case is complicated.",
+    "importance": "important",
+    "icon": "people-outline",
+    "expandedContent": "You are not required to have a lawyer. The forms and procedures are simplified for public use. However, a lawyer can provide valuable help, such as reviewing your claim, preparing you for trial, or helping you negotiate a settlement.",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd"
+  },
+  {
+    "title": "Mediation is Likely",
+    "description": "Before a trial, you may have to attend mediation or another dispute resolution meeting to try and settle the case. Many cases are resolved this way.",
+    "importance": "important",
+    "icon": "chatbubbles-outline",
+    "expandedContent": "The court system encourages settlement. You may be scheduled for a pre-trial conference or mediation where a judge or mediator will help you and the other party discuss the issues and try to reach an agreement. This is a mandatory step in many cases.",
+    "order": 5,
+    "isActive": true,
+    "legalAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd"
+  },
+  {
+    "title": "Costs and Fees",
+    "description": "There are fees to file your claim and other documents. If you win, you may be able to recover some of your costs from the other party, but not always the full amount.",
+    "importance": "helpful",
+    "icon": "receipt-outline",
+    "expandedContent": "You must pay a fee to the court clerk to file your claim. There are other fees for filing additional documents or for serving them on the other party. While you can ask the judge to order the losing party to pay your costs, the amount awarded is based on a set tariff and may not cover all your expenses.",
+    "order": 6,
+    "isActive": true,
+    "legalAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd"
+  },
+  {
+    "title": "Everyone Should Have a Will",
+    "description": "A will ensures your wishes are followed and makes things much easier for your family after you pass away.",
+    "importance": "critical",
+    "icon": "document-text-outline",
+    "expandedContent": "Without a will, Alberta's laws (the Wills and Succession Act) dictate who inherits your estate. This might not be what you wanted. A will allows you to choose your beneficiaries, name a guardian for your minor children, and select a Personal Representative you trust.",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  },
+  {
+    "title": "Plan for Incapacity",
+    "description": "A Personal Directive (for health) and an Enduring Power of Attorney (for finances) are crucial for when you can't make your own decisions.",
+    "importance": "critical",
+    "icon": "heart-outline",
+    "expandedContent": "An accident or illness can leave you unable to communicate your wishes. A Personal Directive lets you name an agent to make health and personal decisions. An Enduring Power of Attorney allows your chosen attorney to manage your finances. Without these, your family may need to go to court to get the authority to help you.",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  },
+  {
+    "title": "Choosing Your Personal Representative",
+    "description": "This person manages your entire estate. Choose someone who is trustworthy, organized, and willing to do the job.",
+    "importance": "important",
+    "icon": "person-circle-outline",
+    "expandedContent": "The Personal Representative (also called an Executor) is responsible for finding all your assets, paying your debts and taxes, and distributing the remaining property according to your will. It can be a big job, so it's important to ask the person first before naming them in your will.",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  },
+  {
+    "title": "Understanding Probate",
+    "description": "Probate is the court process that confirms your will is valid and gives your Personal Representative the authority to act.",
+    "importance": "important",
+    "icon": "hammer-outline",
+    "expandedContent": "Not all estates need to go through probate. However, if you own real estate in your name alone or have significant investments, financial institutions will likely require a 'Grant of Probate' from the court before they will release the assets to the Personal Representative.",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  },
+  {
+    "title": "Dying Without a Will (Intestacy)",
+    "description": "If you die without a will, the law decides who gets your property, which can lead to unintended consequences and family disputes.",
+    "importance": "critical",
+    "icon": "help-circle-outline",
+    "expandedContent": "The Wills and Succession Act has specific rules for how to divide an estate when there is no will. The rules depend on whether you have a spouse, children, or other living relatives. This process is often more expensive and time-consuming than administering an estate with a clear will.",
+    "order": 5,
+    "isActive": true,
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  }
+]

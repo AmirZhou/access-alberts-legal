@@ -1,0 +1,187 @@
+[
+  {
+    "question": "Have you been given a document with a court date (e.g., an Appearance Notice or a bail release form)?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I have a court date.",
+        "nextNodeId": "4"
+      },
+      {
+        "text": "No, police just want to 'talk' or are investigating.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "It is critical to get legal advice before speaking with police, even if you are not charged. A lawyer can advise you on your rights and may be able to speak to police for you.",
+          "nextSteps": [
+            "Do not go talk to the police without first consulting a lawyer.",
+            "Contact a private criminal defence lawyer for a consultation.",
+            "Follow the lawyer's advice exactly."
+          ]
+        }
+      }
+    ],
+    "order": 3,
+    "isActive": true,
+    "nodeId": "node_3",
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  },
+  {
+    "question": "Based on your income, do you believe you can afford to hire a private lawyer? (This can cost several thousand dollars or more).",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I can likely afford a lawyer.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Since you have the means, you should hire a private defence lawyer. They can manage your case from start to finish and provide a full defence.",
+          "nextSteps": [
+            "Find and hire a criminal defence lawyer immediately.",
+            "Provide your lawyer with all documents you received from the police.",
+            "Do not miss your first court appearance. Your lawyer will advise if they can go for you."
+          ]
+        }
+      },
+      {
+        "text": "No, I cannot afford a lawyer.",
+        "outcome": {
+          "recommendation": "legal_aid",
+          "explanation": "You should apply for a government-funded lawyer through Legal Aid Alberta. Also, free 'Duty Counsel' lawyers are at the courthouse to help you on your first appearance.",
+          "nextSteps": [
+            "Go to the Legal Aid Alberta website and start an application.",
+            "Make sure you attend your first court date. Arrive early.",
+            "At the courthouse, find the Duty Counsel office and ask for their help."
+          ]
+        }
+      }
+    ],
+    "order": 4,
+    "isActive": true,
+    "nodeId": "node_4",
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  },
+  {
+    "question": "What is your most pressing debt issue right now?",
+    "type": "question",
+    "options": [
+      {
+        "text": "I'm getting calls from debt collectors.",
+        "nextNodeId": "q_collectors"
+      },
+      {
+        "text": "My wages are being taken or I've received court papers.",
+        "nextNodeId": "q_legal_action"
+      },
+      {
+        "text": "I can't keep up with payments and need a long-term solution.",
+        "nextNodeId": "q_long_term"
+      }
+    ],
+    "order": 1,
+    "isActive": true,
+    "nodeId": "node_1",
+    "legalAreaId": "nd75kp4vq9jg4tzdddvfyrxby17nfgms"
+  },
+  {
+    "question": "Are the collectors violating rules (e.g., calling at all hours, threatening you, discussing your debt with others)?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, their behaviour is harassing.",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "Alberta has strict rules for collection agencies. Harassing behaviour is illegal. You can file a formal complaint and force them to stop.",
+          "nextSteps": [
+            "Review the 'Dealing with Debt Collectors Guide' from the Alberta Government.",
+            "Document every call: date, time, who you spoke to, and what was said.",
+            "File a complaint with Consumer Protection Alberta.",
+            "You can send a registered letter to the agency stating that you will only communicate in writing."
+          ]
+        }
+      },
+      {
+        "text": "No, I just want to understand my rights.",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "Knowing your rights is key. Collectors must provide proof of the debt if you ask. Also, be aware of the 'Limitations Act' - they may not be able to sue you for very old debts.",
+          "nextSteps": [
+            "Read the 'Dealing with Debt Collectors Guide' to understand the rules.",
+            "Ask the collector to provide all communication in writing.",
+            "Do not make a small 'good faith' payment on an old debt, as this can restart the two-year time limit for them to sue you."
+          ]
+        }
+      }
+    ],
+    "order": 2,
+    "isActive": true,
+    "nodeId": "node_2",
+    "legalAreaId": "nd75kp4vq9jg4tzdddvfyrxby17nfgms"
+  },
+  {
+    "question": "What kind of legal action are you facing?",
+    "type": "question",
+    "options": [
+      {
+        "text": "I was served court papers (a Claim).",
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "You have a strict deadline (usually 20 days in Alberta) to file a response with the court. Ignoring it will lead to a default judgment against you, which allows the creditor to garnish wages and seize assets.",
+          "nextSteps": [
+            "Do NOT ignore the papers. Note the deadline immediately.",
+            "Contact a lawyer or a Licensed Insolvency Trustee (LIT) right away.",
+            "Filing a consumer proposal or bankruptcy will immediately stop the lawsuit."
+          ]
+        }
+      },
+      {
+        "text": "My paycheque is being garnished.",
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "A wage garnishment means a creditor already has a court judgment against you. This is a serious situation. Filing a consumer proposal or bankruptcy is the only way to legally stop a garnishment.",
+          "nextSteps": [
+            "Contact a Licensed Insolvency Trustee (LIT) immediately. This is an emergency.",
+            "Provide your LIT with a copy of the Garnishee Summons.",
+            "Once you file a proposal or bankruptcy, the LIT will notify your employer to stop the garnishment."
+          ]
+        }
+      }
+    ],
+    "order": 3,
+    "isActive": true,
+    "nodeId": "node_3",
+    "legalAreaId": "nd75kp4vq9jg4tzdddvfyrxby17nfgms"
+  },
+  {
+    "question": "Do you have a regular source of income that could support a repayment plan?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I have steady income.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "With a steady income, you are likely a good candidate for a Consumer Proposal. This allows you to make one affordable monthly payment to your creditors for up to 5 years and you can usually keep all of your assets.",
+          "nextSteps": [
+            "Gather documents showing your income, assets, and debts.",
+            "Schedule a free consultation with a Licensed Insolvency Trustee (LIT).",
+            "Ask the LIT to compare a consumer proposal versus a bankruptcy for your specific situation."
+          ]
+        }
+      },
+      {
+        "text": "No, my income is very low or unreliable.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "If you don't have enough income to fund a repayment plan, bankruptcy may be your most effective option to get a fresh start. It is designed to provide relief for the 'honest but unfortunate debtor'.",
+          "nextSteps": [
+            "Gather documents showing your income (if any), assets, and debts.",
+            "Schedule a free consultation with a Licensed Insolvency Trustee (LIT).",
+            "Discuss the bankruptcy process, including which assets are protected in Alberta and what duties you will have."
+          ]
+        }
+      }
+    ],
+    "order": 4,
+    "isActive": true,
+    "nodeId": "node_4",
+    "legalAreaId": "nd75kp4vq9jg4tzdddvfyrxby17nfgms"
+  }
+]

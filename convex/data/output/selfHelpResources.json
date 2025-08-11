@@ -1,0 +1,583 @@
+[
+  {
+    "title": "File a Consumer Complaint Form",
+    "type": "form",
+    "description": "Use this official online form to file a formal complaint against a business with Consumer Protection Alberta.",
+    "downloadUrl": "https://www.alberta.ca/file-consumer-complaint",
+    "externalUrl": null,
+    "prerequisites": [
+      "You should try to resolve the issue with the business first.",
+      "Have copies of receipts, contracts, and correspondence."
+    ],
+    "difficulty": "beginner",
+    "order": 1,
+    "isActive": true,
+    "legalAreaSlug": "consumer-protection"
+  },
+  {
+    "title": "Consumer Bill of Rights Guide",
+    "type": "guide",
+    "description": "A plain language guide from the Alberta government explaining your 8 basic consumer rights.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.alberta.ca/consumer-bill-of-rights",
+    "prerequisites": [],
+    "difficulty": "beginner",
+    "order": 2,
+    "isActive": true,
+    "legalAreaSlug": "consumer-protection"
+  },
+  {
+    "title": "Tips for Signing a Contract",
+    "type": "checklist",
+    "description": "A checklist and guide from the Alberta government on what to look for and consider before you sign any contract.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.alberta.ca/signing-contract",
+    "prerequisites": [
+      "Have a copy of the contract you are considering signing."
+    ],
+    "difficulty": "beginner",
+    "order": 3,
+    "isActive": true,
+    "legalAreaSlug": "consumer-protection"
+  },
+  {
+    "title": "AMVIC - Vehicle Sales Regulator",
+    "type": "guide",
+    "description": "The Alberta Motor Vehicle Industry Council (AMVIC) regulates car dealerships. Visit their site to file a complaint or learn about your rights when buying a vehicle.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.amvic.org/",
+    "prerequisites": [
+      "This resource is for vehicle sales issues only."
+    ],
+    "difficulty": "intermediate",
+    "order": 4,
+    "isActive": true,
+    "legalAreaSlug": "consumer-protection"
+  },
+  {
+    "title": "Legal Aid Alberta",
+    "type": "guide",
+    "description": "Provides legal representation and advice to low-income Albertans. You can apply for a lawyer or get free advice from Duty Counsel.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.legalaid.ab.ca/",
+    "prerequisites": [
+      "Proof of low income."
+    ],
+    "difficulty": "beginner",
+    "order": 1,
+    "isActive": true,
+    "legalAreaSlug": "criminal-law"
+  },
+  {
+    "title": "Duty Counsel (at Court)",
+    "type": "guide",
+    "description": "Free lawyers at the courthouse who can help you with your first appearance, speak to the Crown for you, and give advice, regardless of your income.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.legalaid.ab.ca/services/criminal-law/duty-counsel/",
+    "prerequisites": [
+      "Be at the courthouse on your scheduled date."
+    ],
+    "difficulty": "beginner",
+    "order": 2,
+    "isActive": true,
+    "legalAreaSlug": "criminal-law"
+  },
+  {
+    "title": "Student Legal Assistance (Calgary)",
+    "type": "guide",
+    "description": "Law students supervised by lawyers provide free legal information and representation for certain minor criminal matters to low-income individuals in Calgary.",
+    "downloadUrl": null,
+    "externalUrl": "https://slacalgary.ca/",
+    "prerequisites": [
+      "Meet their low-income guidelines.",
+      "Live in the Calgary area."
+    ],
+    "difficulty": "beginner",
+    "order": 3,
+    "isActive": true,
+    "legalAreaSlug": "criminal-law"
+  },
+  {
+    "title": "Student Legal Services of Edmonton",
+    "type": "guide",
+    "description": "Law students supervised by lawyers provide free legal services for some minor criminal charges to low-income individuals in the Edmonton area.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.slsedmonton.com/criminal-law",
+    "prerequisites": [
+      "Meet their low-income guidelines.",
+      "Live in the Edmonton area."
+    ],
+    "difficulty": "beginner",
+    "order": 4,
+    "isActive": true,
+    "legalAreaSlug": "criminal-law"
+  },
+  {
+    "title": "Applying for a Record Suspension (Pardon)",
+    "type": "guide",
+    "description": "After you have completed your sentence and waited a specific period, you can apply to have your criminal record kept separate from other records.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.canada.ca/en/parole-board/services/record-suspensions.html",
+    "prerequisites": [
+      "Completed entire sentence (jail, probation, fines).",
+      "Waited the required time (5 or 10 years)."
+    ],
+    "difficulty": "intermediate",
+    "order": 5,
+    "isActive": true,
+    "legalAreaSlug": "criminal-law"
+  },
+  {
+    "title": "Dealing with Debt Collectors Guide",
+    "type": "guide",
+    "description": "Official Alberta government guide explaining your rights and the rules debt collectors must follow.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.alberta.ca/dealing-with-debt-collectors",
+    "prerequisites": [],
+    "difficulty": "beginner",
+    "order": 1,
+    "isActive": true,
+    "legalAreaSlug": "debt-and-bankruptcy-alberta"
+  },
+  {
+    "title": "Search for a Licensed Insolvency Trustee (LIT)",
+    "type": "guide",
+    "description": "A directory from the Office of the Superintendent of Bankruptcy to find a licensed trustee in your area.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.ic.gc.ca/eic/site/bsf-osb.nsf/eng/h_br01248.html",
+    "prerequisites": [
+      "A general idea of your debts and assets."
+    ],
+    "difficulty": "beginner",
+    "order": 2,
+    "isActive": true,
+    "legalAreaSlug": "debt-and-bankruptcy-alberta"
+  },
+  {
+    "title": "Debt Solutions: A Consumer's Guide",
+    "type": "guide",
+    "description": "A comprehensive guide from the Financial Consumer Agency of Canada explaining all debt relief options.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-solutions-guide.html",
+    "prerequisites": [],
+    "difficulty": "beginner",
+    "order": 3,
+    "isActive": true,
+    "legalAreaSlug": "debt-and-bankruptcy-alberta"
+  },
+  {
+    "title": "Budgeting and Debt Calculators",
+    "type": "calculator",
+    "description": "Tools from the Government of Canada to help you build a budget and understand how fast you can pay off debt.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.canada.ca/en/financial-consumer-agency/services/financial-tools/budgeting-debt-management.html",
+    "prerequisites": [
+      "Know your monthly income and expenses."
+    ],
+    "difficulty": "beginner",
+    "order": 4,
+    "isActive": true,
+    "legalAreaSlug": "debt-and-bankruptcy-alberta"
+  },
+  {
+    "title": "Responding to a Civil Claim (Provincial Court)",
+    "type": "guide",
+    "description": "Information from Alberta Courts on what to do if you are sued for a debt in Provincial Court, including forms and instructions.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.albertacourts.ca/pc/areas-of-law/civil/claims/responding",
+    "prerequisites": [
+      "You have been served with a Civil Claim form."
+    ],
+    "difficulty": "intermediate",
+    "order": 5,
+    "isActive": true,
+    "legalAreaSlug": "debt-and-bankruptcy-alberta"
+  },
+  {
+    "title": "Employment Standards Complaint Form",
+    "type": "form",
+    "description": "Use this to file a formal complaint with the Alberta government if your employer has not followed minimum standards for pay, overtime, vacation, etc.",
+    "downloadUrl": "https://www.alberta.ca/submit-employment-standards-complaint",
+    "externalUrl": null,
+    "prerequisites": [
+      "You must first try to resolve the issue with your employer.",
+      "Your complaint must be about a violation of the Employment Standards Code."
+    ],
+    "difficulty": "beginner",
+    "order": 1,
+    "isActive": true,
+    "legalAreaSlug": "employment-law-ab"
+  },
+  {
+    "title": "Employment Standards Self-Help Kit",
+    "type": "guide",
+    "description": "A step-by-step guide from the Alberta government to help you understand your rights and try to resolve an issue with your employer before filing a formal complaint.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.alberta.ca/employment-standards-self-help-kit",
+    "prerequisites": [],
+    "difficulty": "beginner",
+    "order": 2,
+    "isActive": true,
+    "legalAreaSlug": "employment-law-ab"
+  },
+  {
+    "title": "Termination of Employment & Pay Rules",
+    "type": "guide",
+    "description": "An official government page explaining the minimum notice and pay requirements when an employment relationship ends in Alberta.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.alberta.ca/termination-pay",
+    "prerequisites": [],
+    "difficulty": "intermediate",
+    "order": 3,
+    "isActive": true,
+    "legalAreaSlug": "employment-law-ab"
+  },
+  {
+    "title": "OHS - Report an Unsafe Work Concern",
+    "type": "form",
+    "description": "Use this to contact Occupational Health and Safety (OHS) if you have a concern about workplace safety or harassment that your employer has not addressed.",
+    "downloadUrl": "https://www.alberta.ca/report-unsafe-work.aspx",
+    "externalUrl": null,
+    "prerequisites": [
+      "You should usually report the concern to your supervisor or employer first."
+    ],
+    "difficulty": "beginner",
+    "order": 4,
+    "isActive": true,
+    "legalAreaSlug": "employment-law-ab"
+  },
+  {
+    "title": "Alberta Human Rights Commission Complaint Guide",
+    "type": "guide",
+    "description": "Information on how to make a human rights complaint if you believe you have been discriminated against at work.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.albertahumanrights.ab.ca/complaints/Pages/complaints.aspx",
+    "prerequisites": [
+      "Your complaint must be about discrimination based on a protected ground (e.g., race, gender, disability)."
+    ],
+    "difficulty": "intermediate",
+    "order": 5,
+    "isActive": true,
+    "legalAreaSlug": "employment-law-ab"
+  },
+  {
+    "title": "Alberta Courts Divorce Kit",
+    "type": "guide",
+    "description": "Official step-by-step instructions and forms for filing for an uncontested divorce in Alberta.",
+    "downloadUrl": "https://www.albertacourts.ca/qb/areas-of-law/family/divorce-procedures/divorce-forms-and-instructions",
+    "externalUrl": "",
+    "prerequisites": [
+      "Separated for at least one year",
+      "Both parties agree on all issues (if filing jointly)"
+    ],
+    "difficulty": "intermediate",
+    "order": 1,
+    "isActive": true,
+    "legalAreaSlug": "family-law"
+  },
+  {
+    "title": "Federal Child Support Calculator",
+    "type": "calculator",
+    "description": "An online tool from the Government of Canada to estimate the base amount of monthly child support payments.",
+    "downloadUrl": "",
+    "externalUrl": "https://www.justice.gc.ca/eng/fl-df/child-enfant/2017/look-rech.aspx",
+    "prerequisites": [
+      "Know the other parent's gross annual income",
+      "Know the number of children",
+      "Know the province where the paying parent lives"
+    ],
+    "difficulty": "beginner",
+    "order": 2,
+    "isActive": true,
+    "legalAreaSlug": "family-law"
+  },
+  {
+    "title": "Family Docket Court Forms (Calgary/Edmonton)",
+    "type": "form",
+    "description": "This is the collection of standard forms used to start a family law case or respond to one in Calgary and Edmonton.",
+    "downloadUrl": "https://www.albertacourts.ca/qb/areas-of-law/family/family-law-forms/family-docket-forms",
+    "externalUrl": "",
+    "prerequisites": [
+      "You have a family law issue that requires a court application"
+    ],
+    "difficulty": "advanced",
+    "order": 3,
+    "isActive": true,
+    "legalAreaSlug": "family-law"
+  },
+  {
+    "title": "Request for Financial Information (Form FL-17)",
+    "type": "form",
+    "description": "The official court form used to formally request financial documents from the other person in your case.",
+    "downloadUrl": "https://www.albertacourts.ca/docs/default-source/qb/fl-17.pdf?sfvrsn=7532b281_16",
+    "externalUrl": "",
+    "prerequisites": [
+      "You have an active court file for support or property division."
+    ],
+    "difficulty": "intermediate",
+    "order": 4,
+    "isActive": true,
+    "legalAreaSlug": "family-law"
+  },
+  {
+    "title": "Parenting After Separation Course",
+    "type": "guide",
+    "description": "A mandatory free online course for parents with children under 16 who are in a legal dispute over parenting issues.",
+    "downloadUrl": "",
+    "externalUrl": "https://www.alberta.ca/parenting-after-separation-course",
+    "prerequisites": [
+      "You have started a court action involving parenting."
+    ],
+    "difficulty": "beginner",
+    "order": 5,
+    "isActive": true,
+    "legalAreaSlug": "family-law"
+  },
+  {
+    "title": "Information for Tenants (Service Alberta)",
+    "type": "guide",
+    "description": "An official guide from the Alberta government explaining tenant rights and responsibilities in plain language.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.alberta.ca/information-for-tenants.aspx",
+    "prerequisites": [
+      "None"
+    ],
+    "difficulty": "beginner",
+    "order": 1,
+    "isActive": true,
+    "legalAreaSlug": "housing-tenancy-law"
+  },
+  {
+    "title": "RTDRS Application and Forms",
+    "type": "form",
+    "description": "The official forms needed to start a dispute at the RTDRS, including the main Application form.",
+    "downloadUrl": "https://www.alberta.ca/rtdrs-forms-and-documents.aspx",
+    "externalUrl": null,
+    "prerequisites": [
+      "Know the landlord's full name and address",
+      "Have a clear reason for your claim"
+    ],
+    "difficulty": "intermediate",
+    "order": 2,
+    "isActive": true,
+    "legalAreaSlug": "housing-tenancy-law"
+  },
+  {
+    "title": "Rental Inspection Reports (Move-in/Move-out)",
+    "type": "template",
+    "description": "A template form for landlords and tenants to document the condition of the rental property at the start and end of a tenancy.",
+    "downloadUrl": "https://www.alberta.ca/rental-forms-and-notices.aspx",
+    "externalUrl": null,
+    "prerequisites": [
+      "Must be completed at the beginning and end of tenancy",
+      "Both landlord and tenant should be present"
+    ],
+    "difficulty": "beginner",
+    "order": 3,
+    "isActive": true,
+    "legalAreaSlug": "housing-tenancy-law"
+  },
+  {
+    "title": "Notice to Terminate Tenancy by Tenant",
+    "type": "form",
+    "description": "The official form a tenant should use to give their landlord written notice that they are moving out.",
+    "downloadUrl": "https://www.alberta.ca/rental-forms-and-notices.aspx",
+    "externalUrl": null,
+    "prerequisites": [
+      "Know your required notice period (e.g., one full rental month for monthly tenancy)"
+    ],
+    "difficulty": "beginner",
+    "order": 4,
+    "isActive": true,
+    "legalAreaSlug": "housing-tenancy-law"
+  },
+  {
+    "title": "Come to Canada Tool",
+    "type": "calculator",
+    "description": "An online quiz from the Government of Canada to see which immigration programs you might be eligible for.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/come-canada-tool.html",
+    "prerequisites": [
+      "Information about your nationality, age, language ability, family, education, and work experience."
+    ],
+    "difficulty": "beginner",
+    "order": 1,
+    "isActive": true,
+    "legalAreaSlug": "immigration-law"
+  },
+  {
+    "title": "Alberta Advantage Immigration Program (AAIP) Portal",
+    "type": "form",
+    "description": "The official online portal to submit and manage your application for a provincial nomination from Alberta.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.alberta.ca/alberta-advantage-immigration-program-portal",
+    "prerequisites": [
+      "A valid Express Entry profile (for some streams), job offer details, and other supporting documents."
+    ],
+    "difficulty": "intermediate",
+    "order": 2,
+    "isActive": true,
+    "legalAreaSlug": "immigration-law"
+  },
+  {
+    "title": "IRCC Secure Account",
+    "type": "guide",
+    "description": "The main Government of Canada portal to apply online for visas, permits, and permanent residence.",
+    "downloadUrl": null,
+    "externalUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/account.html",
+    "prerequisites": [
+      "Scanned copies of your passport, forms, and other required documents."
+    ],
+    "difficulty": "intermediate",
+    "order": 3,
+    "isActive": true,
+    "legalAreaSlug": "immigration-law"
+  },
+  {
+    "title": "AAIP Document Checklist",
+    "type": "checklist",
+    "description": "Official checklists from the AAIP showing exactly which documents you need for your specific application stream.",
+    "downloadUrl": "https://www.alberta.ca/aaip-find-the-right-immigration-stream-for-you",
+    "externalUrl": null,
+    "prerequisites": [
+      "Knowing which AAIP stream you are applying for."
+    ],
+    "difficulty": "beginner",
+    "order": 4,
+    "isActive": true,
+    "legalAreaSlug": "immigration-law"
+  },
+  {
+    "title": "Filing a Civil Claim Guide",
+    "type": "guide",
+    "description": "An official step-by-step guide from the Alberta Courts on how to start and manage a small claims action from beginning to end.",
+    "downloadUrl": "https://albertacourts.ca/docs/default-source/cj/filing-a-civil-claim.pdf?sfvrsn=d2112e86_12",
+    "externalUrl": "https://albertacourts.ca/cj/civil",
+    "prerequisites": [],
+    "difficulty": "beginner",
+    "order": 1,
+    "isActive": true,
+    "legalAreaSlug": "small-claims-court"
+  },
+  {
+    "title": "Civil Claim (Form 1)",
+    "type": "form",
+    "description": "This is the main form you fill out to start your lawsuit in Small Claims Court. It outlines who you are suing and why.",
+    "downloadUrl": "https://albertacourts.ca/docs/default-source/cj/form-1---civil-claim.pdf?sfvrsn=71708885_14",
+    "externalUrl": "https://albertacourts.ca/cj/civil/forms",
+    "prerequisites": [
+      "Know the full legal name and address of the person or company you are suing.",
+      "Have a clear, concise summary of your claim and the amount you are seeking."
+    ],
+    "difficulty": "beginner",
+    "order": 2,
+    "isActive": true,
+    "legalAreaSlug": "small-claims-court"
+  },
+  {
+    "title": "Dispute Note (Form 2)",
+    "type": "form",
+    "description": "If you are being sued, this is the form you must file to state your defence and explain why you disagree with the claim.",
+    "downloadUrl": "https://albertacourts.ca/docs/default-source/cj/form-2---dispute-note.pdf?sfvrsn=c9718885_12",
+    "externalUrl": "https://albertacourts.ca/cj/civil/forms",
+    "prerequisites": [
+      "You must have been legally served with a Civil Claim form.",
+      "Prepare your reasons for disagreeing with all or part of the claim."
+    ],
+    "difficulty": "beginner",
+    "order": 3,
+    "isActive": true,
+    "legalAreaSlug": "small-claims-court"
+  },
+  {
+    "title": "Serving Documents Guide",
+    "type": "guide",
+    "description": "Explains the strict rules for how you must legally deliver your court documents to the other party (known as 'service').",
+    "downloadUrl": "https://albertacourts.ca/docs/default-source/cj/serving-documents.pdf?sfvrsn=22032e86_10",
+    "externalUrl": "https://albertacourts.ca/cj/civil",
+    "prerequisites": [
+      "Have your court documents filed and stamped by the court clerk."
+    ],
+    "difficulty": "intermediate",
+    "order": 4,
+    "isActive": true,
+    "legalAreaSlug": "small-claims-court"
+  },
+  {
+    "title": "Personal Directive Form",
+    "type": "form",
+    "description": "An official Government of Alberta form to appoint an agent to make personal and healthcare decisions for you.",
+    "downloadUrl": "https://open.alberta.ca/dataset/14995914-5231-482e-8395-634a412690f4/resource/7822c954-7227-4c72-b67f-27367c05b82a/download/opa-personal-directive-form-2023-11.pdf",
+    "externalUrl": "https://www.alberta.ca/personal-directive.aspx",
+    "prerequisites": [
+      "You must be at least 18 years old.",
+      "You must have chosen an agent you trust.",
+      "You will need a witness who is not your agent or the spouse/partner of you or your agent."
+    ],
+    "difficulty": "beginner",
+    "order": 1,
+    "isActive": true,
+    "legalAreaSlug": "wills-and-estates"
+  },
+  {
+    "title": "Enduring Power of Attorney Form",
+    "type": "form",
+    "description": "An official Government of Alberta form to appoint someone to make financial decisions for you.",
+    "downloadUrl": "https://open.alberta.ca/dataset/f17a6593-4c91-49e0-b6f1-a182f7c041a9/resource/96324037-d2e8-423c-a9df-64d84b256846/download/opa-enduring-power-of-attorney-form-2023-11.pdf",
+    "externalUrl": "https://www.alberta.ca/enduring-power-of-attorney.aspx",
+    "prerequisites": [
+      "You must be at least 18 years old.",
+      "You must choose an attorney you trust with your finances.",
+      "Must be signed in front of a witness."
+    ],
+    "difficulty": "beginner",
+    "order": 2,
+    "isActive": true,
+    "legalAreaSlug": "wills-and-estates"
+  },
+  {
+    "title": "Checklist for Personal Representative",
+    "type": "checklist",
+    "description": "A checklist from the Alberta Courts outlining the common duties and steps for a Personal Representative.",
+    "downloadUrl": "https://albertacourts.ca/docs/default-source/surrogate-forms-and-publications/w1-checklist-for-personal-representative.pdf?sfvrsn=a118e980_16",
+    "externalUrl": "https://albertacourts.ca/surrogate/forms-and-publications/wills-and-estates-publications",
+    "prerequisites": [
+      "You must have the original will.",
+      "You must have an original death certificate."
+    ],
+    "difficulty": "intermediate",
+    "order": 3,
+    "isActive": true,
+    "legalAreaSlug": "wills-and-estates"
+  },
+  {
+    "title": "Making a Will (CPLEA Guide)",
+    "type": "guide",
+    "description": "A detailed, plain-language booklet about making a will in Alberta, from the Centre for Public Legal Education Alberta.",
+    "downloadUrl": "https://www.cplea.ca/wp-content/uploads/MakingAWill.pdf",
+    "externalUrl": "https://www.cplea.ca/publications/making-a-will/",
+    "prerequisites": [
+      "Time to read and consider your options."
+    ],
+    "difficulty": "beginner",
+    "order": 4,
+    "isActive": true,
+    "legalAreaSlug": "wills-and-estates"
+  },
+  {
+    "title": "Application for a Grant of Probate (Form GA1)",
+    "type": "form",
+    "description": "The official court form used to begin the process of applying for a Grant of Probate of a Will.",
+    "downloadUrl": "https://albertacourts.ca/docs/default-source/surrogate-forms-and-publications/ga1.pdf?sfvrsn=4d265e80_38",
+    "externalUrl": "https://albertacourts.ca/surrogate/forms-and-publications/grant-application-forms",
+    "prerequisites": [
+      "Original Will",
+      "Proof of Death",
+      "Knowledge of all estate assets and liabilities"
+    ],
+    "difficulty": "advanced",
+    "order": 5,
+    "isActive": true,
+    "legalAreaSlug": "wills-and-estates"
+  }
+]

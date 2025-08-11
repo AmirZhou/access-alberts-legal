@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Did the person who passed away have a will?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I have the will and I am the Personal Representative (Executor).",
+        "nextNodeId": "executor_probate"
+      },
+      {
+        "text": "No, they did not have a will.",
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "Dying without a will (intestacy) makes the process much more complex. The law determines who can apply to administer the estate and who will inherit. Legal advice is critical to navigate this correctly.",
+          "nextSteps": [
+            "Do not distribute any of the deceased's property.",
+            "Secure personal documents like their ID and death certificate.",
+            "Contact a lawyer immediately to start the 'Grant of Administration' process."
+          ]
+        }
+      },
+      {
+        "text": "I don't know or I can't find a will.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "It's important to do a thorough search for a will before assuming there isn't one. A lawyer can help you with the search process and advise on what to do if no will can be found.",
+          "nextSteps": [
+            "Search the deceased's home, safe deposit box, and computer files.",
+            "Ask their lawyer, accountant, or close family members.",
+            "If no will is found, consult a lawyer to proceed as if there is no will (intestacy)."
+          ]
+        }
+      }
+    ],
+    "order": 3,
+    "isActive": true,
+    "nodeId": "handle_estate",
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  },
+  {
+    "question": "Do financial institutions (like banks) or the Land Titles Office require a 'Grant of Probate' to release the assets?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I've been told probate is required.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Applying for a Grant of Probate is a formal court process with specific forms and notice requirements. While you can do it yourself, it's technical and most people hire a lawyer to ensure it's done correctly and efficiently.",
+          "nextSteps": [
+            "Gather the original will, death certificate, and a list of all assets and debts.",
+            "Use the 'Checklist for Personal Representative' in the Self-Help section.",
+            "Contact a lawyer to prepare and file the probate application."
+          ]
+        }
+      },
+      {
+        "text": "No, the assets were all jointly owned or have named beneficiaries.",
+        "outcome": {
+          "recommendation": "legal_aid",
+          "explanation": "If all assets pass outside the will (e.g., joint bank accounts, property held in joint tenancy, life insurance with a named beneficiary), probate may not be needed. However, it's wise to get a quick confirmation.",
+          "nextSteps": [
+            "Present the death certificate to financial institutions for jointly held assets.",
+            "Contact the insurance/pension company for assets with named beneficiaries.",
+            "Consider a free consultation with Legal Aid or a lawyer to confirm no further steps are needed."
+          ]
+        }
+      }
+    ],
+    "order": 4,
+    "isActive": true,
+    "nodeId": "executor_probate",
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  }
+]

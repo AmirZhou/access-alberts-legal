@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Application for a Grant of Probate (Form GA1)",
+    "type": "form",
+    "description": "The official court form used to begin the process of applying for a Grant of Probate of a Will.",
+    "downloadUrl": "https://albertacourts.ca/docs/default-source/surrogate-forms-and-publications/ga1.pdf?sfvrsn=4d265e80_38",
+    "externalUrl": "https://albertacourts.ca/surrogate/forms-and-publications/grant-application-forms",
+    "prerequisites": [
+      "Original Will",
+      "Proof of Death",
+      "Knowledge of all estate assets and liabilities"
+    ],
+    "difficulty": "advanced",
+    "order": 5,
+    "isActive": true,
+    "legalAreaId": "nd750fgj1717pwevqa13pkb6q97nfde1"
+  }
+]

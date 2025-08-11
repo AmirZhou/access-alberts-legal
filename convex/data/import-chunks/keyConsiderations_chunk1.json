@@ -1,0 +1,82 @@
+[
+  {
+    "title": "10-Day 'Cooling-Off' Period",
+    "description": "For certain contracts signed away from a business's normal location (like door-to-door sales), you have 10 days to cancel for any reason.",
+    "importance": "critical",
+    "icon": "calendar-outline",
+    "expandedContent": "This right applies to direct sales contracts, gym memberships, payday loans, and some energy contracts. The business must provide you with a written contract that includes your cancellation rights. You don't need to give a reason for cancelling, but you must provide the cancellation notice in writing.",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "Unfair Practices",
+    "description": "It's illegal for businesses to mislead you or use unfair tactics to convince you to buy something. This includes false advertising or high-pressure sales.",
+    "importance": "critical",
+    "icon": "alert-circle-outline",
+    "expandedContent": "Unfair practices can include a seller lying about a product's features, taking advantage of a disability, or charging a price that is much higher than the estimate they gave you without your agreement. If you've been a victim of an unfair practice, you may have the right to cancel the contract or take the business to court.",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "Get It in Writing",
+    "description": "Always ask for a written contract for services, especially for anything costing over $100. This document is your proof of the agreement.",
+    "importance": "important",
+    "icon": "document-text-outline",
+    "expandedContent": "A written contract should clearly state the work to be done, the total cost, payment schedule, and start and end dates. Read the entire contract, including the fine print, before you sign. If you don't understand something, ask for an explanation or get advice before signing.",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "Warranties and Guarantees",
+    "description": "Products you buy must be of acceptable quality and fit for their purpose. These are 'implied warranties' that exist even if not written down.",
+    "importance": "important",
+    "icon": "shield-checkmark-outline",
+    "expandedContent": "Besides implied warranties, businesses may offer 'express warranties' that promise a certain level of quality or performance for a specific time. Keep records of all warranties. If a product fails to meet these standards, you have a right to a repair, replacement, or refund.",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "Negative Option Billing",
+    "description": "You do not have to pay for goods or services you did not ask for. This is called negative option billing and it is restricted in Alberta.",
+    "importance": "critical",
+    "icon": "card-outline",
+    "expandedContent": "If a business sends you something you didn't order and then demands payment, you are not legally obligated to pay for it. You can write to the business to state that you reject the offer and are not responsible for any loss or damage to the goods.",
+    "order": 5,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "Your Right to Remain Silent",
+    "description": "You do not have to answer police questions or give a statement. It is often best to politely say you wish to remain silent until you speak with a lawyer.",
+    "importance": "critical",
+    "icon": "hand-left-outline",
+    "expandedContent": "When you are arrested or detained, police must tell you that you have the right to remain silent. Anything you say can be used against you in court. This right is protected by the Canadian Charter of Rights and Freedoms. Politely state, 'I am exercising my right to remain silent.' and do not feel pressured to explain anything.",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  },
+  {
+    "title": "Your Right to a Lawyer",
+    "description": "You have the right to speak with a lawyer without delay. Police must stop questioning you until you have had a chance to do so.",
+    "importance": "critical",
+    "icon": "call-outline",
+    "expandedContent": "Upon arrest, tell the police: 'I want to speak to a lawyer.' They must provide you with privacy and a phone to call one. If you cannot afford a lawyer, you can call Legal Aid for free advice (Duty Counsel). Do not discuss your case with police until you have received legal advice.",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  },
+  {
+    "title": "Understanding Bail (Judicial Interim Release)",
+    "description": "Bail is when a court releases you from custody while your case is ongoing, usually with conditions you must follow.",
+    "importance": "critical",
+    "icon": "lock-open-outline",
+    "expandedContent": "The police or a judge will decide if you can be released. The Crown prosecutor may argue you should be kept in custody. Common bail conditions include not contacting certain people, living at a specific address, or not possessing weapons. Breaking any bail condition is a new criminal offence.",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  }
+]

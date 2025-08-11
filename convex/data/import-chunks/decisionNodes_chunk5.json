@@ -1,0 +1,208 @@
+[
+  {
+    "question": "Have you given your landlord a formal WRITTEN notice about the repairs?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, but they haven't fixed the problem.",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "If written notice doesn't work, your next step is to contact outside authorities. You cannot stop paying rent.",
+          "nextSteps": [
+            "If it's a health hazard (mould, pests, no heat), call Alberta Health Services Environmental Public Health.",
+            "For any repair issue, you can apply to the RTDRS.",
+            "Ask the RTDRS for an order to have the landlord do the repairs, or for compensation (rent reduction)."
+          ]
+        }
+      },
+      {
+        "text": "No, I only told them in person or on the phone.",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "You need a paper trail. The first legal step is always to put your request in writing to create a formal record.",
+          "nextSteps": [
+            "Write a letter or email to your landlord.",
+            "Clearly list the specific repairs that are needed.",
+            "Keep a copy of the letter/email for your records.",
+            "Give the landlord a reasonable deadline to respond or complete the repairs."
+          ]
+        }
+      }
+    ],
+    "order": 4,
+    "isActive": true,
+    "nodeId": "node_4",
+    "legalAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk"
+  },
+  {
+    "question": "Does your issue involve a strict legal deadline?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, like an eviction notice or a time limit to file a claim.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Missing a deadline can mean losing your rights automatically. It's best to get advice to make sure you act correctly and on time.",
+          "nextSteps": [
+            "Find the exact deadline date.",
+            "Contact Legal Aid Alberta or a lawyer that specializes in tenancy law.",
+            "Gather all your documents related to the issue."
+          ]
+        }
+      },
+      {
+        "text": "No, it's an ongoing issue without a specific deadline.",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "Many general issues can be resolved by understanding your rights and using the self-help resources available.",
+          "nextSteps": [
+            "Read the 'Information for Tenants' guide from Service Alberta.",
+            "If you want to file a claim, use the RTDRS forms.",
+            "For extra help, contact a non-profit tenant advisory service in your city."
+          ]
+        }
+      }
+    ],
+    "order": 5,
+    "isActive": true,
+    "nodeId": "node_5",
+    "legalAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk"
+  },
+  {
+    "question": "What is your main immigration goal right now?",
+    "type": "question",
+    "options": [
+      {
+        "text": "To visit, work, or study temporarily",
+        "nextNodeId": "2"
+      },
+      {
+        "text": "To live in Canada permanently",
+        "nextNodeId": "3"
+      },
+      {
+        "text": "My application was refused or I'm facing removal",
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "Appeals and removal orders have very strict and short deadlines. You need to speak with a lawyer immediately to understand your rights and options before you run out of time.",
+          "nextSteps": [
+            "Do not leave Canada if you have a pending removal order without getting legal advice.",
+            "Gather all documents from IRCC, especially the refusal letter.",
+            "Contact an immigration lawyer for an urgent consultation."
+          ]
+        }
+      },
+      {
+        "text": "I am in Canada and fear returning to my home country",
+        "outcome": {
+          "recommendation": "urgent_lawyer",
+          "explanation": "Making a refugee claim is a serious legal process. A lawyer can help you prepare your case and represent you at your hearing. Legal Aid may be available to cover the costs.",
+          "nextSteps": [
+            "Contact Legal Aid Alberta to see if you qualify for help.",
+            "Find a lawyer who specializes in refugee law.",
+            "Start writing down the reasons you fear returning to your country."
+          ]
+        }
+      }
+    ],
+    "order": 1,
+    "isActive": true,
+    "nodeId": "node_1",
+    "legalAreaId": "nd7e8p6cbf8039jn1n8nezkysx7nekh0"
+  },
+  {
+    "question": "Are you applying to work or to study?",
+    "type": "question",
+    "options": [
+      {
+        "text": "To work",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Work permits can be complex. You need to know if your employer needs an LMIA, if your job is exempt, or if you qualify for a special permit. A consultation can clarify the best path.",
+          "nextSteps": [
+            "Get a copy of your written job offer and employer's contact info.",
+            "Use the 'Come to Canada Tool' on the IRCC website for a preliminary check.",
+            "Book a consultation with an immigration lawyer or registered consultant."
+          ]
+        }
+      },
+      {
+        "text": "To study",
+        "outcome": {
+          "recommendation": "self_help",
+          "explanation": "Study permit applications are generally straightforward if you have an acceptance letter and proof of funds. You can likely complete this yourself using the IRCC website.",
+          "nextSteps": [
+            "Get your Letter of Acceptance from your school.",
+            "Gather proof of financial support (bank statements, etc.).",
+            "Apply online through your IRCC Secure Account."
+          ]
+        }
+      }
+    ],
+    "order": 2,
+    "isActive": true,
+    "nodeId": "node_2",
+    "legalAreaId": "nd7e8p6cbf8039jn1n8nezkysx7nekh0"
+  },
+  {
+    "question": "Do you have a skilled job offer from an Alberta employer?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, I have a skilled job offer in Alberta.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "You may be eligible for the Alberta Advantage Immigration Program (AAIP). This is a strong option for permanent residence but has very specific requirements. A lawyer can assess your eligibility and help with the two-part (provincial then federal) application.",
+          "nextSteps": [
+            "Check the AAIP streams on the Alberta website to see if your job fits.",
+            "Gather documents like your job offer, language test results, and education assessment.",
+            "Book a consultation to confirm your eligibility and plan the application."
+          ]
+        }
+      },
+      {
+        "text": "No, I don't have a job offer.",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Without a job offer, your best path is likely the federal Express Entry system. Your eligibility depends on a points score. A lawyer can help you calculate your score accurately and find ways to improve it.",
+          "nextSteps": [
+            "Take an approved language test (IELTS or CELPIP).",
+            "Get your foreign education assessed by an organization like WES.",
+            "Create an Express Entry profile on the IRCC website.",
+            "Consult a lawyer to review your profile and strategy."
+          ]
+        }
+      }
+    ],
+    "order": 3,
+    "isActive": true,
+    "nodeId": "node_3",
+    "legalAreaId": "nd7e8p6cbf8039jn1n8nezkysx7nekh0"
+  },
+  {
+    "question": "Is your claim for money or the return of property?",
+    "type": "question",
+    "options": [
+      {
+        "text": "Yes, it is.",
+        "nextNodeId": "2"
+      },
+      {
+        "text": "No (e.g., it's about divorce, a will, or a criminal charge).",
+        "outcome": {
+          "recommendation": "lawyer_consultation",
+          "explanation": "Small Claims Court only handles disputes over money or property. Other issues like family law, wills, or criminal cases are handled in different, specialized courts.",
+          "nextSteps": [
+            "Identify the correct area of law for your issue (e.g., family, criminal).",
+            "Find a lawyer specializing in that area.",
+            "Contact the Law Society of Alberta Referral Service if you need help finding a lawyer."
+          ]
+        }
+      }
+    ],
+    "order": 1,
+    "isActive": true,
+    "nodeId": "node_1",
+    "legalAreaId": "nd7aza24k9wf8nw6v6a6nzphp17newtd"
+  }
+]

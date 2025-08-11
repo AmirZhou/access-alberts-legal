@@ -1,0 +1,107 @@
+[
+  {
+    "title": "File a Consumer Complaint Form",
+    "type": "form",
+    "description": "Use this official online form to file a formal complaint against a business with Consumer Protection Alberta.",
+    "downloadUrl": "https://www.alberta.ca/file-consumer-complaint",
+    "prerequisites": [
+      "You should try to resolve the issue with the business first.",
+      "Have copies of receipts, contracts, and correspondence."
+    ],
+    "difficulty": "beginner",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "Consumer Bill of Rights Guide",
+    "type": "guide",
+    "description": "A plain language guide from the Alberta government explaining your 8 basic consumer rights.",
+    "externalUrl": "https://www.alberta.ca/consumer-bill-of-rights",
+    "prerequisites": [],
+    "difficulty": "beginner",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "Tips for Signing a Contract",
+    "type": "checklist",
+    "description": "A checklist and guide from the Alberta government on what to look for and consider before you sign any contract.",
+    "externalUrl": "https://www.alberta.ca/signing-contract",
+    "prerequisites": [
+      "Have a copy of the contract you are considering signing."
+    ],
+    "difficulty": "beginner",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "AMVIC - Vehicle Sales Regulator",
+    "type": "guide",
+    "description": "The Alberta Motor Vehicle Industry Council (AMVIC) regulates car dealerships. Visit their site to file a complaint or learn about your rights when buying a vehicle.",
+    "externalUrl": "https://www.amvic.org/",
+    "prerequisites": [
+      "This resource is for vehicle sales issues only."
+    ],
+    "difficulty": "intermediate",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd73aev52yw2r0p24zmv0381n97nfar3"
+  },
+  {
+    "title": "Legal Aid Alberta",
+    "type": "guide",
+    "description": "Provides legal representation and advice to low-income Albertans. You can apply for a lawyer or get free advice from Duty Counsel.",
+    "externalUrl": "https://www.legalaid.ab.ca/",
+    "prerequisites": [
+      "Proof of low income."
+    ],
+    "difficulty": "beginner",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  },
+  {
+    "title": "Duty Counsel (at Court)",
+    "type": "guide",
+    "description": "Free lawyers at the courthouse who can help you with your first appearance, speak to the Crown for you, and give advice, regardless of your income.",
+    "externalUrl": "https://www.legalaid.ab.ca/services/criminal-law/duty-counsel/",
+    "prerequisites": [
+      "Be at the courthouse on your scheduled date."
+    ],
+    "difficulty": "beginner",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  },
+  {
+    "title": "Student Legal Assistance (Calgary)",
+    "type": "guide",
+    "description": "Law students supervised by lawyers provide free legal information and representation for certain minor criminal matters to low-income individuals in Calgary.",
+    "externalUrl": "https://slacalgary.ca/",
+    "prerequisites": [
+      "Meet their low-income guidelines.",
+      "Live in the Calgary area."
+    ],
+    "difficulty": "beginner",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  },
+  {
+    "title": "Student Legal Services of Edmonton",
+    "type": "guide",
+    "description": "Law students supervised by lawyers provide free legal services for some minor criminal charges to low-income individuals in the Edmonton area.",
+    "externalUrl": "https://www.slsedmonton.com/criminal-law",
+    "prerequisites": [
+      "Meet their low-income guidelines.",
+      "Live in the Edmonton area."
+    ],
+    "difficulty": "beginner",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd77vygtaekjnesy6n2t84532h7necpv"
+  }
+]

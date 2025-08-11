@@ -1,0 +1,108 @@
+[
+  {
+    "title": "Information for Tenants (Service Alberta)",
+    "type": "guide",
+    "description": "An official guide from the Alberta government explaining tenant rights and responsibilities in plain language.",
+    "externalUrl": "https://www.alberta.ca/information-for-tenants.aspx",
+    "prerequisites": [
+      "None"
+    ],
+    "difficulty": "beginner",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk"
+  },
+  {
+    "title": "RTDRS Application and Forms",
+    "type": "form",
+    "description": "The official forms needed to start a dispute at the RTDRS, including the main Application form.",
+    "downloadUrl": "https://www.alberta.ca/rtdrs-forms-and-documents.aspx",
+    "prerequisites": [
+      "Know the landlord's full name and address",
+      "Have a clear reason for your claim"
+    ],
+    "difficulty": "intermediate",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk"
+  },
+  {
+    "title": "Rental Inspection Reports (Move-in/Move-out)",
+    "type": "template",
+    "description": "A template form for landlords and tenants to document the condition of the rental property at the start and end of a tenancy.",
+    "downloadUrl": "https://www.alberta.ca/rental-forms-and-notices.aspx",
+    "prerequisites": [
+      "Must be completed at the beginning and end of tenancy",
+      "Both landlord and tenant should be present"
+    ],
+    "difficulty": "beginner",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk"
+  },
+  {
+    "title": "Notice to Terminate Tenancy by Tenant",
+    "type": "form",
+    "description": "The official form a tenant should use to give their landlord written notice that they are moving out.",
+    "downloadUrl": "https://www.alberta.ca/rental-forms-and-notices.aspx",
+    "prerequisites": [
+      "Know your required notice period (e.g., one full rental month for monthly tenancy)"
+    ],
+    "difficulty": "beginner",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd7cfnxmynraxx13k9ap59y0md7nexmk"
+  },
+  {
+    "title": "Come to Canada Tool",
+    "type": "calculator",
+    "description": "An online quiz from the Government of Canada to see which immigration programs you might be eligible for.",
+    "externalUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/come-canada-tool.html",
+    "prerequisites": [
+      "Information about your nationality, age, language ability, family, education, and work experience."
+    ],
+    "difficulty": "beginner",
+    "order": 1,
+    "isActive": true,
+    "legalAreaId": "nd7e8p6cbf8039jn1n8nezkysx7nekh0"
+  },
+  {
+    "title": "Alberta Advantage Immigration Program (AAIP) Portal",
+    "type": "form",
+    "description": "The official online portal to submit and manage your application for a provincial nomination from Alberta.",
+    "externalUrl": "https://www.alberta.ca/alberta-advantage-immigration-program-portal",
+    "prerequisites": [
+      "A valid Express Entry profile (for some streams), job offer details, and other supporting documents."
+    ],
+    "difficulty": "intermediate",
+    "order": 2,
+    "isActive": true,
+    "legalAreaId": "nd7e8p6cbf8039jn1n8nezkysx7nekh0"
+  },
+  {
+    "title": "IRCC Secure Account",
+    "type": "guide",
+    "description": "The main Government of Canada portal to apply online for visas, permits, and permanent residence.",
+    "externalUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/account.html",
+    "prerequisites": [
+      "Scanned copies of your passport, forms, and other required documents."
+    ],
+    "difficulty": "intermediate",
+    "order": 3,
+    "isActive": true,
+    "legalAreaId": "nd7e8p6cbf8039jn1n8nezkysx7nekh0"
+  },
+  {
+    "title": "AAIP Document Checklist",
+    "type": "checklist",
+    "description": "Official checklists from the AAIP showing exactly which documents you need for your specific application stream.",
+    "downloadUrl": "https://www.alberta.ca/aaip-find-the-right-immigration-stream-for-you",
+    "prerequisites": [
+      "Knowing which AAIP stream you are applying for."
+    ],
+    "difficulty": "beginner",
+    "order": 4,
+    "isActive": true,
+    "legalAreaId": "nd7e8p6cbf8039jn1n8nezkysx7nekh0"
+  }
+]

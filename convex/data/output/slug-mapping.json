@@ -1,0 +1,14 @@
+{
+  "note": "This file shows the slug mappings. After importing legalAreaDetails, you'll need to map these slugs to actual Convex IDs for the child tables.",
+  "slugs": [
+    "consumer-protection",
+    "criminal-law",
+    "debt-and-bankruptcy-alberta",
+    "employment-law-ab",
+    "family-law",
+    "housing-tenancy-law",
+    "immigration-law",
+    "small-claims-court",
+    "wills-and-estates"
+  ]
+}

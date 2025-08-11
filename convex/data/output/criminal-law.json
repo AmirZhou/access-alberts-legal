@@ -1,0 +1,389 @@
+{
+  "legalAreaDetail": {
+    "slug": "criminal-law",
+    "title": "Criminal Law",
+    "shortDescription": "Deals with actions considered harmful to society as a whole. If you are charged with a crime, the government (the 'Crown') prosecutes you.",
+    "fullDescription": "Criminal law is the body of law that relates to crime. In Canada, when someone breaks a criminal law, it's seen as a wrong against all of society, not just the individual victim. The federal government creates the criminal laws for the entire country, which are found in the Criminal Code of Canada. When you are charged, a government lawyer called a Crown prosecutor tries to prove you are guilty 'beyond a reasonable doubt'.\n\nThe process often starts with an arrest by the police. You have important rights, like the right to remain silent and the right to a lawyer. After being charged, you might be released on conditions (bail) or held in custody until your case is heard in court. Cases can be resolved by a guilty plea, a trial where a judge or jury decides guilt, or by the Crown withdrawing the charges.\n\nCriminal offences are divided into two main types: less serious 'summary' offences and more serious 'indictable' offences. Some can be treated as either, and these are called 'hybrid' offences. The consequences of a conviction can be serious, ranging from fines to probation to jail time, and will result in a criminal record.",
+    "urgencyLevel": "emergency",
+    "complexity": "complex",
+    "estimatedReadTime": 8,
+    "lastUpdated": "2025-08-10T23:37:34Z",
+    "reviewedBy": "Alberta Legal Expert Panel",
+    "tags": [
+      "arrest",
+      "charges",
+      "bail",
+      "trial",
+      "criminal code",
+      "police",
+      "sentencing",
+      "plea",
+      "dui"
+    ],
+    "isActive": true
+  },
+  "keyConsiderations": [
+    {
+      "title": "Your Right to Remain Silent",
+      "description": "You do not have to answer police questions or give a statement. It is often best to politely say you wish to remain silent until you speak with a lawyer.",
+      "importance": "critical",
+      "icon": "hand-left-outline",
+      "expandedContent": "When you are arrested or detained, police must tell you that you have the right to remain silent. Anything you say can be used against you in court. This right is protected by the Canadian Charter of Rights and Freedoms. Politely state, 'I am exercising my right to remain silent.' and do not feel pressured to explain anything.",
+      "order": 1,
+      "isActive": true
+    },
+    {
+      "title": "Your Right to a Lawyer",
+      "description": "You have the right to speak with a lawyer without delay. Police must stop questioning you until you have had a chance to do so.",
+      "importance": "critical",
+      "icon": "call-outline",
+      "expandedContent": "Upon arrest, tell the police: 'I want to speak to a lawyer.' They must provide you with privacy and a phone to call one. If you cannot afford a lawyer, you can call Legal Aid for free advice (Duty Counsel). Do not discuss your case with police until you have received legal advice.",
+      "order": 2,
+      "isActive": true
+    },
+    {
+      "title": "Understanding Bail (Judicial Interim Release)",
+      "description": "Bail is when a court releases you from custody while your case is ongoing, usually with conditions you must follow.",
+      "importance": "critical",
+      "icon": "lock-open-outline",
+      "expandedContent": "The police or a judge will decide if you can be released. The Crown prosecutor may argue you should be kept in custody. Common bail conditions include not contacting certain people, living at a specific address, or not possessing weapons. Breaking any bail condition is a new criminal offence.",
+      "order": 3,
+      "isActive": true
+    },
+    {
+      "title": "Getting Disclosure",
+      "description": "You have the right to see all the evidence the Crown prosecutor plans to use against you. This is called 'disclosure'.",
+      "importance": "important",
+      "icon": "folder-open-outline",
+      "expandedContent": "Disclosure includes police reports, witness statements, videos, and photos. Your lawyer will review this information carefully to understand the strength of the Crown's case and build your defence. You cannot properly defend yourself without it.",
+      "order": 4,
+      "isActive": true
+    },
+    {
+      "title": "Do Not Miss Court Dates",
+      "description": "Missing a court date is a serious criminal offence called 'Failure to Appear'. A warrant may be issued for your arrest.",
+      "importance": "critical",
+      "icon": "calendar-outline",
+      "expandedContent": "Always know your next court date and location. If you are sick or have an emergency, you or your lawyer must inform the court. If you hire a lawyer, they can often attend many court dates for you.",
+      "order": 5,
+      "isActive": true
+    }
+  ],
+  "legalReferences": [
+    {
+      "title": "Criminal Code of Canada",
+      "type": "federal_act",
+      "jurisdiction": "federal",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/",
+      "summary": "This is the main law that lists all criminal offences and their punishments in Canada, from theft and assault to murder.",
+      "relevantSections": [
+        "Part I (General)",
+        "Part VIII (Offences Against the Person)",
+        "Part IX (Offences Against Property)"
+      ],
+      "lastVerified": "2025-08-01T00:00:00Z",
+      "order": 1,
+      "isActive": true
+    },
+    {
+      "title": "Canadian Charter of Rights and Freedoms",
+      "type": "federal_act",
+      "jurisdiction": "federal",
+      "url": "https://laws-lois.justice.gc.ca/eng/const/page-12.html",
+      "summary": "This part of the Constitution protects your fundamental rights during a criminal investigation, such as the right to a lawyer and the right to a fair trial.",
+      "relevantSections": [
+        "7 (Life, Liberty, Security)",
+        "8 (Search and Seizure)",
+        "9 (Detention)",
+        "10 (Arrest)",
+        "11 (Legal Proceedings)"
+      ],
+      "lastVerified": "2025-08-01T00:00:00Z",
+      "order": 2,
+      "isActive": true
+    },
+    {
+      "title": "Youth Criminal Justice Act",
+      "type": "federal_act",
+      "jurisdiction": "federal",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/y-1.5/",
+      "summary": "This law applies to people aged 12 to 17 who are charged with a crime. It has different rules and goals than the adult system.",
+      "relevantSections": [
+        "All"
+      ],
+      "lastVerified": "2025-08-01T00:00:00Z",
+      "order": 3,
+      "isActive": true
+    },
+    {
+      "title": "Alberta Criminal Practice Note",
+      "type": "court_rule",
+      "jurisdiction": "alberta",
+      "url": "https://albertacourts.ca/pc/resources/practice-notes/criminal-practice-note",
+      "summary": "These are rules and procedures specific to how criminal cases are handled in Alberta's Provincial Court.",
+      "relevantSections": [
+        "All"
+      ],
+      "lastVerified": "2025-08-01T00:00:00Z",
+      "order": 4,
+      "isActive": true
+    }
+  ],
+  "commonScenarios": [
+    {
+      "title": "Charged with Impaired Driving (DUI)",
+      "description": "You were pulled over by police and failed a breathalyzer test. You've been charged with driving over the legal limit and your license has been suspended.",
+      "complexity": "complex",
+      "urgency": "high",
+      "selfHelpPossible": false,
+      "estimatedCost": "$5,000-$15,000+",
+      "timeframe": "6-18 months",
+      "order": 1,
+      "isActive": true
+    },
+    {
+      "title": "Charged with Simple Assault",
+      "description": "You got into a fight or physical argument and are now charged with assault. The police may have put a 'no contact' order in place.",
+      "complexity": "moderate",
+      "urgency": "high",
+      "selfHelpPossible": false,
+      "estimatedCost": "$2,500-$10,000+",
+      "timeframe": "4-12 months",
+      "order": 2,
+      "isActive": true
+    },
+    {
+      "title": "Charged with Shoplifting (Theft Under $5000)",
+      "description": "You were caught taking something from a store without paying. You were given a document with a court date and told not to return to the store.",
+      "complexity": "moderate",
+      "urgency": "medium",
+      "selfHelpPossible": false,
+      "estimatedCost": "$1,500-$5,000",
+      "timeframe": "3-9 months",
+      "order": 3,
+      "isActive": true
+    },
+    {
+      "title": "Charged with Domestic Assault",
+      "description": "Police were called for a dispute with your partner or family member. You've been charged and ordered not to have contact or return home.",
+      "complexity": "complex",
+      "urgency": "emergency",
+      "selfHelpPossible": false,
+      "estimatedCost": "$4,000-$15,000+",
+      "timeframe": "6-18 months",
+      "order": 4,
+      "isActive": true
+    },
+    {
+      "title": "Charged with Breaching Conditions",
+      "description": "You were on bail or probation and police allege you broke one of your rules, like missing curfew or contacting someone you weren't supposed to.",
+      "complexity": "moderate",
+      "urgency": "high",
+      "selfHelpPossible": false,
+      "estimatedCost": "$2,000-$7,500",
+      "timeframe": "3-9 months",
+      "order": 5,
+      "isActive": true
+    },
+    {
+      "title": "Being Investigated by Police",
+      "description": "The police have called you or left a message asking you to come to the station to 'talk' about an incident. You have not been charged yet.",
+      "complexity": "moderate",
+      "urgency": "high",
+      "selfHelpPossible": false,
+      "estimatedCost": "$500-$2,000 (for initial advice)",
+      "timeframe": "Immediate",
+      "order": 6,
+      "isActive": true
+    }
+  ],
+  "selfHelpResources": [
+    {
+      "title": "Legal Aid Alberta",
+      "type": "guide",
+      "description": "Provides legal representation and advice to low-income Albertans. You can apply for a lawyer or get free advice from Duty Counsel.",
+      "downloadUrl": null,
+      "externalUrl": "https://www.legalaid.ab.ca/",
+      "prerequisites": [
+        "Proof of low income."
+      ],
+      "difficulty": "beginner",
+      "order": 1,
+      "isActive": true
+    },
+    {
+      "title": "Duty Counsel (at Court)",
+      "type": "guide",
+      "description": "Free lawyers at the courthouse who can help you with your first appearance, speak to the Crown for you, and give advice, regardless of your income.",
+      "downloadUrl": null,
+      "externalUrl": "https://www.legalaid.ab.ca/services/criminal-law/duty-counsel/",
+      "prerequisites": [
+        "Be at the courthouse on your scheduled date."
+      ],
+      "difficulty": "beginner",
+      "order": 2,
+      "isActive": true
+    },
+    {
+      "title": "Student Legal Assistance (Calgary)",
+      "type": "guide",
+      "description": "Law students supervised by lawyers provide free legal information and representation for certain minor criminal matters to low-income individuals in Calgary.",
+      "downloadUrl": null,
+      "externalUrl": "https://slacalgary.ca/",
+      "prerequisites": [
+        "Meet their low-income guidelines.",
+        "Live in the Calgary area."
+      ],
+      "difficulty": "beginner",
+      "order": 3,
+      "isActive": true
+    },
+    {
+      "title": "Student Legal Services of Edmonton",
+      "type": "guide",
+      "description": "Law students supervised by lawyers provide free legal services for some minor criminal charges to low-income individuals in the Edmonton area.",
+      "downloadUrl": null,
+      "externalUrl": "https://www.slsedmonton.com/criminal-law",
+      "prerequisites": [
+        "Meet their low-income guidelines.",
+        "Live in the Edmonton area."
+      ],
+      "difficulty": "beginner",
+      "order": 4,
+      "isActive": true
+    },
+    {
+      "title": "Applying for a Record Suspension (Pardon)",
+      "type": "guide",
+      "description": "After you have completed your sentence and waited a specific period, you can apply to have your criminal record kept separate from other records.",
+      "downloadUrl": null,
+      "externalUrl": "https://www.canada.ca/en/parole-board/services/record-suspensions.html",
+      "prerequisites": [
+        "Completed entire sentence (jail, probation, fines).",
+        "Waited the required time (5 or 10 years)."
+      ],
+      "difficulty": "intermediate",
+      "order": 5,
+      "isActive": true
+    }
+  ],
+  "decisionNodes": [
+    {
+      "question": "Have you been charged with a crime, or are you currently under investigation by police?",
+      "type": "question",
+      "options": [
+        {
+          "text": "Yes, I have been charged or am being investigated.",
+          "nextNodeId": "2",
+          "outcome": null
+        },
+        {
+          "text": "No, I am a victim or witness to a crime.",
+          "nextNodeId": null,
+          "outcome": {
+            "recommendation": "self_help",
+            "explanation": "This section is for people accused of crimes. As a victim or witness, your role is different. You may want to contact police or a support service.",
+            "nextSteps": [
+              "Contact your local police service to report the crime if you haven't already.",
+              "Search online for 'Alberta Victim Services' to find support and information.",
+              "The Crown prosecutor's office may contact you if you are needed as a witness."
+            ]
+          }
+        }
+      ],
+      "order": 1,
+      "isActive": true,
+      "nodeId": "node_1"
+    },
+    {
+      "question": "Are you currently under arrest or in police custody?",
+      "type": "question",
+      "options": [
+        {
+          "text": "Yes",
+          "nextNodeId": null,
+          "outcome": {
+            "recommendation": "urgent_lawyer",
+            "explanation": "This is an emergency. You need to exercise your rights immediately and get legal advice before you say or do anything else.",
+            "nextSteps": [
+              "Clearly state: 'I wish to remain silent.'",
+              "Clearly state: 'I want to speak with my lawyer.'",
+              "Do not answer questions or talk about the case with anyone until you speak to a lawyer.",
+              "If you don't have a lawyer, ask to call the free 24/7 duty counsel service from Legal Aid."
+            ]
+          }
+        },
+        {
+          "text": "No",
+          "nextNodeId": "3",
+          "outcome": null
+        }
+      ],
+      "order": 2,
+      "isActive": true,
+      "nodeId": "node_2"
+    },
+    {
+      "question": "Have you been given a document with a court date (e.g., an Appearance Notice or a bail release form)?",
+      "type": "question",
+      "options": [
+        {
+          "text": "Yes, I have a court date.",
+          "nextNodeId": "4",
+          "outcome": null
+        },
+        {
+          "text": "No, police just want to 'talk' or are investigating.",
+          "nextNodeId": null,
+          "outcome": {
+            "recommendation": "lawyer_consultation",
+            "explanation": "It is critical to get legal advice before speaking with police, even if you are not charged. A lawyer can advise you on your rights and may be able to speak to police for you.",
+            "nextSteps": [
+              "Do not go talk to the police without first consulting a lawyer.",
+              "Contact a private criminal defence lawyer for a consultation.",
+              "Follow the lawyer's advice exactly."
+            ]
+          }
+        }
+      ],
+      "order": 3,
+      "isActive": true,
+      "nodeId": "node_3"
+    },
+    {
+      "question": "Based on your income, do you believe you can afford to hire a private lawyer? (This can cost several thousand dollars or more).",
+      "type": "question",
+      "options": [
+        {
+          "text": "Yes, I can likely afford a lawyer.",
+          "nextNodeId": null,
+          "outcome": {
+            "recommendation": "lawyer_consultation",
+            "explanation": "Since you have the means, you should hire a private defence lawyer. They can manage your case from start to finish and provide a full defence.",
+            "nextSteps": [
+              "Find and hire a criminal defence lawyer immediately.",
+              "Provide your lawyer with all documents you received from the police.",
+              "Do not miss your first court appearance. Your lawyer will advise if they can go for you."
+            ]
+          }
+        },
+        {
+          "text": "No, I cannot afford a lawyer.",
+          "nextNodeId": null,
+          "outcome": {
+            "recommendation": "legal_aid",
+            "explanation": "You should apply for a government-funded lawyer through Legal Aid Alberta. Also, free 'Duty Counsel' lawyers are at the courthouse to help you on your first appearance.",
+            "nextSteps": [
+              "Go to the Legal Aid Alberta website and start an application.",
+              "Make sure you attend your first court date. Arrive early.",
+              "At the courthouse, find the Duty Counsel office and ask for their help."
+            ]
+          }
+        }
+      ],
+      "order": 4,
+      "isActive": true,
+      "nodeId": "node_4"
+    }
+  ]
+}
