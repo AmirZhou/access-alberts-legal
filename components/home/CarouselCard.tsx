@@ -69,29 +69,28 @@ export const CarouselCard: React.FC<CarouselCardProps> = ({
     >
       <YStack flex={1} position="relative">
         <Image
-          source={{ uri: imageUrl }}
+          source={typeof imageUrl === 'string' ? { uri: imageUrl } : imageUrl}
           width="100%"
           height="100%"
           resizeMode="cover"
           backgroundColor="$color3"
         />
         
-        {/* Gradient overlay for better text contrast */}
+        {/* Modern overlay with enhanced readability */}
         <YStack
           position="absolute"
           bottom={0}
           left={0}
           right={0}
-          backgroundColor="$backgroundStrong"
-          opacity={0.9}
+          backgroundColor="rgba(0,0,0,0.75)"
           padding={overlayPadding}
           borderBottomLeftRadius={borderRadius}
           borderBottomRightRadius={borderRadius}
         >
           <Text
-            color="$color12"
+            color="white"
             fontSize={titleSize}
-            fontWeight="700"
+            fontWeight="600"
             textAlign="center"
             numberOfLines={2}
             lineHeight={titleSize}

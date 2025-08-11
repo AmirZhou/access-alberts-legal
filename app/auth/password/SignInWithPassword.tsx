@@ -62,7 +62,7 @@ export function SignInWithPassword({
         onPress={() => {
           setFlow(flow === "signIn" ? "signUp" : "signIn");
         }}
-        marginTop="$2"
+        marginTop="$3"
       >
         {flow === "signIn"
           ? "Don't have an account? Sign up"
@@ -73,7 +73,7 @@ export function SignInWithPassword({
           onPress={handlePasswordReset}
           size="$3"
           chromeless
-          marginTop="$1"
+          marginTop="$2"
         >
           Forgot your password?
         </Button>

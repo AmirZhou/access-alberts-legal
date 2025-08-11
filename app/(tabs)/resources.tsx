@@ -424,11 +424,6 @@ function ResourcesScreenContent() {
         }
       >
         <YStack padding="$4" gap="$4">
-          {/* Subtitle */}
-          <Text fontSize="$3" color="$gray10">
-            Find legal help, forms, guides, and services across Alberta
-          </Text>
-
           {/* Search Input */}
           <XStack alignItems="center" gap="$2">
             <View flex={1} position="relative">

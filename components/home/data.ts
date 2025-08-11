@@ -5,19 +5,19 @@ export const quickAccessData: QuickAccessItem[] = [
   {
     id: 'legal-aid',
     title: 'Legal Aid',
-    imageUrl: 'https://example.com/legal-aid.jpg',
+    imageUrl: require('../../assets/images/carousel/legal-aid.jpg'),
     route: '/legal-aid'
   },
   {
     id: 'family-law',
     title: 'Family Law',
-    imageUrl: 'https://example.com/family-law.jpg',
+    imageUrl: require('../../assets/images/carousel/family-law.jpg.webp'),
     route: '/family-law'
   },
   {
     id: 'immigration',
     title: 'Immigration',
-    imageUrl: 'https://example.com/immigration.jpg',
+    imageUrl: require('../../assets/images/carousel/immigration.png'),
     route: '/immigration'
   }
 ];
