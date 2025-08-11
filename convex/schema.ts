@@ -394,7 +394,9 @@ export default defineSchema({
     .index("by_legal_aid", ["acceptsLegalAid"])
     .index("by_rating", ["rating"])
     .index("by_active", ["isActive"])
-    .index("by_primary_specialization", ["primarySpecializationId"]),
+    .index("by_primary_specialization", ["primarySpecializationId"])
+    .index("by_legal_aid_and_active", ["acceptsLegalAid", "isActive"])
+    .index("by_active_and_rating", ["isActive", "rating"]),
 
   legalAidServices: defineTable({
     name: v.string(),

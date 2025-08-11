@@ -5,15 +5,19 @@ import { useQuery } from 'convex/react';
 import { useAuthActions } from '@convex-dev/auth/react';
 import { useRouter } from 'expo-router';
 import { api } from '@/convex/_generated/api';
+import type { Doc } from '@/convex/_generated/dataModel';
 import { Ionicons } from '@expo/vector-icons';
 import ErrorBoundary, { useErrorHandler } from '@/components/ErrorBoundary';
 
 function ProfileScreenContent() {
-  const viewer = useQuery(api.users.viewer);
+  const currentUser = useQuery(api.users.getCurrentUser);
   const { signOut } = useAuthActions();
   const router = useRouter();
   const [isSigningOut, setIsSigningOut] = useState(false);
   const handleError = useErrorHandler();
+  
+  // Type-safe user data with extended fields
+  const user: Doc<"users"> | null | undefined = currentUser;
 
   const handleSignOut = async () => {
     try {
@@ -29,7 +33,7 @@ function ProfileScreenContent() {
   };
 
   // Show loading state while fetching user data
-  if (viewer === undefined) {
+  if (user === undefined) {
     return (
       <View flex={1} justifyContent="center" alignItems="center" backgroundColor="$background">
         <YStack gap="$4" alignItems="center">
@@ -41,11 +45,14 @@ function ProfileScreenContent() {
   }
 
   // Handle case where user data is not available
-  if (!viewer) {
+  if (!user) {
     return (
       <View flex={1} justifyContent="center" alignItems="center" backgroundColor="$background">
         <YStack gap="$4" alignItems="center">
           <Text fontSize="$5" color="$red10">Unable to load profile</Text>
+          <Text fontSize="$3" color="$gray10" textAlign="center" paddingHorizontal="$4">
+            Please sign in to view your profile
+          </Text>
           <Button onPress={() => router.replace('/')}>
             Return to Login
           </Button>
@@ -53,6 +60,35 @@ function ProfileScreenContent() {
       </View>
     );
   }
+  
+  // Helper function to get display name
+  const getDisplayName = (): string => {
+    if (user.firstName && user.lastName) {
+      return `${user.firstName} ${user.lastName}`;
+    }
+    if (user.name) {
+      return user.name;
+    }
+    if (user.firstName) {
+      return user.firstName;
+    }
+    return 'User';
+  };
+  
+  // Helper function to get user role display
+  const getRoleDisplay = (): string => {
+    switch (user.role) {
+      case 'legal_professional':
+        return 'Legal Professional';
+      case 'admin':
+        return 'Administrator';
+      case 'support_staff':
+        return 'Support Staff';
+      case 'client':
+      default:
+        return 'Client';
+    }
+  };
 
   return (
     <View flex={1} backgroundColor="$background">
@@ -71,34 +107,43 @@ function ProfileScreenContent() {
           >
             <Card.Header>
               <YStack gap="$4" alignItems="center" padding="$4">
-                {/* Avatar placeholder */}
+                {/* Avatar with extended user data */}
                 <Avatar circular size="$10">
                   <Avatar.Image 
-                    src={viewer.image || undefined}
+                    src={user.image || undefined}
                   />
                   <Avatar.Fallback backgroundColor="$blue10">
-                    <Ionicons 
-                      name="person" 
-                      size={40} 
-                      color="white" 
-                    />
+                    <Text fontSize="$5" color="white" fontWeight="bold">
+                      {getDisplayName().charAt(0).toUpperCase()}
+                    </Text>
                   </Avatar.Fallback>
                 </Avatar>
 
-                {/* User Details */}
+                {/* Enhanced User Details with Extended Fields */}
                 <YStack gap="$2" alignItems="center">
                   <Text fontSize="$6" fontWeight="bold" color="$color">
-                    {viewer.name || 'User'}
+                    {getDisplayName()}
                   </Text>
                   <Text fontSize="$4" color="$gray10">
-                    {viewer.email || 'No email'}
+                    {user.email || 'No email provided'}
                   </Text>
+                  <Text fontSize="$3" color="$gray9" backgroundColor="$gray2" paddingHorizontal="$3" paddingVertical="$1" borderRadius="$2">
+                    {getRoleDisplay()}
+                  </Text>
+                  {user.location && (
+                    <XStack gap="$1" alignItems="center">
+                      <Ionicons name="location-outline" size={14} color="gray" />
+                      <Text fontSize="$3" color="$gray10">
+                        {user.location.city}, {user.location.province}
+                      </Text>
+                    </XStack>
+                  )}
                 </YStack>
               </YStack>
             </Card.Header>
           </Card>
 
-          {/* Account Section */}
+          {/* Account Section with Extended User Info */}
           <YStack gap="$3">
             <Text fontSize="$4" fontWeight="600" color="$color" marginLeft="$2">
               Account
@@ -112,7 +157,9 @@ function ProfileScreenContent() {
                   </View>
                   <YStack flex={1}>
                     <Text fontSize="$4" fontWeight="500" color="$color">Personal Information</Text>
-                    <Text fontSize="$3" color="$gray10">Manage your profile details</Text>
+                    <Text fontSize="$3" color="$gray10">
+                      {user.firstName || user.lastName ? 'Profile completed' : 'Complete your profile'}
+                    </Text>
                   </YStack>
                   <Ionicons name="chevron-forward" size={16} color="gray" />
                 </XStack>
@@ -125,7 +172,24 @@ function ProfileScreenContent() {
                   </View>
                   <YStack flex={1}>
                     <Text fontSize="$4" fontWeight="500" color="$color">Security & Privacy</Text>
-                    <Text fontSize="$3" color="$gray10">Password and privacy settings</Text>
+                    <Text fontSize="$3" color="$gray10">
+                      {user.privacyConsent ? 'Privacy settings configured' : 'Review privacy settings'}
+                    </Text>
+                  </YStack>
+                  <Ionicons name="chevron-forward" size={16} color="gray" />
+                </XStack>
+                
+                <Separator />
+                
+                <XStack alignItems="center" gap="$3" padding="$4" pressStyle={{ backgroundColor: "$gray2" }}>
+                  <View backgroundColor="$purple2" padding="$2" borderRadius="$3">
+                    <Ionicons name="heart-outline" size={20} color="#8b5cf6" />
+                  </View>
+                  <YStack flex={1}>
+                    <Text fontSize="$4" fontWeight="500" color="$color">Legal Interests</Text>
+                    <Text fontSize="$3" color="$gray10">
+                      {user.legalInterests?.length ? `${user.legalInterests.length} areas selected` : 'Set your interests'}
+                    </Text>
                   </YStack>
                   <Ionicons name="chevron-forward" size={16} color="gray" />
                 </XStack>
@@ -147,7 +211,9 @@ function ProfileScreenContent() {
                   </View>
                   <YStack flex={1}>
                     <Text fontSize="$4" fontWeight="500" color="$color">Notifications</Text>
-                    <Text fontSize="$3" color="$gray10">Manage alerts and updates</Text>
+                    <Text fontSize="$3" color="$gray10">
+                      {user.notificationPreferences?.email ? 'Email alerts enabled' : 'Configure notifications'}
+                    </Text>
                   </YStack>
                   <Ionicons name="chevron-forward" size={16} color="gray" />
                 </XStack>
@@ -160,7 +226,9 @@ function ProfileScreenContent() {
                   </View>
                   <YStack flex={1}>
                     <Text fontSize="$4" fontWeight="500" color="$color">Language & Region</Text>
-                    <Text fontSize="$3" color="$gray10">English (Canada)</Text>
+                    <Text fontSize="$3" color="$gray10">
+                      {user.preferredLanguages?.[0] || 'English (Canada)'}
+                    </Text>
                   </YStack>
                   <Ionicons name="chevron-forward" size={16} color="gray" />
                 </XStack>
@@ -169,11 +237,13 @@ function ProfileScreenContent() {
                 
                 <XStack alignItems="center" gap="$3" padding="$4" pressStyle={{ backgroundColor: "$gray2" }}>
                   <View backgroundColor="$gray3" padding="$2" borderRadius="$3">
-                    <Ionicons name="moon-outline" size={20} color="#6b7280" />
+                    <Ionicons name="locate-outline" size={20} color="#6b7280" />
                   </View>
                   <YStack flex={1}>
-                    <Text fontSize="$4" fontWeight="500" color="$color">Appearance</Text>
-                    <Text fontSize="$3" color="$gray10">Theme and display options</Text>
+                    <Text fontSize="$4" fontWeight="500" color="$color">Search Radius</Text>
+                    <Text fontSize="$3" color="$gray10">
+                      {user.searchRadius ? `${user.searchRadius} km` : 'Set search area'}
+                    </Text>
                   </YStack>
                   <Ionicons name="chevron-forward" size={16} color="gray" />
                 </XStack>
