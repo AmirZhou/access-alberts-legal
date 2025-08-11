@@ -26,6 +26,9 @@ import type * as data_immigrationSpecialtyLawyers from "../data/immigrationSpeci
 import type * as data_legalAidAlbertaOffices from "../data/legalAidAlbertaOffices.js";
 import type * as http from "../http.js";
 import type * as importChildTables from "../importChildTables.js";
+import type * as lawyers from "../lawyers.js";
+import type * as legalAidServices from "../legalAidServices.js";
+import type * as legalAreaDetails from "../legalAreaDetails.js";
 import type * as lib_auth from "../lib/auth.js";
 import type * as otp_ResendOTP from "../otp/ResendOTP.js";
 import type * as otp_TwilioOTP from "../otp/TwilioOTP.js";
@@ -33,6 +36,7 @@ import type * as otp_TwilioSDK from "../otp/TwilioSDK.js";
 import type * as otp_VerificationCodeEmail from "../otp/VerificationCodeEmail.js";
 import type * as passwordReset_PasswordResetEmail from "../passwordReset/PasswordResetEmail.js";
 import type * as passwordReset_ResendOTPPasswordReset from "../passwordReset/ResendOTPPasswordReset.js";
+import type * as users from "../users.js";
 
 /**
  * A utility for referencing Convex functions in your app's API.
@@ -56,6 +60,9 @@ declare const fullApi: ApiFromModules<{
   "data/legalAidAlbertaOffices": typeof data_legalAidAlbertaOffices;
   http: typeof http;
   importChildTables: typeof importChildTables;
+  lawyers: typeof lawyers;
+  legalAidServices: typeof legalAidServices;
+  legalAreaDetails: typeof legalAreaDetails;
   "lib/auth": typeof lib_auth;
   "otp/ResendOTP": typeof otp_ResendOTP;
   "otp/TwilioOTP": typeof otp_TwilioOTP;
@@ -63,6 +70,7 @@ declare const fullApi: ApiFromModules<{
   "otp/VerificationCodeEmail": typeof otp_VerificationCodeEmail;
   "passwordReset/PasswordResetEmail": typeof passwordReset_PasswordResetEmail;
   "passwordReset/ResendOTPPasswordReset": typeof passwordReset_ResendOTPPasswordReset;
+  users: typeof users;
 }>;
 export declare const api: FilterApi<
   typeof fullApi,
