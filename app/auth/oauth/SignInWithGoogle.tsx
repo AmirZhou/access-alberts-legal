@@ -5,6 +5,7 @@ import { Button, XStack, Image, Text } from "tamagui";
 import { makeRedirectUri } from "expo-auth-session";
 import { openAuthSessionAsync } from "expo-web-browser";
 import { Platform } from "react-native";
+import { LoadingOverlay } from "../../../components/ui/LoadingOverlay";
 
 // Use environment variables for redirect URLs
 const getRedirectUrl = () => {
@@ -17,9 +18,11 @@ const getRedirectUrl = () => {
 export function SignInWithGoogle() {
   const { signIn } = useAuthActions();
   const [submitting, setSubmitting] = useState(false);
+  const [loadingMessage, setLoadingMessage] = useState("Signing you in...");
 
   const handleSignIn = async () => {
     setSubmitting(true);
+    setLoadingMessage("Connecting to Google...");
     
     // Use environment-based redirect URL
     const redirectTo = getRedirectUrl();
@@ -34,13 +37,18 @@ export function SignInWithGoogle() {
         return; // Web handles redirect automatically
       }
       
+      setLoadingMessage("Opening Google sign-in...");
+      
       // Mobile: Open auth session with proper redirect handling
       const result = await openAuthSessionAsync(redirect!.toString(), redirectTo);
       
       if (result.type === "success") {
+        setLoadingMessage("Completing sign-in...");
         const { url } = result;
         const code = new URL(url).searchParams.get("code")!;
         await signIn("google", { code });
+        setLoadingMessage("Taking you to the app...");
+        // Keep overlay visible during navigation
       } else {
         setSubmitting(false);
       }
@@ -51,25 +59,28 @@ export function SignInWithGoogle() {
   };
 
   return (
-    <Button
-      size="$4"
-      themeInverse
-      onPress={handleSignIn}
-      disabled={submitting}
-      disabledStyle={{ opacity: 0.5 }}
-      height="$5"
-      width="100%"
-      fontSize="$4"
-      fontWeight="$6"
-    >
-      <XStack alignItems="center" gap="$2">
-        <Image
-          source={require("../../../assets/images/google-icon.png")}
-          width={20}
-          height={20}
-        />
-        <Text>Continue with Google</Text>
-      </XStack>
-    </Button>
+    <>
+      <LoadingOverlay visible={submitting} message={loadingMessage} />
+      <Button
+        size="$4"
+        themeInverse
+        onPress={handleSignIn}
+        disabled={submitting}
+        disabledStyle={{ opacity: 0.5 }}
+        height="$5"
+        width="100%"
+        fontSize="$4"
+        fontWeight="$6"
+      >
+        <XStack alignItems="center" gap="$2">
+          <Image
+            source={require("../../../assets/images/google-icon.png")}
+            width={20}
+            height={20}
+          />
+          <Text>Continue with Google</Text>
+        </XStack>
+      </Button>
+    </>
   );
 }
