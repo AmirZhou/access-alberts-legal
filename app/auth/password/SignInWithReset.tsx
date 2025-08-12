@@ -2,7 +2,7 @@ import { useAuthActions } from "@convex-dev/auth/dist/react";
 import { useToastController } from "@tamagui/toast";
 import { useState } from "react";
 import { SignInWithEmailCode } from "../otp/email/SignInWithEmailCode";
-import { Button, Form, H2, Input, Label, Text, View } from "tamagui";
+import { Button, Form, H2, H3, Input, Label, Text, View, YStack } from "tamagui";
 import { SignInWithPassword } from "./SignInWithPassword";
 
 export function SignInWithReset() {
@@ -61,40 +61,46 @@ function ResetPasswordWithEmailCode({
     });
   };
   return step === "forgot" ? (
-    <>
-      <H2>Send password reset code</H2>
+    <YStack gap="$3">
+      <Text fontSize="$5" fontWeight="$6">Send password reset code</Text>
       <SignInWithEmailCode
         handleCodeSent={(email) => setStep({ email })}
         provider={provider}
         providerOptions={{ flow: "reset" }}
-      ></SignInWithEmailCode>
-      <Button onPress={handleCancel}>Cancel</Button>
-    </>
+      />
+      <Button onPress={handleCancel} size="$4">Cancel</Button>
+    </YStack>
   ) : (
-    <>
-      <H2>Check your email</H2>
-      <Text>
+    <YStack gap="$3">
+      <Text fontSize="$5" fontWeight="$6">Check your email</Text>
+      <Text fontSize="$3" color="$gray11">
         Enter the 8-digit code we sent to your email address and choose a new
         password.
       </Text>
-      <Form className="flex flex-col" onSubmit={handleSubmit}>
-        <Label>Code</Label>
-        <Input value={code} onChangeText={setCode} />
-        <Label>New Password</Label>
-        <Input
-          value={newPassword}
-          onChangeText={setNewPassword}
-          autoComplete="new-password"
-          autoCapitalize="none"
-          secureTextEntry={true}
-        />
+      <Form gap="$3" onSubmit={handleSubmit}>
+        <YStack gap="$2">
+          <Label>Code</Label>
+          <Input value={code} onChangeText={setCode} height="$5" fontSize="$4" />
+        </YStack>
+        <YStack gap="$2">
+          <Label>New Password</Label>
+          <Input
+            value={newPassword}
+            onChangeText={setNewPassword}
+            autoComplete="new-password"
+            autoCapitalize="none"
+            secureTextEntry={true}
+            height="$5"
+            fontSize="$4"
+          />
+        </YStack>
         <Form.Trigger asChild>
-          <Button themeInverse disabled={submitting} marginTop="$4">
+          <Button themeInverse disabled={submitting} marginTop="$2" height="$5" fontSize="$4" fontWeight="$6">
             Continue
           </Button>
         </Form.Trigger>
-        <Button onPress={() => setStep("forgot")}>Cancel</Button>
+        <Button onPress={() => setStep("forgot")} size="$4">Cancel</Button>
       </Form>
-    </>
+    </YStack>
   );
 }
