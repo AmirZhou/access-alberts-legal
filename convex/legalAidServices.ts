@@ -262,3 +262,47 @@ export const toggleServiceFavorite = mutation({
     }
   },
 });
+
+/**
+ * Check if a service is favorited by the current user
+ */
+export const isServiceFavorited = query({
+  args: { serviceId: v.id("legalAidServices") },
+  handler: async (ctx, args) => {
+    const userId = await auth.getUserId(ctx);
+    
+    if (!userId) {
+      return false;
+    }
+
+    const favorite = await ctx.db
+      .query("userFavoriteServices")
+      .withIndex("by_user_and_service", (q) => 
+        q.eq("userId", userId).eq("serviceId", args.serviceId)
+      )
+      .first();
+
+    return favorite !== null;
+  },
+});
+
+/**
+ * Get all favorite service IDs for the current user (for efficient UI state management)
+ */
+export const getUserFavoriteServiceIds = query({
+  args: {},
+  handler: async (ctx) => {
+    const userId = await auth.getUserId(ctx);
+    
+    if (!userId) {
+      return [];
+    }
+
+    const favorites = await ctx.db
+      .query("userFavoriteServices")
+      .withIndex("by_user", (q) => q.eq("userId", userId))
+      .collect();
+
+    return favorites.map(fav => fav.serviceId);
+  },
+});

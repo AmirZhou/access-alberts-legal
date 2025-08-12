@@ -470,3 +470,24 @@ export const isLawyerFavorited = query({
     return !!favorite;
   },
 });
+
+/**
+ * Get all favorite lawyer IDs for the current user (for efficient UI state management)
+ */
+export const getUserFavoriteLawyerIds = query({
+  args: {},
+  handler: async (ctx) => {
+    const userId = await auth.getUserId(ctx);
+    
+    if (!userId) {
+      return [];
+    }
+
+    const favorites = await ctx.db
+      .query("userFavoriteLawyers")
+      .withIndex("by_user", (q) => q.eq("userId", userId))
+      .collect();
+
+    return favorites.map(fav => fav.lawyerId);
+  },
+});

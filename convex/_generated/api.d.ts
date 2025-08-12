@@ -29,6 +29,7 @@ import type * as importChildTables from "../importChildTables.js";
 import type * as lawyers from "../lawyers.js";
 import type * as legalAidServices from "../legalAidServices.js";
 import type * as legalAreaDetails from "../legalAreaDetails.js";
+import type * as legalAreaFavorites from "../legalAreaFavorites.js";
 import type * as lib_auth from "../lib/auth.js";
 import type * as otp_ResendOTP from "../otp/ResendOTP.js";
 import type * as otp_TwilioOTP from "../otp/TwilioOTP.js";
@@ -63,6 +64,7 @@ declare const fullApi: ApiFromModules<{
   lawyers: typeof lawyers;
   legalAidServices: typeof legalAidServices;
   legalAreaDetails: typeof legalAreaDetails;
+  legalAreaFavorites: typeof legalAreaFavorites;
   "lib/auth": typeof lib_auth;
   "otp/ResendOTP": typeof otp_ResendOTP;
   "otp/TwilioOTP": typeof otp_TwilioOTP;

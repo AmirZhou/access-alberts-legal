@@ -12,7 +12,7 @@ import {
   Spinner,
   Tabs
 } from 'tamagui';
-import { usePaginatedQuery, useMutation } from 'convex/react';
+import { usePaginatedQuery, useMutation, useQuery } from 'convex/react';
 import { api } from '@/convex/_generated/api';
 import type { Doc, Id } from '@/convex/_generated/dataModel';
 import { Ionicons } from '@expo/vector-icons';
@@ -102,6 +102,10 @@ function ResourcesScreenContent() {
         },
     { initialNumItems: 10 }
   );
+
+  // Favorite queries for efficient UI state management
+  const favoriteLawyerIds = useQuery(api.lawyers.getUserFavoriteLawyerIds, {}) || [];
+  const favoriteServiceIds = useQuery(api.legalAidServices.getUserFavoriteServiceIds, {}) || [];
 
   // Mutations
   const toggleLawyerFavorite = useMutation(api.lawyers.toggleLawyerFavorite);
@@ -382,6 +386,7 @@ function ResourcesScreenContent() {
                     onEmail={handleLawyerEmail}
                     onWebsite={handleLawyerWebsite}
                     onToggleFavorite={handleToggleLawyerFavorite}
+                    isFavorited={favoriteLawyerIds.includes(lawyer._id)}
                   />
                 ))
               ) : (
@@ -393,6 +398,7 @@ function ResourcesScreenContent() {
                     onEmail={handleServiceEmail}
                     onWebsite={handleServiceWebsite}
                     onToggleFavorite={handleToggleServiceFavorite}
+                    isFavorited={favoriteServiceIds.includes(service._id)}
                   />
                 ))
               )}
