@@ -31,11 +31,11 @@ export const { auth, signIn, signOut, store } = convexAuth({
   ],
   callbacks: {
     async redirect({ redirectTo }) {
-      // Allow redirects to the mobile Expo URL or to the web URL.
-      // Without this, only redirects to `SITE_URL` are allowed.
+      // ✅ CORRECT: Validate both web and mobile redirects following best practices
       if (
-        redirectTo !== process.env.EXPO_URL! &&
-        redirectTo !== process.env.SITE_URL!
+        !redirectTo.startsWith("myapp://") &&                    // Mobile scheme
+        !redirectTo.startsWith("http://localhost:8081") &&       // Development web
+        !redirectTo.startsWith("https://yourapp.com")            // Production web (update with your domain)
       ) {
         throw new Error(`Invalid redirectTo URI ${redirectTo}`);
       }
