@@ -6,12 +6,12 @@ import { makeRedirectUri } from "expo-auth-session";
 import { openAuthSessionAsync } from "expo-web-browser";
 import { Platform } from "react-native";
 
-// ✅ CORRECT: Platform-specific redirect URLs following best practices
+// Use environment variables for redirect URLs
 const getRedirectUrl = () => {
   if (Platform.OS === "web") {
-    return __DEV__ ? "http://localhost:8081" : "https://yourapp.com";
+    return process.env.SITE_URL || "http://localhost:8081";
   }
-  return "myapp://auth";
+  return process.env.EXPO_URL || "myapp://";
 };
 
 export function SignInWithGoogle() {
@@ -21,7 +21,7 @@ export function SignInWithGoogle() {
   const handleSignIn = async () => {
     setSubmitting(true);
     
-    // ✅ CORRECT: Use platform-specific redirect URL
+    // Use environment-based redirect URL
     const redirectTo = getRedirectUrl();
     console.log('Using redirectTo:', redirectTo);
     
