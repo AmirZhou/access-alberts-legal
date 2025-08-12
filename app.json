@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "expo-convex-auth",
+    "name": "Access Alberta Legal",
     "slug": "expo-convex-auth",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/aal-logo2x-gradient1x.png",
     "scheme": "myapp",
     "userInterfaceStyle": "automatic",
     "splash": {
@@ -18,7 +18,7 @@
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#1e3a8a"
       },
       "package": "com.amirzhou.expoconvexauth"
     },
