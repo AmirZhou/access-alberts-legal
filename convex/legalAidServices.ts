@@ -7,9 +7,10 @@
  * - Following lawyers.ts best practices
  */
 
-import { query } from "./_generated/server";
+import { query, mutation } from "./_generated/server";
 import { paginationOptsValidator } from "convex/server";
 import { v } from "convex/values";
+import { auth } from "./auth";
 
 // --- QUERIES ---
 
@@ -138,5 +139,126 @@ export const getEmergencyServices = query({
       .filter((q) => q.eq(q.field("isActive"), true))
       .order("desc")
       .paginate(args.paginationOpts);
+  },
+});
+
+/**
+ * Search services - client-side filtering (acceptable for 28 services)
+ */
+export const searchServices = query({
+  args: {
+    searchQuery: v.string(),
+    paginationOpts: paginationOptsValidator,
+    filters: v.optional(v.object({
+      isFree: v.optional(v.boolean()),
+      isEmergency: v.optional(v.boolean()),
+      city: v.optional(v.string()),
+    })),
+  },
+  handler: async (ctx, args) => {
+    const searchTerm = args.searchQuery.toLowerCase().trim();
+    if (searchTerm.length < 2) {
+      return { page: [], isDone: true, continueCursor: "" };
+    }
+
+    // Get all active services with filters
+    let query = ctx.db
+      .query("legalAidServices")
+      .withIndex("by_active", (q) => q.eq("isActive", true));
+
+    if (args.filters?.isFree !== undefined) {
+      query = query.filter((q) => q.eq(q.field("isFree"), args.filters!.isFree!));
+    }
+    if (args.filters?.isEmergency !== undefined) {
+      query = query.filter((q) => q.eq(q.field("isEmergency"), args.filters!.isEmergency!));
+    }
+    if (args.filters?.city) {
+      query = query.filter((q) => q.eq(q.field("location.city"), args.filters!.city!));
+    }
+
+    const allServices = await query.collect();
+
+    // Client-side search filtering (OK for small dataset)
+    const matchingServices = allServices.filter(service => {
+      const name = service.name?.toLowerCase() || '';
+      const description = service.description?.toLowerCase() || '';
+      return name.includes(searchTerm) || description.includes(searchTerm);
+    });
+
+    // Manual pagination
+    const startIndex = args.paginationOpts.cursor ? parseInt(args.paginationOpts.cursor) : 0;
+    const endIndex = startIndex + args.paginationOpts.numItems;
+    const page = matchingServices.slice(startIndex, endIndex);
+    
+    return {
+      page,
+      isDone: endIndex >= matchingServices.length,
+      continueCursor: endIndex < matchingServices.length ? endIndex.toString() : "",
+    };
+  },
+});
+
+// --- MUTATIONS ---
+
+/**
+ * Track service interaction - stores in userSearchHistory table
+ */
+export const trackServiceInteraction = mutation({
+  args: {
+    serviceId: v.id("legalAidServices"),
+    interactionType: v.union(v.literal("phone_call"), v.literal("email"), v.literal("website")),
+    searchContext: v.optional(v.object({
+      searchQuery: v.optional(v.string()),
+    })),
+  },
+  handler: async (ctx, args) => {
+    const userId = await auth.getUserId(ctx);
+    if (!userId) return { success: true, timestamp: Date.now() };
+
+    // Store interaction in search history
+    await ctx.db.insert("userSearchHistory", {
+      userId,
+      searchQuery: args.searchContext?.searchQuery,
+      filters: {}, // Empty filters object as required by schema
+      searchedAt: Date.now(),
+      clickedServices: [args.serviceId],
+      resultsCount: 1,
+    });
+
+    return { success: true, timestamp: Date.now() };
+  },
+});
+
+/**
+ * Toggle service favorite - uses existing userFavoriteServices table
+ */
+export const toggleServiceFavorite = mutation({
+  args: {
+    serviceId: v.id("legalAidServices"),
+  },
+  handler: async (ctx, args) => {
+    const userId = await auth.getUserId(ctx);
+    if (!userId) {
+      throw new Error("Authentication required");
+    }
+
+    const existingFavorite = await ctx.db
+      .query("userFavoriteServices")
+      .withIndex("by_user_and_service", (q) => 
+        q.eq("userId", userId).eq("serviceId", args.serviceId)
+      )
+      .first();
+
+    if (existingFavorite) {
+      await ctx.db.delete(existingFavorite._id);
+      return { action: "removed", timestamp: Date.now() };
+    } else {
+      await ctx.db.insert("userFavoriteServices", {
+        userId,
+        serviceId: args.serviceId,
+        addedAt: Date.now(),
+      });
+      return { action: "added", timestamp: Date.now() };
+    }
   },
 });
