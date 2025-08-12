@@ -113,13 +113,19 @@ export const getLegalAreaWithDetails = query({
         .take(5) // Limited to 5 related areas
     ]);
 
-    // Get the actual related area documents (small, controlled set)
-    const relatedAreas = await Promise.all(
-      relatedAreaRelations.map(async (relation) => {
+    // Deduplicate related areas by ID
+    const seenAreaIds = new Set<string>();
+    const uniqueRelatedAreas = [];
+    
+    for (const relation of relatedAreaRelations) {
+      if (!seenAreaIds.has(relation.toAreaId)) {
+        seenAreaIds.add(relation.toAreaId);
         const relatedArea = await ctx.db.get(relation.toAreaId);
-        return relatedArea?.isActive ? relatedArea : null;
-      })
-    );
+        if (relatedArea?.isActive) {
+          uniqueRelatedAreas.push(relatedArea);
+        }
+      }
+    }
 
     return {
       area,
@@ -127,7 +133,7 @@ export const getLegalAreaWithDetails = query({
       commonScenarios,
       legalReferences,
       selfHelpResources,
-      relatedAreas: relatedAreas.filter(Boolean),
+      relatedAreas: uniqueRelatedAreas,
     };
   },
 });
@@ -163,18 +169,25 @@ export const getLegalAreaBasicDetails = query({
         .take(3) // Limited set
     ]);
 
-    const relatedAreas = await Promise.all(
-      relatedAreaRelations.map(async (relation) => {
+    // Deduplicate related areas by ID
+    const seenAreaIds = new Set<string>();
+    const uniqueRelatedAreas = [];
+    
+    for (const relation of relatedAreaRelations) {
+      if (!seenAreaIds.has(relation.toAreaId)) {
+        seenAreaIds.add(relation.toAreaId);
         const relatedArea = await ctx.db.get(relation.toAreaId);
-        return relatedArea?.isActive ? relatedArea : null;
-      })
-    );
+        if (relatedArea?.isActive) {
+          uniqueRelatedAreas.push(relatedArea);
+        }
+      }
+    }
 
     return {
       area,
       keyConsiderations: keyConsiderations.filter(k => k.isActive),
       commonScenarios: commonScenarios.filter(s => s.isActive),
-      relatedAreas: relatedAreas.filter(Boolean),
+      relatedAreas: uniqueRelatedAreas,
     };
   },
 });
