@@ -1,4 +1,4 @@
-import { View, YStack, Image, Text, XStack, H1, Paragraph, Button } from "tamagui";
+import { View, YStack, Image, Text, XStack, H1, Paragraph, Button, ScrollView } from "tamagui";
 import { SignInWithGoogle } from "../auth/oauth/SignInWithGoogle";
 import { SignInWithReset } from "../auth/password/SignInWithReset";
 import { Dimensions, Platform } from "react-native";
@@ -48,20 +48,15 @@ function HeaderSection() {
   );
 }
 
-// Authentication form container with accessibility features and visual grouping
+// Authentication form container
 function AuthenticationSection({ children }: { children: React.ReactNode }) {
   return (
     <YStack
       width="100%"
+      maxWidth={400}
       alignItems="stretch"
       gap="$4"
       paddingHorizontal="$4"
-      paddingVertical="$4"
-      backgroundColor="$gray2"
-      borderRadius="$4"
-      marginHorizontal="$4"
-      borderWidth={1}
-      borderColor="$gray4"
     >
       {children}
     </YStack>
@@ -74,6 +69,7 @@ function DividerSection() {
     <XStack
       alignItems="center"
       width="100%"
+      maxWidth={400}
       paddingVertical="$5"
       paddingHorizontal="$4"
     >
@@ -183,32 +179,39 @@ export function SignIn() {
       paddingTop={insets.top}
       paddingBottom={insets.bottom}
     >
-      <YStack 
-        flex={1} 
-        justifyContent="space-between" 
-        alignItems="center" 
+      <ScrollView 
+        flex={1}
+        showsVerticalScrollIndicator={false}
+        keyboardShouldPersistTaps="handled"
+        contentContainerStyle={{ minHeight: '100%' }}
       >
-        {/* Top section with header and form */}
-        <YStack flex={1} justifyContent="center" alignItems="center" gap="$2" width="100%">
+        <YStack 
+          flex={1}
+          alignItems="stretch" 
+          gap="$4"
+        >
           <HeaderSection />
           
-          <AuthenticationSection>
-            <SignInWithReset />
-          </AuthenticationSection>
-          
-          <DividerSection />
-          
-          <View 
-            width="100%" 
-            paddingHorizontal="$4"
-          >
-            <SignInWithGoogle />
-          </View>
-        </YStack>
+          <YStack width="100%" alignItems="center" gap="$4">
+            <AuthenticationSection>
+              <SignInWithReset />
+            </AuthenticationSection>
+            
+            <DividerSection />
+            
+            <View 
+              width="100%" 
+              maxWidth={400}
+              paddingHorizontal="$4"
+            >
+              <SignInWithGoogle />
+            </View>
+          </YStack>
 
-        {/* Footer with legal links */}
-        <FooterSection />
-      </YStack>
+          {/* Footer with legal links */}
+          <FooterSection />
+        </YStack>
+      </ScrollView>
     </View>
   );
 }
