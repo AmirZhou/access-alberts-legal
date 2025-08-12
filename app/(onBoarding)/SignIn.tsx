@@ -24,21 +24,23 @@ function HeaderSection() {
         width={imageSize}
         height={imageSize}
       />
-      
-      <YStack alignItems="center" gap="$2">
-        <H1 
-          fontSize="$10" 
-          fontWeight="$8" 
+
+      <YStack
+        alignItems="center"
+        gap="$2">
+        <H1
+          fontSize="$10"
+          fontWeight="$8"
           textAlign="center"
           color="$color"
         >
           Welcome Back
         </H1>
-        
-        <Paragraph 
-          fontSize="$4" 
-          color="$gray11" 
-          textAlign="center" 
+
+        <Paragraph
+          fontSize="$4"
+          color="$gray11"
+          textAlign="center"
           lineHeight="$5"
         >
           Access legal resources and connect with legal professionals in Alberta
@@ -56,7 +58,6 @@ function AuthenticationSection({ children }: { children: React.ReactNode }) {
       maxWidth={400}
       alignItems="stretch"
       gap="$4"
-      paddingHorizontal="$4"
     >
       {children}
     </YStack>
@@ -70,8 +71,6 @@ function DividerSection() {
       alignItems="center"
       width="100%"
       maxWidth={400}
-      paddingVertical="$5"
-      paddingHorizontal="$4"
     >
       <View
         flex={1}
@@ -99,11 +98,11 @@ function DividerSection() {
 // Footer with legal links and privacy information
 function FooterSection() {
   return (
-    <YStack 
-      alignItems="center" 
-      gap="$3" 
-      paddingTop="$6"
-      paddingBottom="$4"
+    <YStack
+      alignItems="center"
+      gap="$3"
+      paddingTop="$2"
+      paddingBottom="$8"
       width="100%"
     >
       <XStack gap="$4" alignItems="center" flexWrap="wrap" justifyContent="center">
@@ -119,9 +118,9 @@ function FooterSection() {
         >
           Privacy Policy
         </Button>
-        
+
         <Text color="$gray9" fontSize="$2">•</Text>
-        
+
         <Button
           size="$3"
           chromeless
@@ -135,10 +134,10 @@ function FooterSection() {
           Terms of Service
         </Button>
       </XStack>
-      
+
       <YStack alignItems="center" gap="$3">
         {/* Enhanced security messaging */}
-        <XStack alignItems="center" gap="$3" paddingHorizontal="$3" paddingVertical="$2" backgroundColor="$green2" borderRadius="$3">
+        <XStack alignItems="center" gap="$3" paddingHorizontal="$3" paddingVertical="$1" backgroundColor="$green2" borderRadius="$3">
           <Ionicons name="shield-checkmark" size={20} color="#10b981" />
           <YStack gap="$1">
             <Text fontSize="$3" color="$green11" fontWeight="$6">
@@ -149,17 +148,17 @@ function FooterSection() {
             </Text>
           </YStack>
         </XStack>
-        
+
         {/* Government trust indicator */}
         <XStack alignItems="center" gap="$2">
           <Text fontSize="$2" color="$gray11" fontWeight="$5">
             Trusted by 50,000+ Albertans
           </Text>
         </XStack>
-        
-        <Text 
-          fontSize="$1" 
-          color="$gray10" 
+
+        <Text
+          fontSize="$1"
+          color="$gray10"
           textAlign="center"
         >
           © 2025 Legal Aid Alberta. All rights reserved.
@@ -171,38 +170,40 @@ function FooterSection() {
 
 export function SignIn() {
   const insets = useSafeAreaInsets();
+  const screenWidth = Dimensions.get('window').width;
 
   return (
-    <View 
-      flex={1} 
+    <View
+      flex={1}
       backgroundColor="$background"
       paddingTop={insets.top}
       paddingBottom={insets.bottom}
     >
-      <ScrollView 
+      <ScrollView
         flex={1}
         showsVerticalScrollIndicator={false}
         keyboardShouldPersistTaps="handled"
         contentContainerStyle={{ minHeight: '100%' }}
       >
-        <YStack 
+        <YStack
           flex={1}
-          alignItems="stretch" 
+          width={screenWidth}
+          alignItems="stretch"
           gap="$4"
+          paddingHorizontal="$4"
         >
           <HeaderSection />
-          
+
           <YStack width="100%" alignItems="center" gap="$4">
             <AuthenticationSection>
               <SignInWithReset />
             </AuthenticationSection>
-            
+
             <DividerSection />
-            
-            <View 
-              width="100%" 
+
+            <View
+              width="100%"
               maxWidth={400}
-              paddingHorizontal="$4"
             >
               <SignInWithGoogle />
             </View>
