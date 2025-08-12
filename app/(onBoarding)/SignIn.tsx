@@ -29,7 +29,7 @@ function HeaderSection() {
         accessibilityHint="Legal Aid Alberta App Logo"
       />
       
-      <YStack alignItems="center" gap="$2" maxWidth={300}>
+      <YStack alignItems="center" gap="$2">
         <H1 
           fontSize="$8" 
           fontWeight="$7" 
@@ -57,7 +57,6 @@ function AuthenticationSection({ children }: { children: React.ReactNode }) {
   return (
     <YStack
       width="100%"
-      maxWidth={400}
       alignItems="stretch"
       gap="$4"
       paddingHorizontal="$4"
@@ -75,7 +74,6 @@ function DividerSection() {
     <XStack
       alignItems="center"
       width="100%"
-      maxWidth={400}
       paddingVertical="$5"
       paddingHorizontal="$4"
       accessible={true}
@@ -112,7 +110,7 @@ function FooterSection() {
       gap="$3" 
       paddingTop="$6"
       paddingBottom="$4"
-      maxWidth={400}
+      width="100%"
     >
       <XStack gap="$4" alignItems="center" flexWrap="wrap" justifyContent="center">
         <Button
@@ -182,7 +180,6 @@ export function SignIn() {
         flex={1} 
         justifyContent="space-between" 
         alignItems="center" 
-        paddingHorizontal="$4"
         accessible={true}
         accessibilityHint="Sign in screen with form and social login options"
       >
@@ -198,7 +195,6 @@ export function SignIn() {
           
           <View 
             width="100%" 
-            maxWidth={400} 
             paddingHorizontal="$4"
             accessible={true}
             accessibilityHint="Social sign in options including Google"
