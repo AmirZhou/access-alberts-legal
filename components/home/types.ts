@@ -16,25 +16,12 @@ export interface LegalResource {
     route: string;
 }
 
-export interface TabItem {
-    id: string;
-    label: string;
-    icon: string;
-    route: string;
-    isActive: boolean;
-}
 
 // Component Props Interfaces
 export interface HeaderSectionProps {
     onMenuPress: () => void;
 }
 
-export interface SearchInputProps {
-    placeholder: string;
-    onSearch: (query: string) => void;
-    value: string;
-    onChangeText: (text: string) => void;
-}
 
 export interface SectionTitleProps {
     title: string;
@@ -67,10 +54,6 @@ export interface LegalResourceCardProps {
     onPress: () => void;
 }
 
-export interface BottomTabBarProps {
-    tabs: TabItem[];
-    onTabPress: (tab: TabItem) => void;
-}
 
 // Home Screen Props (route component - no props needed)
 export interface HomeScreenProps {

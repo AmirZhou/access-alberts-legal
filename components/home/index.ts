@@ -12,12 +12,10 @@ export * from './navigation';
 // Export theme constants
 export * from './theme';
 
-// Component exports - these will be uncommented as components are implemented
+// Component exports
 export { HeaderSection } from './HeaderSection';
-export { SearchInput } from './SearchInput';
 export { SectionTitle } from './SectionTitle';
 export { QuickAccessCarousel } from './QuickAccessCarousel';
 export { CarouselCard } from './CarouselCard';
 export { LegalResourcesGrid } from './LegalResourcesGrid';
 export { LegalResourceCard } from './LegalResourceCard';
-export { BottomTabBar } from './BottomTabBar';
