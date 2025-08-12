@@ -135,9 +135,9 @@ function FooterSection() {
         </Button>
       </XStack>
 
-      <YStack alignItems="center" gap="$3">
+      <YStack alignItems="center" gap="$3" width="100%" maxWidth={400}>
         {/* Enhanced security messaging */}
-        <XStack alignItems="center" gap="$3" paddingHorizontal="$3" paddingVertical="$1" backgroundColor="$green2" borderRadius="$3">
+        <XStack alignItems="center" justifyContent="center" gap="$3" paddingHorizontal="$3" paddingVertical="$1" backgroundColor="$green2" borderRadius="$3" width="100%">
           <Ionicons name="shield-checkmark" size={20} color="#10b981" />
           <YStack gap="$1">
             <Text fontSize="$3" color="$green11" fontWeight="$6">
