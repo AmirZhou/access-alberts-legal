@@ -57,16 +57,6 @@ export default function RootLayout() {
               <Stack>
                 <Stack.Screen name="index" options={{ headerShown: false }} />
                 <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-                <Stack.Screen name="legal-aid" options={{ title: 'Legal Aid' }} />
-                <Stack.Screen name="family-law" options={{ title: 'Family Law' }} />
-                <Stack.Screen name="immigration" options={{ title: 'Immigration' }} />
-                <Stack.Screen name="criminal-law" options={{ title: 'Criminal Law' }} />
-                <Stack.Screen name="housing-law" options={{ title: 'Housing Law' }} />
-                <Stack.Screen name="family-law-resources" options={{ title: 'Family Law Resources' }} />
-                <Stack.Screen name="employment-law" options={{ title: 'Employment Law' }} />
-                <Stack.Screen name="traffic-law" options={{ title: 'Traffic Law' }} />
-                <Stack.Screen name="health-law" options={{ title: 'Health Law' }} />
-                <Stack.Screen name="emergency" options={{ title: 'Emergency Legal Help' }} />
               </Stack>
             </ErrorBoundary>
           </ConvexAuthProvider>

@@ -1,12 +1,10 @@
 import React from "react";
 import { SignIn } from "@/app/(onBoarding)/SignIn";
 import { api } from "@/convex/_generated/api";
-import { useAuthActions } from "@convex-dev/auth/react";
 import { Authenticated, Unauthenticated, useQuery } from "convex/react";
 import { Keyboard, Pressable, Text, ActivityIndicator } from "react-native";
-import { Button, View, YStack } from "tamagui";
+import { YStack } from "tamagui";
 import { router } from "expo-router";
-import { Ionicons } from "@expo/vector-icons";
 import * as SplashScreen from "expo-splash-screen";
 import ErrorBoundary from "@/components/ErrorBoundary";
 
@@ -58,13 +56,12 @@ export default function Index() {
 }
 
 function Content() {
-  const viewer = useQuery(api.users.viewer);
-  const { signOut } = useAuthActions();
+  const currentUser = useQuery(api.users.getCurrentUser);
   const [isNavigating, setIsNavigating] = React.useState(false);
   
   // Navigate to home screen when authenticated and data is loaded
   React.useEffect(() => {
-    if (viewer && !isNavigating) {
+    if (currentUser && !isNavigating) {
       setIsNavigating(true);
       // Hide splash screen before navigating
       SplashScreen.hideAsync().then(() => {
@@ -74,10 +71,10 @@ function Content() {
         router.replace('/(tabs)/home' as any);
       });
     }
-  }, [viewer, isNavigating]);
+  }, [currentUser, isNavigating]);
 
   // Show loading state while checking authentication or navigating
-  if (!viewer || isNavigating) {
+  if (!currentUser || isNavigating) {
     return (
       <YStack flex={1} justifyContent="center" alignItems="center" gap="$4">
         <ActivityIndicator size="large" />
@@ -86,27 +83,6 @@ function Content() {
     );
   }
 
-  // This should rarely be seen since we navigate away immediately
-  return (
-    <View marginTop="$4" gap="$4" alignItems="center">
-      <Text>Viewer: {viewer?.email}</Text>
-
-      <Button
-        size="$4"
-        backgroundColor="$red9"
-        color="white"
-        onPress={() => console.log('Emergency help accessed through tab navigation')}
-        icon={<Ionicons name="warning" size={20} color="white" />}
-        pressStyle={{ backgroundColor: "$red10" }}
-        disabled
-        opacity={0.6}
-      >
-        Emergency Legal Help
-      </Button>
-
-      <Button themeInverse onPress={() => signOut()}>
-        Sign out
-      </Button>
-    </View>
-  );
+  // This should never be reached since we navigate away immediately
+  return null;
 }
