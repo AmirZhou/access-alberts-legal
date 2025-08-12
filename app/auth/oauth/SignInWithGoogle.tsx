@@ -58,8 +58,12 @@ export function SignInWithGoogle() {
       onPress={handleSignIn}
       disabled={submitting}
       disabledStyle={{ opacity: 0.5 }}
+      height="$5"
+      width="100%"
+      fontSize="$4"
+      fontWeight="$6"
     >
-      Google
+      Continue with Google
     </Button>
   );
 }

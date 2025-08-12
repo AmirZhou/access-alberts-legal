@@ -40,8 +40,11 @@ export function SignInWithPassword({
       <Input
         autoComplete="email"
         autoCapitalize="none"
+        keyboardType="email-address"
         value={email}
         onChangeText={setEmail}
+        height="$5"
+        fontSize="$4"
       />
       <View>
         <Label>Password</Label>
@@ -52,9 +55,18 @@ export function SignInWithPassword({
         value={password}
         onChangeText={setPassword}
         secureTextEntry={true}
+        height="$5"
+        fontSize="$4"
       />
       <Form.Trigger asChild>
-        <Button themeInverse disabled={submitting} marginTop="$4">
+        <Button 
+          themeInverse 
+          disabled={submitting} 
+          marginTop="$4"
+          height="$5"
+          fontSize="$4"
+          fontWeight="$6"
+        >
           {flow === "signIn" ? "Sign in" : "Sign up"}
         </Button>
       </Form.Trigger>
@@ -63,6 +75,8 @@ export function SignInWithPassword({
           setFlow(flow === "signIn" ? "signUp" : "signIn");
         }}
         marginTop="$3"
+        height="$4"
+        fontSize="$3"
       >
         {flow === "signIn"
           ? "Don't have an account? Sign up"
@@ -74,6 +88,9 @@ export function SignInWithPassword({
           size="$3"
           chromeless
           marginTop="$2"
+          height="$4"
+          fontSize="$3"
+          color="$blue11"
         >
           Forgot your password?
         </Button>
