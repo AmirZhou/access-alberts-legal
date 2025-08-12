@@ -18,7 +18,8 @@ import {
   Input,
   Button,
   Spinner,
-  Tabs
+  Tabs,
+  Separator
 } from 'tamagui';
 import { usePaginatedQuery, useMutation, useQuery } from 'convex/react';
 import { api } from '../../../convex/_generated/api';
@@ -28,7 +29,17 @@ import { Linking, Alert, ActivityIndicator } from 'react-native';
 import { useErrorHandler } from '../../ErrorBoundary';
 import { PageHeader } from '../../shared';
 import { LawyerCard, ServiceCard, FilterSheet, FilterState } from '../../resources';
-import { debounce } from 'lodash';
+// Simple debounce utility function
+const debounce = <T extends (...args: any[]) => any>(
+  func: T,
+  wait: number
+): ((...args: Parameters<T>) => void) => {
+  let timeout: NodeJS.Timeout;
+  return (...args: Parameters<T>) => {
+    clearTimeout(timeout);
+    timeout = setTimeout(() => func(...args), wait);
+  };
+};
 
 type TabType = 'lawyers' | 'services';
 
@@ -111,8 +122,7 @@ export function ResourcesTabScreen({
         isFree: filters.isFree,
         isEmergency: filters.isEmergency,
         city: filters.city,
-        province: filters.province,
-        languages: filters.languages
+        province: filters.province
       }
     },
     { initialNumItems: 10 }
@@ -132,12 +142,19 @@ export function ResourcesTabScreen({
   const handleContact = async (type: 'phone' | 'email' | 'website', value: string, id: string, resourceType: 'lawyer' | 'service') => {
     try {
       // Track interaction
-      const trackMutation = resourceType === 'lawyer' ? trackLawyerInteraction : trackServiceInteraction;
-      await trackMutation({
-        [resourceType === 'lawyer' ? 'lawyerId' : 'serviceId']: id as any,
-        interactionType: type === 'phone' ? 'phone_call' : type === 'email' ? 'email_sent' : 'website_visit',
-        searchContext: debouncedSearchQuery ? { searchQuery: debouncedSearchQuery } : undefined
-      });
+      if (resourceType === 'lawyer') {
+        await trackLawyerInteraction({
+          lawyerId: id as Id<"lawyers">,
+          interactionType: type === 'phone' ? 'phone_call' : type === 'email' ? 'email' : 'website',
+          searchContext: debouncedSearchQuery ? { searchQuery: debouncedSearchQuery } : undefined
+        });
+      } else {
+        await trackServiceInteraction({
+          serviceId: id as Id<"legalAidServices">,
+          interactionType: type === 'phone' ? 'phone_call' : type === 'email' ? 'email' : 'website',
+          searchContext: debouncedSearchQuery ? { searchQuery: debouncedSearchQuery } : undefined
+        });
+      }
       
       // Handle contact
       let url = '';
@@ -178,20 +195,9 @@ export function ResourcesTabScreen({
 
   return (
     <View flex={1} backgroundColor="$background">
-      {showHeader && <PageHeader title="Legal Resources" />}
+      {showHeader && <PageHeader title="Legal Resources" onMenuPress={() => {}} />}
       
       <YStack flex={1} paddingTop="$2">
-        <Tabs value={activeTab} onValueChange={(value) => setActiveTab(value as TabType)}>
-          <Tabs.List backgroundColor="$background" paddingHorizontal="$4" marginBottom="$2">
-            <Tabs.Tab flex={1} value="lawyers">
-              <Text>Lawyers</Text>
-            </Tabs.Tab>
-            <Tabs.Tab flex={1} value="services">
-              <Text>Legal Aid</Text>
-            </Tabs.Tab>
-          </Tabs.List>
-        </Tabs>
-
         {enableSearch && (
           <XStack paddingHorizontal="$4" marginBottom="$3" gap="$2">
             <View flex={1} position="relative">
@@ -203,7 +209,7 @@ export function ResourcesTabScreen({
                 backgroundColor="$gray1"
                 borderColor="$gray5"
               />
-              <View position="absolute" left="$3" top="50%" transform="translateY(-50%)">
+              <View position="absolute" left="$3" top="50%" transform={[{ translateY: -10 }]}>
                 <Ionicons name="search" size={16} color="gray" />
               </View>
             </View>
@@ -221,67 +227,96 @@ export function ResourcesTabScreen({
           </XStack>
         )}
 
-        {activeResults?.length === 0 && activeStatus === "Exhausted" ? (
-          <YStack flex={1} justifyContent="center" alignItems="center" gap="$4">
-            <Ionicons name="search" size={48} color="gray" />
-            <Text fontSize="$5" color="$gray11">No results found</Text>
-            <Text fontSize="$3" color="$gray10" textAlign="center">
-              Try adjusting your search or filters
-            </Text>
-            {Object.keys(filters).length > 0 && (
-              <Button onPress={clearFilters} backgroundColor="$blue9">
-                Clear Filters
-              </Button>
-            )}
-          </YStack>
-        ) : (
-          <ScrollView flex={1} showsVerticalScrollIndicator={false}>
-            <YStack padding="$4" gap="$2">
-              {activeTab === 'lawyers' ? (
-                lawyers?.map((lawyer) => (
-                  <LawyerCard
-                    key={lawyer._id}
-                    lawyer={lawyer}
-                    onCall={(phone) => handleContact('phone', phone, lawyer._id, 'lawyer')}
-                    onEmail={(email) => handleContact('email', email, lawyer._id, 'lawyer')}
-                    onWebsite={(website) => handleContact('website', website, lawyer._id, 'lawyer')}
-                    onToggleFavorite={() => handleToggleFavorite(lawyer._id, 'lawyer')}
-                    isFavorited={favoriteLawyerIds.includes(lawyer._id)}
-                  />
-                ))
-              ) : (
-                services?.map((service) => (
-                  <ServiceCard
-                    key={service._id}
-                    service={service}
-                    onCall={(phone) => handleContact('phone', phone, service._id, 'service')}
-                    onEmail={(email) => handleContact('email', email, service._id, 'service')}
-                    onWebsite={(website) => handleContact('website', website, service._id, 'service')}
-                    onToggleFavorite={() => handleToggleFavorite(service._id, 'service')}
-                    isFavorited={favoriteServiceIds.includes(service._id)}
-                  />
-                ))
-              )}
+        <Tabs
+          value={activeTab}
+          onValueChange={(value) => setActiveTab(value as TabType)}
+          orientation="horizontal"
+          flexDirection="column"
+          flex={1}
+        >
+          <Tabs.List backgroundColor="$background" paddingHorizontal="$4">
+            <Tabs.Tab flex={1} value="lawyers">
+              <Text fontSize="$4" fontWeight={activeTab === 'lawyers' ? '600' : '400'}>
+                Lawyers ({lawyers?.length || 0})
+              </Text>
+            </Tabs.Tab>
+            <Tabs.Tab flex={1} value="services">
+              <Text fontSize="$4" fontWeight={activeTab === 'services' ? '600' : '400'}>
+                Services ({services?.length || 0})
+              </Text>
+            </Tabs.Tab>
+          </Tabs.List>
 
-              {(activeStatus === "CanLoadMore" || activeStatus === "LoadingMore") && (
-                <Button
-                  onPress={() => activeLoadMore(5)}
-                  backgroundColor="$gray3"
-                  disabled={activeStatus === "LoadingMore"}
-                  icon={activeStatus === "LoadingMore" ? <ActivityIndicator size="small" /> : undefined}
-                >
-                  {activeStatus === "LoadingMore" ? "Loading..." : "Load More"}
-                </Button>
+          <Separator />
+
+          <ScrollView 
+            flex={1}
+            showsVerticalScrollIndicator={false}
+            contentContainerStyle={{ paddingBottom: 100 }}
+          >
+            <YStack padding="$4" gap="$2">
+              {activeResults?.length === 0 && activeStatus === "Exhausted" ? (
+                <YStack flex={1} justifyContent="center" alignItems="center" gap="$4">
+                  <Ionicons name="search" size={48} color="gray" />
+                  <Text fontSize="$5" color="$gray11">No results found</Text>
+                  <Text fontSize="$3" color="$gray10" textAlign="center">
+                    Try adjusting your search or filters
+                  </Text>
+                  {Object.keys(filters).length > 0 && (
+                    <Button onPress={clearFilters} backgroundColor="$blue9">
+                      Clear Filters
+                    </Button>
+                  )}
+                </YStack>
+              ) : (
+                <>
+                  {activeTab === 'lawyers' ? (
+                    lawyers?.map((lawyer) => (
+                      <LawyerCard
+                        key={lawyer._id}
+                        lawyer={lawyer}
+                        onCall={(phone) => handleContact('phone', phone, lawyer._id, 'lawyer')}
+                        onEmail={(email) => handleContact('email', email, lawyer._id, 'lawyer')}
+                        onWebsite={(website) => handleContact('website', website, lawyer._id, 'lawyer')}
+                        onToggleFavorite={() => handleToggleFavorite(lawyer._id, 'lawyer')}
+                        isFavorited={favoriteLawyerIds.includes(lawyer._id)}
+                      />
+                    ))
+                  ) : (
+                    services?.map((service) => (
+                      <ServiceCard
+                        key={service._id}
+                        service={service}
+                        onCall={(phone) => handleContact('phone', phone, service._id, 'service')}
+                        onEmail={(email) => handleContact('email', email, service._id, 'service')}
+                        onWebsite={(website) => handleContact('website', website, service._id, 'service')}
+                        onToggleFavorite={() => handleToggleFavorite(service._id, 'service')}
+                        isFavorited={favoriteServiceIds.includes(service._id)}
+                      />
+                    ))
+                  )}
+
+                  {(activeStatus === "CanLoadMore" || activeStatus === "LoadingMore") && (
+                    <Button
+                      onPress={() => activeLoadMore(5)}
+                      backgroundColor="$gray3"
+                      disabled={activeStatus === "LoadingMore"}
+                      icon={activeStatus === "LoadingMore" ? <ActivityIndicator size="small" /> : undefined}
+                    >
+                      {activeStatus === "LoadingMore" ? "Loading..." : "Load More"}
+                    </Button>
+                  )}
+                </>
               )}
             </YStack>
           </ScrollView>
-        )}
+        </Tabs>
       </YStack>
 
       {enableFilters && (
         <FilterSheet
           isOpen={isFilterSheetOpen}
-          onClose={() => setIsFilterSheetOpen(false)}
+          onOpenChange={setIsFilterSheetOpen}
           activeTab={activeTab}
           filters={filters}
           onFiltersChange={setFilters}
