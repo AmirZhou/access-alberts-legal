@@ -1,7 +1,7 @@
 import { useAuthActions } from "@convex-dev/auth/react";
 import { LogIn } from "@tamagui/lucide-icons";
 import { useState } from "react";
-import { Button } from "tamagui";
+import { Button, XStack, Image, Text } from "tamagui";
 import { makeRedirectUri } from "expo-auth-session";
 import { openAuthSessionAsync } from "expo-web-browser";
 import { Platform } from "react-native";
@@ -52,7 +52,6 @@ export function SignInWithGoogle() {
 
   return (
     <Button
-      icon={LogIn}
       size="$4"
       themeInverse
       onPress={handleSignIn}
@@ -63,7 +62,14 @@ export function SignInWithGoogle() {
       fontSize="$4"
       fontWeight="$6"
     >
-      Continue with Google
+      <XStack alignItems="center" gap="$2">
+        <Image
+          source={require("../../../assets/images/google-icon.png")}
+          width={20}
+          height={20}
+        />
+        <Text>Continue with Google</Text>
+      </XStack>
     </Button>
   );
 }

@@ -1,15 +1,15 @@
-import { View, YStack, Image, Text, XStack, H1, Paragraph, Button, ScrollView } from "tamagui";
+import { View, YStack, Image, Text, XStack, Button, ScrollView } from "tamagui";
 import { SignInWithGoogle } from "../auth/oauth/SignInWithGoogle";
 import { SignInWithReset } from "../auth/password/SignInWithReset";
 import { Dimensions, Platform } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Ionicons } from '@expo/vector-icons';
 
-// Header section with branding and welcome message
+// Header section with branding
 function HeaderSection() {
   const dims = Dimensions.get("screen");
-  // Reduced logo size by 40% as recommended
-  const imageSize = Math.min(dims.width * 0.15, dims.height * 0.08, 60);
+  // Optimal logo size for better branding
+  const imageSize = Math.min(dims.width * 0.22, dims.height * 0.11, 90);
 
   return (
     <YStack
@@ -17,35 +17,12 @@ function HeaderSection() {
       justifyContent="center"
       paddingTop="$8"
       paddingBottom="$6"
-      gap="$4"
     >
       <Image
-        source={require("../../assets/images/icon.png")}
+        source={require("../../assets/images/aal-logo2x-gradient1x.png")}
         width={imageSize}
         height={imageSize}
       />
-
-      <YStack
-        alignItems="center"
-        gap="$2">
-        <H1
-          fontSize="$10"
-          fontWeight="$8"
-          textAlign="center"
-          color="$color"
-        >
-          Welcome Back
-        </H1>
-
-        <Paragraph
-          fontSize="$4"
-          color="$gray11"
-          textAlign="center"
-          lineHeight="$5"
-        >
-          Access legal resources and connect with legal professionals in Alberta
-        </Paragraph>
-      </YStack>
     </YStack>
   );
 }
