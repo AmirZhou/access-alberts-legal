@@ -95,9 +95,11 @@ function Content() {
         size="$4"
         backgroundColor="$red9"
         color="white"
-        onPress={() => router.push('/emergency' as any)}
+        onPress={() => console.log('Emergency help accessed through tab navigation')}
         icon={<Ionicons name="warning" size={20} color="white" />}
         pressStyle={{ backgroundColor: "$red10" }}
+        disabled
+        opacity={0.6}
       >
         Emergency Legal Help
       </Button>
