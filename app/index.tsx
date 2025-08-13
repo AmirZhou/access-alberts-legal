@@ -1,29 +1,35 @@
 import React from "react";
 import { SignIn } from "@/app/(onBoarding)/SignIn";
 import { api } from "@/convex/_generated/api";
-import { Authenticated, Unauthenticated, useQuery } from "convex/react";
-import { Keyboard, Pressable, Text, ActivityIndicator } from "react-native";
-import { YStack } from "tamagui";
+import { Authenticated, Unauthenticated, useQuery, useConvexAuth } from "convex/react";
+import { Keyboard, Pressable, View } from "react-native";
+import { YStack, Spinner, Theme } from "tamagui";
 import { router } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
 import ErrorBoundary from "@/components/ErrorBoundary";
 
 export default function Index() {
-  // Hide splash screen for unauthenticated users after a brief moment
+  const { isLoading: isAuthLoading } = useConvexAuth();
+  const [splashHidden, setSplashHidden] = React.useState(false);
+
+  // Hide splash screen once auth state is determined
   React.useEffect(() => {
-    const timer = setTimeout(() => {
-      SplashScreen.hideAsync().catch(() => {
-        // Fail silently if splash screen is already hidden
-      });
-    }, 500);
-    
-    return () => clearTimeout(timer);
-  }, []);
+    if (!isAuthLoading && !splashHidden) {
+      SplashScreen.hideAsync()
+        .then(() => setSplashHidden(true))
+        .catch(() => setSplashHidden(true));
+    }
+  }, [isAuthLoading, splashHidden]);
 
   const handleAuthError = (error: Error, errorInfo: any) => {
     console.error('Authentication Error:', error, errorInfo);
     // In production, send to error tracking service
   };
+
+  // Keep showing splash screen while auth is loading
+  if (isAuthLoading) {
+    return <View style={{ flex: 1, backgroundColor: '#ffffff' }} />;
+  }
 
   return (
     <ErrorBoundary onError={handleAuthError}>
@@ -37,6 +43,7 @@ export default function Index() {
           flex: 1,
           alignItems: "center",
           cursor: "auto",
+          backgroundColor: '#ffffff',
         }}
       >
         <Unauthenticated>
@@ -63,23 +70,27 @@ function Content() {
   React.useEffect(() => {
     if (currentUser && !isNavigating) {
       setIsNavigating(true);
-      // Hide splash screen before navigating
-      SplashScreen.hideAsync().then(() => {
-        router.replace('/(tabs)/home' as any);
-      }).catch(() => {
-        // If splash screen fails, still navigate
-        router.replace('/(tabs)/home' as any);
-      });
+      // Navigate immediately without additional delay
+      router.replace('/(tabs)/home' as any);
     }
   }, [currentUser, isNavigating]);
 
-  // Show loading state while checking authentication or navigating
+  // Show loading state with theme while checking authentication
   if (!currentUser || isNavigating) {
     return (
-      <YStack flex={1} justifyContent="center" alignItems="center" gap="$4">
-        <ActivityIndicator size="large" />
-        <Text>Loading...</Text>
-      </YStack>
+      <Theme name="light">
+        <YStack 
+          flex={1} 
+          justifyContent="center" 
+          alignItems="center" 
+          backgroundColor="$background"
+          animation="quick"
+          enterStyle={{ opacity: 0 }}
+          opacity={1}
+        >
+          <Spinner size="large" color="$blue10" />
+        </YStack>
+      </Theme>
     );
   }
 
