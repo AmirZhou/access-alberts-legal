@@ -4,7 +4,7 @@
     "slug": "expo-convex-auth",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/aal-logo2x-gradient1x.png",
+    "icon": "./assets/images/aal-logo-square.png",
     "scheme": "myapp",
     "userInterfaceStyle": "automatic",
     "splash": {
@@ -20,17 +20,18 @@
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#1e3a8a"
       },
-      "package": "com.amirzhou.expoconvexauth"
+      "package": "com.amirzhou.expoconvexauth",
+      "compileSdkVersion": 35,
+      "targetSdkVersion": 34,
+      "gradleVersion": "8.8",
+      "agpVersion": "8.6.0"
     },
     "web": {
       "bundler": "metro",
       "output": "static",
       "favicon": "./assets/images/favicon.png"
     },
-    "plugins": [
-      "expo-router",
-      "expo-secure-store"
-    ],
+    "plugins": ["expo-router", "expo-secure-store", "expo-font"],
     "experiments": {
       "typedRoutes": true
     },
