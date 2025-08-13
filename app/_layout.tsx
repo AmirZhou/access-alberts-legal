@@ -4,9 +4,9 @@ import { ConvexAuthProvider } from "@convex-dev/auth/react";
 import * as SecureStore from "expo-secure-store";
 import { TamaguiProvider, createTamagui } from "tamagui";
 import { config } from "@tamagui/config/v3";
-import { Toasts } from "./Toasts";
+import { Toasts } from "../components/Toasts";
 import * as SplashScreen from "expo-splash-screen";
-import ErrorBoundary from "@/components/ErrorBoundary";
+import ErrorBoundary from "../components/ErrorBoundary";
 
 // Keep the splash screen visible while we fetch resources
 SplashScreen.preventAutoHideAsync().catch(() => {

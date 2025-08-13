@@ -1,6 +1,6 @@
 import { View, YStack, Image, Text, XStack, Button, ScrollView } from "tamagui";
-import { SignInWithGoogle } from "../auth/oauth/SignInWithGoogle";
-import { SignInWithReset } from "../auth/password/SignInWithReset";
+import { SignInWithGoogle } from "../../components/auth-ui/auth/oauth/SignInWithGoogle";
+import { SignInWithReset } from "../../components/auth-ui/auth/password/SignInWithReset";
 import { Dimensions, Platform } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Ionicons } from '@expo/vector-icons';
@@ -193,3 +193,6 @@ export function SignIn() {
     </View>
   );
 }
+
+// Add default export to satisfy Expo Router requirements
+export default SignIn;

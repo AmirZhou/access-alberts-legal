@@ -1,12 +1,12 @@
 import React from "react";
-import { SignIn } from "@/app/(onBoarding)/SignIn";
-import { api } from "@/convex/_generated/api";
+import { SignIn } from "./(onBoarding)/SignIn";
+import { api } from "../convex/_generated/api";
 import { Authenticated, Unauthenticated, useQuery, useConvexAuth } from "convex/react";
 import { Keyboard, Pressable } from "react-native";
 import { YStack, Spinner, Theme } from "tamagui";
 import { router } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
-import ErrorBoundary from "@/components/ErrorBoundary";
+import ErrorBoundary from "../components/ErrorBoundary";
 
 export default function Index() {
   const { isLoading: isAuthLoading, isAuthenticated } = useConvexAuth();

@@ -5,7 +5,7 @@ import { Button, XStack, Image, Text } from "tamagui";
 import { makeRedirectUri } from "expo-auth-session";
 import { openAuthSessionAsync } from "expo-web-browser";
 import { Platform } from "react-native";
-import { LoadingOverlay } from "../../../components/ui/LoadingOverlay";
+import { LoadingOverlay } from "../../../ui/LoadingOverlay";
 
 // Use environment variables for redirect URLs
 const getRedirectUrl = () => {
@@ -74,7 +74,7 @@ export function SignInWithGoogle() {
       >
         <XStack alignItems="center" gap="$2">
           <Image
-            source={require("../../../assets/images/google-icon.png")}
+            source={require("../../../../assets/images/google-icon.png")}
             width={20}
             height={20}
           />
