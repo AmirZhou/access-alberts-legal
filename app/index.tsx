@@ -2,33 +2,46 @@ import React from "react";
 import { SignIn } from "@/app/(onBoarding)/SignIn";
 import { api } from "@/convex/_generated/api";
 import { Authenticated, Unauthenticated, useQuery, useConvexAuth } from "convex/react";
-import { Keyboard, Pressable, View } from "react-native";
+import { Keyboard, Pressable } from "react-native";
 import { YStack, Spinner, Theme } from "tamagui";
 import { router } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
 import ErrorBoundary from "@/components/ErrorBoundary";
 
 export default function Index() {
-  const { isLoading: isAuthLoading } = useConvexAuth();
-  const [splashHidden, setSplashHidden] = React.useState(false);
+  const { isLoading: isAuthLoading, isAuthenticated } = useConvexAuth();
 
   // Hide splash screen once auth state is determined
   React.useEffect(() => {
-    if (!isAuthLoading && !splashHidden) {
-      SplashScreen.hideAsync()
-        .then(() => setSplashHidden(true))
-        .catch(() => setSplashHidden(true));
+    if (!isAuthLoading) {
+      // Small delay to ensure smooth transition
+      setTimeout(() => {
+        SplashScreen.hideAsync().catch(() => {
+          // Splash screen might already be hidden
+        });
+      }, 100);
     }
-  }, [isAuthLoading, splashHidden]);
+  }, [isAuthLoading]);
 
   const handleAuthError = (error: Error, errorInfo: any) => {
     console.error('Authentication Error:', error, errorInfo);
     // In production, send to error tracking service
   };
 
-  // Keep showing splash screen while auth is loading
+  // Show loading state while auth is being determined
   if (isAuthLoading) {
-    return <View style={{ flex: 1, backgroundColor: '#ffffff' }} />;
+    return (
+      <Theme name="light">
+        <YStack 
+          flex={1} 
+          justifyContent="center" 
+          alignItems="center" 
+          backgroundColor="$background"
+        >
+          <Spinner size="large" color="$blue10" />
+        </YStack>
+      </Theme>
+    );
   }
 
   return (
@@ -64,36 +77,25 @@ export default function Index() {
 
 function Content() {
   const currentUser = useQuery(api.users.getCurrentUser);
-  const [isNavigating, setIsNavigating] = React.useState(false);
   
-  // Navigate to home screen when authenticated and data is loaded
+  // Navigate to home screen immediately when user data is available
   React.useEffect(() => {
-    if (currentUser && !isNavigating) {
-      setIsNavigating(true);
-      // Navigate immediately without additional delay
+    if (currentUser) {
       router.replace('/(tabs)/home' as any);
     }
-  }, [currentUser, isNavigating]);
+  }, [currentUser]);
 
-  // Show loading state with theme while checking authentication
-  if (!currentUser || isNavigating) {
-    return (
-      <Theme name="light">
-        <YStack 
-          flex={1} 
-          justifyContent="center" 
-          alignItems="center" 
-          backgroundColor="$background"
-          animation="quick"
-          enterStyle={{ opacity: 0 }}
-          opacity={1}
-        >
-          <Spinner size="large" color="$blue10" />
-        </YStack>
-      </Theme>
-    );
-  }
-
-  // This should never be reached since we navigate away immediately
-  return null;
+  // Show loading state while fetching user data
+  return (
+    <Theme name="light">
+      <YStack 
+        flex={1} 
+        justifyContent="center" 
+        alignItems="center" 
+        backgroundColor="$background"
+      >
+        <Spinner size="large" color="$blue10" />
+      </YStack>
+    </Theme>
+  );
 }
