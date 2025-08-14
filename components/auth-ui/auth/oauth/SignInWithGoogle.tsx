@@ -23,25 +23,26 @@ export function SignInWithGoogle() {
   const handleSignIn = async () => {
     setSubmitting(true);
     setLoadingMessage("Connecting to Google...");
-    
+
     // Use environment-based redirect URL
     const redirectTo = getRedirectUrl();
     console.log('Using redirectTo:', redirectTo);
-    
+
     try {
       const { redirect } = await signIn("google", {
         redirectTo,
+        prompt: "select_account",
       });
-      
+
       if (Platform.OS === "web") {
         return; // Web handles redirect automatically
       }
-      
+
       setLoadingMessage("Opening Google sign-in...");
-      
+
       // Mobile: Open auth session with proper redirect handling
       const result = await openAuthSessionAsync(redirect!.toString(), redirectTo);
-      
+
       if (result.type === "success") {
         setLoadingMessage("Completing sign-in...");
         const { url } = result;
